@@ -1,7 +1,7 @@
 {
   "name": "inventarioy",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "InventarioY Desktop - Gestión de inventario offline",
   "author": "InventarioY",
   "type": "module",
@@ -16,7 +16,7 @@
     "electron:dev": "npm run electron:build && concurrently -k \"npm:dev\" \"npm:electron:serve\"",
     "electron:serve": "cross-env INVENTARIOY_DEV=1 electron .",
     "desktop": "npm run build && npm run electron:build && electron .",
-    "desktop:package": "npm run build && npm run electron:build && electron-builder",
+    "desktop:package": "npm run build && npm run electron:build && node scripts/package-entrega.mjs",
     "verify:import": "node --import tsx scripts/verificar-importacion-excel.mjs"
   },
   "dependencies": {
@@ -65,7 +65,7 @@
     ],
     "directories": {
       "buildResources": "electron/build",
-      "output": "release"
+      "output": "entregas/_build"
     },
     "win": {
       "target": "nsis",
@@ -73,7 +73,12 @@
     },
     "nsis": {
       "oneClick": false,
-      "allowToChangeInstallationDirectory": true
-    }
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "electron/build/icon.ico",
+      "uninstallerIcon": "electron/build/icon.ico",
+      "installerHeaderIcon": "electron/build/icon.ico",
+      "shortcutName": "InventarioY"
+    },
+    "artifactName": "InventarioY Setup ${version}.exe"
   }
 }

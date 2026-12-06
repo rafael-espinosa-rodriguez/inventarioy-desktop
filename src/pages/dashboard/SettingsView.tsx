@@ -40,6 +40,7 @@ export default function SettingsView() {
     cupTransferEnabled: user?.cupTransferEnabled ?? false,
   });
   const [isSaving, setIsSaving] = useState(false);
+  const [isSavingSales, setIsSavingSales] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showLicenseModal, setShowLicenseModal] = useState(false);
   const [licenseKey, setLicenseKey] = useState('');
@@ -383,45 +384,16 @@ export default function SettingsView() {
 
     const hasFormChanges = formData.name !== user.name || 
       formData.businessName !== user.businessName ||
-      formData.generateTicket !== user.generateTicket ||
-      formData.ticketMessage !== user.ticketMessage ||
       formData.phone !== (user.phone || '') ||
       formData.address !== (user.address || '') ||
       formData.businessHours !== (user.businessHours || '') ||
       formData.businessCode !== (user.businessCode || '');
 
-    const hasCurrencyChanges = 
-      currencySettings.usdEnabled !== (user.usdEnabled ?? false) ||
-      currencySettings.usdRate !== (user.usdRate ?? 320) ||
-      currencySettings.eurEnabled !== (user.eurEnabled ?? false) ||
-      currencySettings.eurRate !== (user.eurRate ?? 350) ||
-      currencySettings.cupTransferEnabled !== (user.cupTransferEnabled ?? false);
-
-    if (!hasFormChanges && !hasCurrencyChanges) {
+    if (!hasFormChanges) {
       toast.info('No hay cambios que guardar');
       return;
     }
 
-    if (currencySettings.usdEnabled) {
-      const usdValidation = validateNumber(String(currencySettings.usdRate), { required: true, min: 1, fieldName: 'Tasa USD' });
-      if (!usdValidation.isValid) {
-        toast.error(usdValidation.error);
-        setIsSaving(false);
-        setIsSubmitting(false);
-        return;
-      }
-    }
-    
-    if (currencySettings.eurEnabled) {
-      const eurValidation = validateNumber(String(currencySettings.eurRate), { required: true, min: 1, fieldName: 'Tasa EUR' });
-      if (!eurValidation.isValid) {
-        toast.error(eurValidation.error);
-        setIsSaving(false);
-        setIsSubmitting(false);
-        return;
-      }
-    }
-    
     setIsSaving(true);
     setIsSubmitting(true);
     
@@ -430,16 +402,10 @@ export default function SettingsView() {
       const updateData: any = {
         name: formData.name,
         businessName: formData.businessName,
-        ticketMessage: formData.ticketMessage,
         phone: formData.phone,
         address: formData.address,
         businessHours: formData.businessHours,
         business_code: formData.businessCode.toUpperCase().trim(),
-        usdEnabled: currencySettings.usdEnabled ? 1 : 0,
-        usdRate: currencySettings.usdRate,
-        eurEnabled: currencySettings.eurEnabled ? 1 : 0,
-        eurRate: currencySettings.eurRate,
-        cupTransferEnabled: currencySettings.cupTransferEnabled ? 1 : 0,
       };
 
     const { error } = await localDb
@@ -487,6 +453,38 @@ export default function SettingsView() {
     }
   };
 
+  const handleSaveSales = async () => {
+    if (!user) return;
+    if (currencySettings.usdEnabled) {
+      const v = validateNumber(String(currencySettings.usdRate), { required: true, min: 1, fieldName: 'Tasa USD' });
+      if (!v.isValid) { toast.error(v.error); return; }
+    }
+    if (currencySettings.eurEnabled) {
+      const v = validateNumber(String(currencySettings.eurRate), { required: true, min: 1, fieldName: 'Tasa EUR' });
+      if (!v.isValid) { toast.error(v.error); return; }
+    }
+    setIsSavingSales(true);
+    try {
+      const { error } = await localDb.from('user_session').update({
+        generateTicket: formData.generateTicket,
+        ticketMessage: formData.ticketMessage,
+        usdEnabled: currencySettings.usdEnabled ? 1 : 0,
+        usdRate: currencySettings.usdRate,
+        eurEnabled: currencySettings.eurEnabled ? 1 : 0,
+        eurRate: currencySettings.eurRate,
+        cupTransferEnabled: currencySettings.cupTransferEnabled ? 1 : 0,
+      }).eq('id', user.id);
+      if (error) throw new Error(error.message);
+      await fetchUser();
+      await useDatabaseStore.getState().logAction('settings', 'CONFIG_VENTAS', { section: 'sales' }).catch(() => {});
+      toast.success('Configuración de ventas guardada');
+    } catch (e: any) {
+      toast.error(e?.message || 'No se pudo guardar la configuración de ventas');
+    } finally {
+      setIsSavingSales(false);
+    }
+  };
+
   const handleLicenseActivate = async () => {
     if (!licenseKey.trim()) {
       toast.error('Ingrese la clave de activación');
@@ -505,8 +503,53 @@ export default function SettingsView() {
     }
   };
 
+  const profileDirty = !!user && (
+    formData.name !== user.name ||
+    formData.businessName !== user.businessName ||
+    formData.phone !== (user.phone || '') ||
+    formData.address !== (user.address || '') ||
+    formData.businessHours !== (user.businessHours || '') ||
+    formData.businessCode !== (user.businessCode || '')
+  );
+  const salesDirty = !!user && (
+    formData.generateTicket !== user.generateTicket ||
+    formData.ticketMessage !== user.ticketMessage ||
+    currencySettings.usdEnabled !== !!user.usdEnabled ||
+    Number(currencySettings.usdRate) !== Number(user.usdRate ?? 0) ||
+    currencySettings.eurEnabled !== !!user.eurEnabled ||
+    Number(currencySettings.eurRate) !== Number(user.eurRate ?? 0) ||
+    currencySettings.cupTransferEnabled !== !!user.cupTransferEnabled
+  );
+
+  useEffect(() => {
+    const handler = (e: BeforeUnloadEvent) => {
+      if (!profileDirty && !salesDirty) return;
+      e.preventDefault();
+      e.returnValue = '';
+    };
+    window.addEventListener('beforeunload', handler);
+    return () => window.removeEventListener('beforeunload', handler);
+  }, [profileDirty, salesDirty]);
+
   return (
     <>
+      {(profileDirty || salesDirty) && (
+        <div className="fixed bottom-5 left-1/2 z-40 flex -translate-x-1/2 items-center gap-3 rounded-xl border border-warning/40 bg-surface/95 px-4 py-3 shadow-xl backdrop-blur-md">
+          <span className="text-sm text-text">
+            Cambios sin guardar{profileDirty && salesDirty ? ' en perfil y ventas' : profileDirty ? ' en perfil' : ' en ventas'}.
+          </span>
+          {profileDirty && (
+            <Button size="sm" variant="outline" onClick={() => (document.getElementById('settings-profile-form') as HTMLFormElement | null)?.requestSubmit()}>
+              Guardar perfil
+            </Button>
+          )}
+          {salesDirty && (
+            <Button size="sm" onClick={handleSaveSales} disabled={isSavingSales}>
+              Guardar ventas
+            </Button>
+          )}
+        </div>
+      )}
       <div className="space-y-6 max-w-7xl">
         <OfflineLimitBanner moduleName="Configuración" />
         {/* Header */}
@@ -610,7 +653,7 @@ export default function SettingsView() {
               <User className="h-5 w-5 text-primary" />
               Perfil del Usuario
             </h2>
-            <form onSubmit={handleSave} className="space-y-3">
+            <form id="settings-profile-form" onSubmit={handleSave} className="space-y-3">
               <div className="grid gap-3 sm:grid-cols-2">
                 <div className="space-y-1">
                   <Label htmlFor="name" className="text-xs">Nombre</Label>
@@ -701,10 +744,16 @@ export default function SettingsView() {
             Card completo con sub-secciones
             ============================================ */}
         <div className="rounded-xl border border-border/50 bg-surface/80 backdrop-blur-sm p-6 shadow-sm transition-all duration-300 hover:border-primary/30 hover:shadow-[0_0_20px_-5px_rgba(255,193,7,0.15)]">
-          <h2 className="text-lg font-semibold text-text mb-6 flex items-center gap-2">
-            <ShoppingCart className="h-5 w-5 text-primary" />
-            Ventas y Punto de Venta
-          </h2>
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+            <h2 className="text-lg font-semibold text-text flex items-center gap-2">
+              <ShoppingCart className="h-5 w-5 text-primary" />
+              Ventas y Punto de Venta
+            </h2>
+            <Button size="sm" onClick={handleSaveSales} disabled={isOffline || isSavingSales} className="gap-2">
+              <Save className="h-4 w-4" />
+              {isSavingSales ? 'Guardando...' : 'Guardar ventas'}
+            </Button>
+          </div>
           
           <div className="grid gap-6 lg:grid-cols-3">
             {/* 2.1 Ticket */}
