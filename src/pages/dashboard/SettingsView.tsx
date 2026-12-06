@@ -575,7 +575,7 @@ export default function SettingsView() {
                   </div>
                   <div className="rounded-lg border border-warning/30 bg-warning/10 p-3 text-xs text-text-secondary">
                     Al vencer la prueba necesita activar su licencia. Coordine el pago mensual de{' '}
-                    <strong>5,000 CUP</strong> con el vendedor (+53 54523884) y active con su clave.
+                    <strong>$15 USD</strong> con el vendedor (+53 54523884) y active con su clave.
                   </div>
                 </>
               )}
@@ -1388,7 +1388,7 @@ export default function SettingsView() {
                 <p className="font-medium text-text">Código de negocio</p>
                 <p className="mt-1 text-xl font-bold tracking-widest text-primary">{user?.businessCode || '—'}</p>
                 <p className="mt-1 text-xs">
-                  Coordine el pago mensual de <strong>5,000 CUP</strong> con el vendedor (+53 54523884) y
+                  Coordine el pago mensual de <strong>$15 USD</strong> con el vendedor (+53 54523884) y
                   envíe este código para recibir su clave.
                 </p>
               </div>

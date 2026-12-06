@@ -1,6 +1,6 @@
 # Capítulo 4 — Respaldo, restauración y modo offline
 
-**Duración:** 9:14
+**Duración:** 6:07
 **Video:** `InventarioY-Curso-Extendido-04.mp4`
 **Miniatura:** `thumbnail.jpg`
 

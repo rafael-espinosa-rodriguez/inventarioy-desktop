@@ -1,6 +1,6 @@
 # Capítulo 30 — Configuración avanzada
 
-**Duración:** 9:07
+**Duración:** 6:04
 **Video:** `InventarioY-Curso-Extendido-30.mp4`
 **Miniatura:** `thumbnail.jpg`
 

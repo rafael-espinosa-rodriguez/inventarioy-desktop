@@ -16,7 +16,7 @@ function removeDir(dir) {
 }
 
 const DEMO_DIR = process.env.INVENTARIOY_DEMO_DIR || path.join(os.tmpdir(), 'inventarioy-demo');
-removeDir(DEMO_DIR);
+if (process.env.INVENTARIOY_KEEP_DEMO !== '1') removeDir(DEMO_DIR);
 
 const { initDatabase } = await import('../electron/db/index.ts');
 const { createServer } = await import('../electron/server/index.ts');

@@ -1,6 +1,6 @@
 # Capítulo 16 — Devoluciones y anulación de ventas
 
-**Duración:** 8:40
+**Duración:** 5:46
 **Video:** `InventarioY-Curso-Extendido-16.mp4`
 **Miniatura:** `thumbnail.jpg`
 

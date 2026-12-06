@@ -11,94 +11,94 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:05.59,Default,,0,0,0,,{\blur1.5}Capítulo 24: Análisis y\Nauditoría de inventario.
-Dialogue: 0,0:00:05.67,0:00:13.32,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen KPIs, Auditoría, Rotación.
-Dialogue: 0,0:00:13.40,0:00:22.58,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:22.66,0:00:27.03,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:27.81,0:00:35.45,Default,,0,0,0,,{\blur1.5}Análisis muestra valor del inventario,\Ningresos, ganancia bruta y alertas.
-Dialogue: 0,0:00:35.53,0:00:43.71,Default,,0,0,0,,{\blur1.5}La Auditoría de Inventario permite elegir\Nun producto y un rango de fechas para
-Dialogue: 0,0:00:43.79,0:00:46.42,Default,,0,0,0,,{\blur1.5}ver todos sus movimientos.
-Dialogue: 0,0:00:46.50,0:00:53.31,Default,,0,0,0,,{\blur1.5}Úsela para explicar una diferencia\Nde stock o revisar un faltante.
-Dialogue: 0,0:00:53.39,0:01:01.15,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:01.23,0:01:02.43,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:03.18,0:01:09.87,Default,,0,0,0,,{\blur1.5}La Rotación de Inventario indica\Nvelocidad de venta y cobertura.
-Dialogue: 0,0:01:09.95,0:01:17.69,Default,,0,0,0,,{\blur1.5}Compare productos para decidir qué\Ncomprar, qué promocionar y qué dejar de
-Dialogue: 0,0:01:17.77,0:01:18.97,Default,,0,0,0,,{\blur1.5}pedir.
-Dialogue: 0,0:01:19.04,0:01:26.99,Default,,0,0,0,,{\blur1.5}No mire una sola cifra: combine rotación,\Nmargen y stock disponible antes de
-Dialogue: 0,0:01:27.07,0:01:28.27,Default,,0,0,0,,{\blur1.5}decidir.
-Dialogue: 0,0:01:28.34,0:01:36.19,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:36.27,0:01:37.47,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:38.24,0:01:40.02,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:40.10,0:01:43.49,Default,,0,0,0,,{\blur1.5}Primero: Mirar una sola cifra.
-Dialogue: 0,0:01:43.57,0:01:46.97,Default,,0,0,0,,{\blur1.5}Segundo: No revisar auditoría.
-Dialogue: 0,0:01:47.05,0:01:49.99,Default,,0,0,0,,{\blur1.5}Tercero: Ignorar rotación.
-Dialogue: 0,0:01:50.07,0:01:59.03,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:01:59.11,0:02:06.69,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:07.47,0:02:09.50,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:09.58,0:02:12.11,Default,,0,0,0,,{\blur1.5}Primero: Cruzar KPIs.
-Dialogue: 0,0:02:12.19,0:02:15.72,Default,,0,0,0,,{\blur1.5}Segundo: Auditar diferencias.
-Dialogue: 0,0:02:15.80,0:02:18.96,Default,,0,0,0,,{\blur1.5}Tercero: Revisar rotación.
-Dialogue: 0,0:02:19.04,0:02:28.05,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:28.13,0:02:30.66,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:31.44,0:02:32.88,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:32.96,0:02:39.42,Default,,0,0,0,,{\blur1.5}Se audita un faltante y se\Ndescubre una salida sin registro.
-Dialogue: 0,0:02:39.50,0:02:47.37,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:02:47.45,0:02:54.02,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:02:54.80,0:02:57.06,Default,,0,0,0,,{\blur1.5}Ejercicio uno: KPIs.
-Dialogue: 0,0:02:57.14,0:03:06.45,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:06.53,0:03:11.62,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:11.70,0:03:18.43,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:19.21,0:03:22.13,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Auditoría.
-Dialogue: 0,0:03:22.21,0:03:31.48,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:31.56,0:03:41.08,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:41.16,0:03:42.52,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:43.30,0:03:46.09,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Rotación.
-Dialogue: 0,0:03:46.17,0:03:53.11,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:03:53.19,0:04:00.01,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:00.09,0:04:07.49,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:08.27,0:04:11.57,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:11.65,0:04:20.33,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:20.41,0:04:21.73,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:21.81,0:04:31.07,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:31.15,0:04:33.64,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:34.42,0:04:42.40,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: KPIs; Auditoría; Rotación.
-Dialogue: 0,0:04:42.48,0:04:51.43,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:04:51.51,0:04:58.75,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:04:59.53,0:05:00.84,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:00.92,0:05:08.25,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted\Npodrá KPIs; Auditoría; Rotación.
-Dialogue: 0,0:05:08.33,0:05:16.01,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:16.79,0:05:18.72,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:18.80,0:05:24.48,Default,,0,0,0,,{\blur1.5}Repase estas ideas: KPIs;\NAuditoría; Rotación.
-Dialogue: 0,0:05:24.56,0:05:34.01,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:34.09,0:05:35.51,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:36.29,0:05:38.34,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:38.42,0:05:47.22,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:05:47.30,0:05:51.00,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:05:51.08,0:05:58.22,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:05:58.100,0:06:01.11,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:01.19,0:06:06.59,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:06.67,0:06:14.13,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:14.21,0:06:23.51,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:23.59,0:06:24.97,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:25.75,0:06:27.10,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:27.18,0:06:35.78,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:35.86,0:06:43.28,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:06:43.36,0:06:50.66,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:06:51.44,0:06:53.50,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:06:53.58,0:07:01.96,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:02.04,0:07:10.42,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:10.50,0:07:15.61,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:16.39,0:07:18.91,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:18.99,0:07:21.26,Default,,0,0,0,,{\blur1.5}¿Qué es auditoría?
-Dialogue: 0,0:07:21.34,0:07:23.47,Default,,0,0,0,,{\blur1.5}¿Qué es rotación?
-Dialogue: 0,0:07:23.55,0:07:25.82,Default,,0,0,0,,{\blur1.5}¿Dónde veo margen?
-Dialogue: 0,0:07:25.90,0:07:36.24,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:37.02,0:07:38.75,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:38.83,0:07:48.05,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:07:48.13,0:07:51.07,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:07:51.15,0:07:54.69,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:07:55.47,0:07:58.44,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 24.
-Dialogue: 0,0:07:58.52,0:08:03.02,Default,,0,0,0,,{\blur1.5}Recuerde: KPIs, Auditoría, Rotación.
-Dialogue: 0,0:08:03.10,0:08:13.06,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:13.84,0:08:16.36,Default,,0,0,0,,{\blur1.5}Fin del capítulo 24.
-Dialogue: 0,0:08:16.44,0:08:23.51,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NGráficos y evolución de ventas.
+Dialogue: 0,0:00:00.05,0:00:03.70,Default,,0,0,0,,{\blur1.5}Capítulo 24: Análisis y\Nauditoría de inventario.
+Dialogue: 0,0:00:03.78,0:00:08.82,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen KPIs, Auditoría, Rotación.
+Dialogue: 0,0:00:08.90,0:00:14.95,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:15.03,0:00:17.90,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:18.68,0:00:23.67,Default,,0,0,0,,{\blur1.5}Análisis muestra valor del inventario,\Ningresos, ganancia bruta y alertas.
+Dialogue: 0,0:00:23.75,0:00:29.08,Default,,0,0,0,,{\blur1.5}La Auditoría de Inventario permite elegir\Nun producto y un rango de fechas para
+Dialogue: 0,0:00:29.16,0:00:30.86,Default,,0,0,0,,{\blur1.5}ver todos sus movimientos.
+Dialogue: 0,0:00:30.94,0:00:35.38,Default,,0,0,0,,{\blur1.5}Úsela para explicar una diferencia\Nde stock o revisar un faltante.
+Dialogue: 0,0:00:35.46,0:00:40.52,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:40.60,0:00:41.80,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:42.12,0:00:46.49,Default,,0,0,0,,{\blur1.5}La Rotación de Inventario indica\Nvelocidad de venta y cobertura.
+Dialogue: 0,0:00:46.57,0:00:51.64,Default,,0,0,0,,{\blur1.5}Compare productos para decidir qué\Ncomprar, qué promocionar y qué dejar de
+Dialogue: 0,0:00:51.72,0:00:52.92,Default,,0,0,0,,{\blur1.5}pedir.
+Dialogue: 0,0:00:52.55,0:00:57.76,Default,,0,0,0,,{\blur1.5}No mire una sola cifra: combine rotación,\Nmargen y stock disponible antes de
+Dialogue: 0,0:00:57.84,0:00:59.04,Default,,0,0,0,,{\blur1.5}decidir.
+Dialogue: 0,0:00:58.67,0:01:03.81,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:03.89,0:01:05.09,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:05.42,0:01:06.62,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:06.67,0:01:08.92,Default,,0,0,0,,{\blur1.5}Primero: Mirar una sola cifra.
+Dialogue: 0,0:01:09.00,0:01:11.26,Default,,0,0,0,,{\blur1.5}Segundo: No revisar auditoría.
+Dialogue: 0,0:01:11.34,0:01:13.29,Default,,0,0,0,,{\blur1.5}Tercero: Ignorar rotación.
+Dialogue: 0,0:01:13.37,0:01:19.36,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:19.44,0:01:24.51,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:25.29,0:01:26.61,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:26.69,0:01:28.33,Default,,0,0,0,,{\blur1.5}Primero: Cruzar KPIs.
+Dialogue: 0,0:01:28.41,0:01:30.72,Default,,0,0,0,,{\blur1.5}Segundo: Auditar diferencias.
+Dialogue: 0,0:01:30.80,0:01:32.86,Default,,0,0,0,,{\blur1.5}Tercero: Revisar rotación.
+Dialogue: 0,0:01:32.94,0:01:38.87,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:38.95,0:01:40.60,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:41.38,0:01:42.58,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:42.38,0:01:46.57,Default,,0,0,0,,{\blur1.5}Se audita un faltante y se\Ndescubre una salida sin registro.
+Dialogue: 0,0:01:46.65,0:01:51.78,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:01:51.86,0:01:56.13,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:01:56.91,0:01:58.36,Default,,0,0,0,,{\blur1.5}Ejercicio uno: KPIs.
+Dialogue: 0,0:01:58.44,0:02:04.50,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:04.58,0:02:07.87,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:07.95,0:02:12.32,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:13.10,0:02:14.97,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Auditoría.
+Dialogue: 0,0:02:15.05,0:02:21.04,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:21.12,0:02:27.27,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:27.35,0:02:28.55,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:28.98,0:02:30.75,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Rotación.
+Dialogue: 0,0:02:30.83,0:02:35.27,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:35.35,0:02:39.72,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:39.80,0:02:44.53,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:45.31,0:02:47.43,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:47.51,0:02:53.11,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:02:53.19,0:02:54.39,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:02:54.10,0:03:00.08,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:00.16,0:03:01.75,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:02.53,0:03:07.65,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: KPIs; Auditoría; Rotación.
+Dialogue: 0,0:03:07.73,0:03:13.48,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:13.56,0:03:18.21,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:18.99,0:03:20.19,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:19.92,0:03:24.79,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted\Npodrá KPIs; Auditoría; Rotación.
+Dialogue: 0,0:03:24.87,0:03:29.97,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:30.75,0:03:31.98,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:32.06,0:03:35.75,Default,,0,0,0,,{\blur1.5}Repase estas ideas: KPIs;\NAuditoría; Rotación.
+Dialogue: 0,0:03:35.83,0:03:41.98,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:42.06,0:03:43.26,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:43.75,0:03:45.05,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:45.13,0:03:50.80,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:03:50.88,0:03:53.26,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:03:53.34,0:03:57.94,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:03:58.72,0:04:00.05,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:00.13,0:04:03.59,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:03.67,0:04:08.46,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:08.54,0:04:14.52,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:14.60,0:04:15.80,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:16.24,0:04:17.44,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:17.17,0:04:22.79,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:22.87,0:04:27.71,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:27.79,0:04:32.55,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:33.33,0:04:34.64,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:34.72,0:04:40.16,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:40.24,0:04:45.68,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:04:45.76,0:04:49.07,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:04:49.85,0:04:51.49,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:04:51.57,0:04:53.04,Default,,0,0,0,,{\blur1.5}¿Qué es auditoría?
+Dialogue: 0,0:04:53.12,0:04:54.50,Default,,0,0,0,,{\blur1.5}¿Qué es rotación?
+Dialogue: 0,0:04:54.58,0:04:56.05,Default,,0,0,0,,{\blur1.5}¿Dónde veo margen?
+Dialogue: 0,0:04:56.13,0:05:02.94,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:03.72,0:05:04.92,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:04.91,0:05:10.92,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:11.00,0:05:12.90,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:12.98,0:05:15.28,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:16.06,0:05:17.96,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 24.
+Dialogue: 0,0:05:18.04,0:05:20.93,Default,,0,0,0,,{\blur1.5}Recuerde: KPIs, Auditoría, Rotación.
+Dialogue: 0,0:05:21.01,0:05:27.45,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:28.23,0:05:29.89,Default,,0,0,0,,{\blur1.5}Fin del capítulo 24.
+Dialogue: 0,0:05:29.97,0:05:34.65,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NGráficos y evolución de ventas.

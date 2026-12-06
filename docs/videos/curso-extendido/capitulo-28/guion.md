@@ -1,6 +1,6 @@
 # Capítulo 28 — RRHH II: nómina y captación
 
-**Duración:** 8:41
+**Duración:** 5:46
 **Video:** `InventarioY-Curso-Extendido-28.mp4`
 **Miniatura:** `thumbnail.jpg`
 

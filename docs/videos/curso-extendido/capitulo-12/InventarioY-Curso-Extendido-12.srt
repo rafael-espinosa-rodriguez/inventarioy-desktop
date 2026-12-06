@@ -1,453 +1,453 @@
 1
-00:00:00,050 --> 00:00:05,610
+00:00:00,050 --> 00:00:03,576
 Capítulo 12: Punto de
 venta: catálogo y carrito.
 
 2
-00:00:05,690 --> 00:00:15,009
+00:00:03,656 --> 00:00:09,587
 En este capítulo vamos a profundizar en
 Búsqueda y escáner, Carrito, Descuentos.
 
 3
-00:00:15,089 --> 00:00:24,291
+00:00:09,667 --> 00:00:15,522
 No veremos solo dónde están los botones:
 entenderemos cuándo usar cada función,
 
 4
-00:00:24,371 --> 00:00:28,756
+00:00:15,602 --> 00:00:18,377
 qué datos mueve y cómo evitar errores.
 
 5
-00:00:29,536 --> 00:00:34,927
+00:00:19,157 --> 00:00:22,737
 En Ventas busque por nombre,
 SKU o código de barras.
 
 6
-00:00:35,007 --> 00:00:39,452
+00:00:22,817 --> 00:00:25,764
 Use el lector USB, la cámara o el buscador.
 
 7
-00:00:39,532 --> 00:00:47,343
+00:00:25,844 --> 00:00:31,043
 El catálogo muestra el precio de la
 lista del rol y el tránsito disponible.
 
 8
-00:00:47,423 --> 00:00:55,550
+00:00:31,123 --> 00:00:36,533
 Pulse un producto para agregarlo al
 carrito y ajuste la cantidad respetando su
 
 9
-00:00:55,630 --> 00:00:56,830
+00:00:36,613 --> 00:00:37,813
 unidad.
 
 10
-00:00:56,892 --> 00:01:04,704
+00:00:37,457 --> 00:00:42,656
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 11
-00:01:04,784 --> 00:01:05,984
+00:00:42,736 --> 00:00:43,936
 continuar.
 
 12
-00:01:06,746 --> 00:01:13,143
+00:00:44,281 --> 00:00:48,511
 El carrito calcula subtotal,
 ganancia y total en tiempo real.
 
 13
-00:01:13,223 --> 00:01:19,939
+00:00:48,591 --> 00:00:53,033
 Aplique descuento por ítem con
 su motivo o un descuento general.
 
 14
-00:01:20,019 --> 00:01:25,673
+00:00:53,113 --> 00:00:56,849
 El total se actualiza y el
 ticket refleja cada ajuste.
 
 15
-00:01:25,753 --> 00:01:34,167
+00:00:56,929 --> 00:01:02,501
 Antes de cobrar, revise cantidades y
 precios: el POS no permite vender más de lo
 
 16
-00:01:34,247 --> 00:01:36,609
+00:01:02,581 --> 00:01:04,127
 disponible en tránsito.
 
 17
-00:01:36,689 --> 00:01:44,573
+00:01:04,207 --> 00:01:09,426
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 18
-00:01:44,653 --> 00:01:45,853
+00:01:09,506 --> 00:01:10,706
 continuar.
 
 19
-00:01:46,627 --> 00:01:51,321
+00:01:11,054 --> 00:01:14,178
 Al pulsar Agregar Venta se abre el resumen.
 
 20
-00:01:51,401 --> 00:01:55,761
+00:01:14,258 --> 00:01:17,158
 Elija tipo de venta, vendedor y cliente.
 
 21
-00:01:55,841 --> 00:02:00,313
+00:01:17,238 --> 00:01:20,213
 Registre el desglose del pago y confirme.
 
 22
-00:02:00,393 --> 00:02:05,864
+00:01:20,293 --> 00:01:23,939
 Si falta dinero o hay
 sobrepago, el sistema avisa.
 
 23
-00:02:05,944 --> 00:02:12,192
+00:01:24,019 --> 00:01:28,186
 El ticket y el PDF quedan
 listos para imprimir o guardar.
 
 24
-00:02:12,272 --> 00:02:20,519
+00:01:28,266 --> 00:01:33,774
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 25
-00:02:20,599 --> 00:02:21,851
+00:01:33,854 --> 00:01:35,054
 continuar.
 
 26
-00:02:22,631 --> 00:02:24,409
+00:01:35,448 --> 00:01:36,648
 Errores comunes.
 
 27
-00:02:24,489 --> 00:02:28,474
+00:01:36,662 --> 00:01:39,239
 Primero: Vender sin revisar unidad.
 
 28
-00:02:28,554 --> 00:02:31,958
+00:01:39,319 --> 00:01:41,515
 Segundo: Descuento sin motivo.
 
 29
-00:02:32,038 --> 00:02:37,184
+00:01:41,595 --> 00:01:44,930
 Tercero: No revisar el
 total antes de cobrar.
 
 30
-00:02:37,264 --> 00:02:46,243
+00:01:45,010 --> 00:01:50,850
 Cualquiera de estos errores afecta el
 inventario, el dinero o la trazabilidad.
 
 31
-00:02:46,323 --> 00:02:53,908
+00:01:50,930 --> 00:01:55,858
 Revise siempre dos veces antes de
 confirmar una operación crítica.
 
 32
-00:02:54,688 --> 00:02:56,667
+00:01:56,638 --> 00:01:57,922
 Buenas prácticas.
 
 33
-00:02:56,747 --> 00:02:59,937
+00:01:58,002 --> 00:02:00,087
 Primero: Buscar por código.
 
 34
-00:03:00,017 --> 00:03:02,965
+00:02:00,167 --> 00:02:02,093
 Segundo: Revisar carrito.
 
 35
-00:03:03,045 --> 00:03:06,115
+00:02:02,173 --> 00:02:04,178
 Tercero: Confirmar ticket.
 
 36
-00:03:06,195 --> 00:03:14,956
+00:02:04,258 --> 00:02:10,033
 Aplique estas rutinas en cada turno:
 la constancia vale más que cualquier
 
 37
-00:03:15,036 --> 00:03:17,500
+00:02:10,113 --> 00:02:11,718
 corrección posterior.
 
 38
-00:03:18,280 --> 00:03:19,628
+00:02:12,498 --> 00:02:13,698
 Caso práctico.
 
 39
-00:03:19,708 --> 00:03:26,666
+00:02:13,449 --> 00:02:18,059
 Se venden tres productos, se aplica
 descuento por ítem y se cobra con
 
 40
-00:03:26,746 --> 00:03:28,094
+00:02:18,139 --> 00:02:19,339
 transferencia.
 
 41
-00:03:28,174 --> 00:03:35,540
+00:02:19,091 --> 00:02:23,973
 Observe cómo la decisión correcta deja
 evidencia, protege el inventario y
 
 42
-00:03:35,620 --> 00:03:41,762
+00:02:24,053 --> 00:02:28,119
 permite explicar el resultado
 a cualquier persona del equipo.
 
 43
-00:03:42,542 --> 00:03:46,318
+00:02:28,899 --> 00:02:31,344
 Ejercicio uno: Búsqueda y escáner.
 
 44
-00:03:46,398 --> 00:03:55,393
+00:02:31,424 --> 00:02:37,284
 Abra el módulo correspondiente, realice
 la tarea con datos de prueba y verifique
 
 45
-00:03:55,473 --> 00:04:00,384
+00:02:37,364 --> 00:02:40,551
 el resultado en la pantalla y en el reporte.
 
 46
-00:04:00,464 --> 00:04:06,964
+00:02:40,631 --> 00:02:44,858
 Si algo no coincide, no continúe:
 revise el paso anterior.
 
 47
-00:04:07,744 --> 00:04:10,444
+00:02:45,638 --> 00:02:47,354
 Ejercicio dos: Carrito.
 
 48
-00:04:10,524 --> 00:04:19,872
+00:02:47,434 --> 00:02:53,447
 Repita la tarea cambiando un dato: una
 unidad, una fecha, un rol o una moneda.
 
 49
-00:04:19,952 --> 00:04:29,543
+00:02:53,527 --> 00:02:59,695
 Compruebe que el sistema valida el cambio
 y que el historial refleja exactamente
 
 50
-00:04:29,623 --> 00:04:30,993
+00:02:59,775 --> 00:03:00,975
 lo que hizo.
 
 51
-00:04:31,773 --> 00:04:34,774
+00:03:01,413 --> 00:03:03,325
 Ejercicio tres: Descuentos.
 
 52
-00:04:34,854 --> 00:04:41,735
+00:03:03,405 --> 00:03:07,825
 Practique el flujo completo
 desde el inicio hasta el reporte.
 
 53
-00:04:41,815 --> 00:04:48,582
+00:03:07,905 --> 00:03:12,252
 Documente el resultado y compare
 con la teoría del capítulo.
 
 54
-00:04:48,662 --> 00:04:55,999
+00:03:12,332 --> 00:03:17,048
 Esta repetición es lo que convierte
 el conocimiento en habilidad.
 
 55
-00:04:56,779 --> 00:05:00,144
+00:03:17,828 --> 00:03:19,945
 Ejercicio final del capítulo.
 
 56
-00:05:00,224 --> 00:05:09,053
+00:03:20,025 --> 00:03:25,626
 Repita el flujo con un caso distinto,
 verifique los totales y documente qué
 
 57
-00:05:09,133 --> 00:05:10,479
+00:03:25,706 --> 00:03:26,906
 aprendió.
 
 58
-00:05:10,559 --> 00:05:19,981
+00:03:26,615 --> 00:03:32,595
 Si puede explicar cada paso a un compañero,
 ya domina esta función y puede pasar
 
 59
-00:05:20,061 --> 00:05:22,595
+00:03:32,675 --> 00:03:34,262
 al siguiente capítulo.
 
 60
-00:05:23,375 --> 00:05:32,849
+00:03:35,042 --> 00:03:41,314
 Antes de continuar, confirme que puede:
 Búsqueda y escáner; Carrito; Descuentos.
 
 61
-00:05:32,929 --> 00:05:41,687
+00:03:41,394 --> 00:03:47,189
 Si alguna tarea no le sale sin ayuda,
 repita el capítulo y los ejercicios.
 
 62
-00:05:41,767 --> 00:05:48,853
+00:03:47,269 --> 00:03:51,952
 No avance con dudas: cada
 capítulo es la base del siguiente.
 
 63
-00:05:49,633 --> 00:05:50,937
+00:03:52,732 --> 00:03:53,932
 Objetivos.
 
 64
-00:05:51,017 --> 00:05:59,932
+00:03:53,632 --> 00:03:59,397
 Al terminar este capítulo usted podrá
 Búsqueda y escáner; Carrito; Descuentos.
 
 65
-00:06:00,012 --> 00:06:07,658
+00:03:59,477 --> 00:04:04,418
 Tome nota de cada objetivo y
 compruébelo al final con el checklist.
 
 66
-00:06:08,438 --> 00:06:10,343
+00:04:05,198 --> 00:04:06,407
 Conceptos clave.
 
 67
-00:06:10,423 --> 00:06:17,787
+00:04:06,487 --> 00:04:11,238
 Repase estas ideas: Búsqueda y
 escáner; Carrito; Descuentos.
 
 68
-00:06:17,867 --> 00:06:27,215
+00:04:11,318 --> 00:04:17,358
 No memorice botones: entienda qué dato
 entra, qué se guarda y qué reporte se
 
 69
-00:06:27,295 --> 00:06:28,704
+00:04:17,438 --> 00:04:18,638
 afecta.
 
 70
-00:06:29,484 --> 00:06:31,534
+00:04:19,104 --> 00:04:20,417
 Flujo recomendado.
 
 71
-00:06:31,614 --> 00:06:40,407
+00:04:20,497 --> 00:04:26,219
 Primero prepare los datos; después
 ejecute la operación; luego verifique el
 
 72
-00:06:40,487 --> 00:06:44,193
+00:04:26,299 --> 00:04:28,695
 resultado; finalmente documente.
 
 73
-00:06:44,273 --> 00:06:51,410
+00:04:28,775 --> 00:04:33,414
 Este orden evita duplicados,
 faltantes y ventas mal cobradas.
 
 74
-00:06:52,190 --> 00:06:54,236
+00:04:34,194 --> 00:04:35,518
 Datos y auditoría.
 
 75
-00:06:54,316 --> 00:06:59,549
+00:04:35,598 --> 00:04:39,027
 Cada operación deja
 fecha, usuario y detalle.
 
 76
-00:06:59,629 --> 00:07:06,871
+00:04:39,107 --> 00:04:43,863
 Por eso es importante usar el
 rol correcto y no compartir PIN.
 
 77
-00:07:06,951 --> 00:07:15,963
+00:04:43,943 --> 00:04:49,868
 Si algo sale mal, el historial permite
 reconstruir lo ocurrido y corregir con
 
 78
-00:07:16,043 --> 00:07:17,380
+00:04:49,948 --> 00:04:51,148
 evidencia.
 
 79
-00:07:18,160 --> 00:07:19,490
+00:04:51,584 --> 00:04:52,784
 Integración.
 
 80
-00:07:19,570 --> 00:07:28,064
+00:04:52,513 --> 00:04:58,086
 Este módulo se relaciona con almacén,
 ventas, caja, reportes y auditoría.
 
 81
-00:07:28,144 --> 00:07:35,464
+00:04:58,166 --> 00:05:02,964
 Un dato mal puesto aquí aparece
 como diferencia en otro módulo.
 
 82
-00:07:35,544 --> 00:07:42,746
+00:05:03,044 --> 00:05:07,765
 Revise siempre el efecto completo,
 no solo la pantalla actual.
 
 83
-00:07:43,526 --> 00:07:45,587
+00:05:08,545 --> 00:05:09,864
 Control de calidad.
 
 84
-00:07:45,667 --> 00:07:54,038
+00:05:09,944 --> 00:05:15,386
 Antes de cerrar el día revise totales,
 movimientos, devoluciones y alertas.
 
 85
-00:07:54,118 --> 00:08:02,488
+00:05:15,466 --> 00:05:20,909
 Si encuentra una diferencia, investigue
 el origen y registre la corrección.
 
 86
-00:08:02,568 --> 00:08:07,671
+00:05:20,989 --> 00:05:24,296
 Nunca oculte un problema
 borrando información.
 
 87
-00:08:08,451 --> 00:08:10,904
+00:05:25,076 --> 00:05:26,659
 Preguntas de repaso.
 
 88
-00:08:10,984 --> 00:08:13,564
+00:05:26,739 --> 00:05:28,405
 ¿Cómo uso el escáner?
 
 89
-00:08:13,644 --> 00:08:15,590
+00:05:28,485 --> 00:05:29,735
 ¿Cómo descuento?
 
 90
-00:08:15,670 --> 00:08:19,263
+00:05:29,815 --> 00:05:32,146
 ¿Qué pasa si no hay tránsito?
 
 91
-00:08:19,343 --> 00:08:29,394
+00:05:32,226 --> 00:05:38,797
 Responda cada una en voz alta; si duda,
 vuelva al ejemplo y repita el ejercicio.
 
 92
-00:08:30,174 --> 00:08:31,914
+00:05:39,577 --> 00:05:40,777
 Práctica final.
 
 93
-00:08:31,994 --> 00:08:41,258
+00:05:40,774 --> 00:05:46,839
 Repita el flujo completo con datos
 distintos, revise el reporte y explique el
 
 94
-00:08:41,338 --> 00:08:44,291
+00:05:46,919 --> 00:05:48,834
 resultado a un compañero.
 
 95
-00:08:44,371 --> 00:08:47,932
+00:05:48,914 --> 00:05:51,228
 Si puede enseñarlo, lo domina.
 
 96
-00:08:48,712 --> 00:08:51,415
+00:05:52,008 --> 00:05:53,726
 Resumen del capítulo 12.
 
 97
-00:08:51,495 --> 00:08:57,214
+00:05:53,806 --> 00:05:57,473
 Recuerde: Búsqueda y
 escáner, Carrito, Descuentos.
 
 98
-00:08:57,294 --> 00:09:06,377
+00:05:57,553 --> 00:06:03,392
 Aplique estos pasos en su negocio, revise
 los reportes y conserve la evidencia.
 
 99
-00:09:07,157 --> 00:09:09,961
+00:06:04,172 --> 00:06:05,964
 Fin del capítulo 12.
 
 100
-00:09:10,041 --> 00:09:19,480
+00:06:06,044 --> 00:06:12,141
 En el próximo capítulo: Pagos:
 efectivo, transferencia, USD y EUR.

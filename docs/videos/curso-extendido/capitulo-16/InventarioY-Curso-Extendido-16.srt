@@ -1,419 +1,419 @@
 1
-00:00:00,050 --> 00:00:05,480
+00:00:00,050 --> 00:00:03,555
 Capítulo 16: Devoluciones
 y anulación de ventas.
 
 2
-00:00:05,560 --> 00:00:13,399
+00:00:03,635 --> 00:00:08,709
 En este capítulo vamos a profundizar
 en Devolución, Merma, Anulación.
 
 3
-00:00:13,479 --> 00:00:22,467
+00:00:08,789 --> 00:00:14,610
 No veremos solo dónde están los botones:
 entenderemos cuándo usar cada función,
 
 4
-00:00:22,547 --> 00:00:26,829
+00:00:14,690 --> 00:00:17,448
 qué datos mueve y cómo evitar errores.
 
 5
-00:00:27,609 --> 00:00:35,856
+00:00:18,228 --> 00:00:23,579
 Desde una venta del turno puede registrar
 una devolución: elija cantidades y si
 
 6
-00:00:35,936 --> 00:00:41,653
+00:00:23,659 --> 00:00:27,361
 el producto vuelve a tránsito
 o se registra como merma.
 
 7
-00:00:41,733 --> 00:00:50,085
+00:00:27,441 --> 00:00:32,861
 La devolución con reposición no sube al
 almacén, porque la venta había consumido
 
 8
-00:00:50,165 --> 00:00:51,365
+00:00:32,941 --> 00:00:34,141
 tránsito.
 
 9
-00:00:51,430 --> 00:00:53,985
+00:00:33,766 --> 00:00:35,405
 El motivo queda auditado.
 
 10
-00:00:54,065 --> 00:01:01,890
+00:00:35,485 --> 00:00:40,561
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 11
-00:01:01,970 --> 00:01:03,170
+00:00:40,641 --> 00:00:41,841
 continuar.
 
 12
-00:01:03,935 --> 00:01:11,445
+00:00:42,166 --> 00:00:47,085
 La anulación pide un motivo obligatorio
 y solo la pueden hacer dueño o
 
 13
-00:01:11,525 --> 00:01:12,747
+00:00:47,165 --> 00:00:48,365
 supervisor.
 
 14
-00:01:12,827 --> 00:01:21,313
+00:00:48,022 --> 00:00:53,584
 Repone los productos a tránsito y la
 venta deja de contar en totales y cierres,
 
 15
-00:01:21,393 --> 00:01:24,674
+00:00:53,664 --> 00:00:55,797
 pero permanece en el historial.
 
 16
-00:01:24,754 --> 00:01:32,915
+00:00:55,877 --> 00:01:01,225
 No anule para ocultar errores: use la
 figura correcta y documente el motivo.
 
 17
-00:01:32,995 --> 00:01:41,048
+00:01:01,305 --> 00:01:06,581
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 18
-00:01:41,128 --> 00:01:42,349
+00:01:06,661 --> 00:01:07,861
 continuar.
 
 19
-00:01:43,129 --> 00:01:44,891
+00:01:08,218 --> 00:01:09,418
 Errores comunes.
 
 20
-00:01:44,971 --> 00:01:49,265
+00:01:09,422 --> 00:01:12,202
 Primero: Anular para ocultar un error.
 
 21
-00:01:49,345 --> 00:01:53,409
+00:01:12,282 --> 00:01:14,911
 Segundo: Devolver más de lo vendido.
 
 22
-00:01:53,489 --> 00:01:56,517
+00:01:14,991 --> 00:01:16,943
 Tercero: No indicar motivo.
 
 23
-00:01:56,597 --> 00:02:05,496
+00:01:17,023 --> 00:01:22,813
 Cualquiera de estos errores afecta el
 inventario, el dinero o la trazabilidad.
 
 24
-00:02:05,576 --> 00:02:13,094
+00:01:22,893 --> 00:01:27,780
 Revise siempre dos veces antes de
 confirmar una operación crítica.
 
 25
-00:02:13,874 --> 00:02:15,845
+00:01:28,560 --> 00:01:29,845
 Buenas prácticas.
 
 26
-00:02:15,925 --> 00:02:19,947
+00:01:29,925 --> 00:01:32,573
 Primero: Usar devolución correcta.
 
 27
-00:02:20,027 --> 00:02:23,084
+00:01:32,653 --> 00:01:34,660
 Segundo: Registrar motivo.
 
 28
-00:02:23,164 --> 00:02:26,342
+00:01:34,740 --> 00:01:36,827
 Tercero: Revisar auditoría.
 
 29
-00:02:26,422 --> 00:02:35,150
+00:01:36,907 --> 00:01:42,686
 Aplique estas rutinas en cada turno:
 la constancia vale más que cualquier
 
 30
-00:02:35,230 --> 00:02:37,684
+00:01:42,766 --> 00:01:44,371
 corrección posterior.
 
 31
-00:02:38,464 --> 00:02:39,953
+00:01:45,151 --> 00:01:46,351
 Caso práctico.
 
 32
-00:02:40,033 --> 00:02:48,249
+00:01:46,177 --> 00:01:51,522
 Se devuelve un producto dañado como
 merma y se anula otra venta con motivo
 
 33
-00:02:48,329 --> 00:02:49,594
+00:01:51,602 --> 00:01:52,802
 documentado.
 
 34
-00:02:49,674 --> 00:02:57,778
+00:01:52,481 --> 00:01:57,752
 Observe cómo la decisión correcta deja
 evidencia, protege el inventario y
 
 35
-00:02:57,858 --> 00:03:04,616
+00:01:57,832 --> 00:02:02,224
 permite explicar el resultado
 a cualquier persona del equipo.
 
 36
-00:03:05,396 --> 00:03:08,382
+00:02:03,004 --> 00:02:04,927
 Ejercicio uno: Devolución.
 
 37
-00:03:08,462 --> 00:03:17,814
+00:02:05,007 --> 00:02:11,091
 Abra el módulo correspondiente, realice
 la tarea con datos de prueba y verifique
 
 38
-00:03:17,894 --> 00:03:23,003
+00:02:11,171 --> 00:02:14,482
 el resultado en la pantalla y en el reporte.
 
 39
-00:03:23,083 --> 00:03:29,841
+00:02:14,562 --> 00:02:18,951
 Si algo no coincide, no continúe:
 revise el paso anterior.
 
 40
-00:03:30,621 --> 00:03:33,094
+00:02:19,731 --> 00:02:21,315
 Ejercicio dos: Merma.
 
 41
-00:03:33,174 --> 00:03:42,573
+00:02:21,395 --> 00:02:27,494
 Repita la tarea cambiando un dato: una
 unidad, una fecha, un rol o una moneda.
 
 42
-00:03:42,653 --> 00:03:52,296
+00:02:27,574 --> 00:02:33,833
 Compruebe que el sistema valida el cambio
 y que el historial refleja exactamente
 
 43
-00:03:52,376 --> 00:03:53,755
+00:02:33,913 --> 00:02:35,113
 lo que hizo.
 
 44
-00:03:54,535 --> 00:03:57,430
+00:02:35,564 --> 00:02:37,444
 Ejercicio tres: Anulación.
 
 45
-00:03:57,510 --> 00:04:04,410
+00:02:37,524 --> 00:02:42,042
 Practique el flujo completo
 desde el inicio hasta el reporte.
 
 46
-00:04:04,490 --> 00:04:11,276
+00:02:42,122 --> 00:02:46,565
 Documente el resultado y compare
 con la teoría del capítulo.
 
 47
-00:04:11,356 --> 00:04:18,715
+00:02:46,645 --> 00:02:51,466
 Esta repetición es lo que convierte
 el conocimiento en habilidad.
 
 48
-00:04:19,495 --> 00:04:22,802
+00:02:52,246 --> 00:02:54,373
 Ejercicio final del capítulo.
 
 49
-00:04:22,882 --> 00:04:31,563
+00:02:54,453 --> 00:03:00,083
 Repita el flujo con un caso distinto,
 verifique los totales y documente qué
 
 50
-00:04:31,643 --> 00:04:32,965
+00:03:00,163 --> 00:03:01,363
 aprendió.
 
 51
-00:04:33,045 --> 00:04:42,310
+00:03:01,076 --> 00:03:07,087
 Si puede explicar cada paso a un compañero,
 ya domina esta función y puede pasar
 
 52
-00:04:42,390 --> 00:04:44,880
+00:03:07,167 --> 00:03:08,761
 al siguiente capítulo.
 
 53
-00:04:45,660 --> 00:04:54,039
+00:03:09,541 --> 00:03:14,909
 Antes de continuar, confirme que
 puede: Devolución; Merma; Anulación.
 
 54
-00:04:54,119 --> 00:05:03,110
+00:03:14,989 --> 00:03:20,751
 Si alguna tarea no le sale sin ayuda,
 repita el capítulo y los ejercicios.
 
 55
-00:05:03,190 --> 00:05:10,466
+00:03:20,831 --> 00:03:25,488
 No avance con dudas: cada
 capítulo es la base del siguiente.
 
 56
-00:05:11,246 --> 00:05:12,545
+00:03:26,268 --> 00:03:27,468
 Objetivos.
 
 57
-00:05:12,625 --> 00:05:20,246
+00:03:27,188 --> 00:03:32,247
 Al terminar este capítulo usted
 podrá Devolución; Merma; Anulación.
 
 58
-00:05:20,326 --> 00:05:27,947
+00:03:32,327 --> 00:03:37,385
 Tome nota de cada objetivo y
 compruébelo al final con el checklist.
 
 59
-00:05:28,727 --> 00:05:30,640
+00:03:38,165 --> 00:03:39,378
 Conceptos clave.
 
 60
-00:05:30,720 --> 00:05:36,743
+00:03:39,458 --> 00:03:43,335
 Repase estas ideas:
 Devolución; Merma; Anulación.
 
 61
-00:05:36,823 --> 00:05:46,209
+00:03:43,415 --> 00:03:49,474
 No memorice botones: entienda qué dato
 entra, qué se guarda y qué reporte se
 
 62
-00:05:46,289 --> 00:05:47,704
+00:03:49,554 --> 00:03:50,754
 afecta.
 
 63
-00:05:48,484 --> 00:05:50,572
+00:03:51,223 --> 00:03:52,522
 Flujo recomendado.
 
 64
-00:05:50,652 --> 00:05:59,604
+00:03:52,602 --> 00:03:58,268
 Primero prepare los datos; después
 ejecute la operación; luego verifique el
 
 65
-00:05:59,684 --> 00:06:03,458
+00:03:58,348 --> 00:04:00,720
 resultado; finalmente documente.
 
 66
-00:06:03,538 --> 00:06:10,805
+00:04:00,800 --> 00:04:05,394
 Este orden evita duplicados,
 faltantes y ventas mal cobradas.
 
 67
-00:06:11,585 --> 00:06:13,666
+00:04:06,174 --> 00:04:07,486
 Datos y auditoría.
 
 68
-00:06:13,746 --> 00:06:19,070
+00:04:07,566 --> 00:04:10,966
 Cada operación deja
 fecha, usuario y detalle.
 
 69
-00:06:19,150 --> 00:06:26,516
+00:04:11,046 --> 00:04:15,761
 Por eso es importante usar el
 rol correcto y no compartir PIN.
 
 70
-00:06:26,596 --> 00:06:35,763
+00:04:15,841 --> 00:04:21,717
 Si algo sale mal, el historial permite
 reconstruir lo ocurrido y corregir con
 
 71
-00:06:35,843 --> 00:06:37,204
+00:04:21,797 --> 00:04:22,997
 evidencia.
 
 72
-00:06:37,984 --> 00:06:39,313
+00:04:23,425 --> 00:04:24,625
 Integración.
 
 73
-00:06:39,393 --> 00:06:47,884
+00:04:24,351 --> 00:04:29,908
 Este módulo se relaciona con almacén,
 ventas, caja, reportes y auditoría.
 
 74
-00:06:47,964 --> 00:06:55,280
+00:04:29,988 --> 00:04:34,772
 Un dato mal puesto aquí aparece
 como diferencia en otro módulo.
 
 75
-00:06:55,360 --> 00:07:02,559
+00:04:34,852 --> 00:04:39,559
 Revise siempre el efecto completo,
 no solo la pantalla actual.
 
 76
-00:07:03,339 --> 00:07:05,406
+00:04:40,339 --> 00:04:41,665
 Control de calidad.
 
 77
-00:07:05,486 --> 00:07:13,881
+00:04:41,745 --> 00:04:47,216
 Antes de cerrar el día revise totales,
 movimientos, devoluciones y alertas.
 
 78
-00:07:13,961 --> 00:07:22,356
+00:04:47,296 --> 00:04:52,767
 Si encuentra una diferencia, investigue
 el origen y registre la corrección.
 
 79
-00:07:22,436 --> 00:07:27,554
+00:04:52,847 --> 00:04:56,171
 Nunca oculte un problema
 borrando información.
 
 80
-00:07:28,334 --> 00:07:30,850
+00:04:56,951 --> 00:04:58,605
 Preguntas de repaso.
 
 81
-00:07:30,930 --> 00:07:35,133
+00:04:58,685 --> 00:05:01,465
 ¿Diferencia devolución/anulación?
 
 82
-00:07:35,213 --> 00:07:38,378
+00:05:01,545 --> 00:05:03,633
 ¿A dónde vuelve el stock?
 
 83
-00:07:38,458 --> 00:07:40,065
+00:05:03,713 --> 00:05:04,913
 ¿Quién anula?
 
 84
-00:07:40,145 --> 00:07:50,449
+00:05:04,839 --> 00:05:11,694
 Responda cada una en voz alta; si duda,
 vuelva al ejemplo y repita el ejercicio.
 
 85
-00:07:51,229 --> 00:07:52,956
+00:05:12,474 --> 00:05:13,674
 Práctica final.
 
 86
-00:07:53,036 --> 00:08:02,233
+00:05:13,662 --> 00:05:19,678
 Repita el flujo completo con datos
 distintos, revise el reporte y explique el
 
 87
-00:08:02,313 --> 00:08:05,245
+00:05:19,758 --> 00:05:21,657
 resultado a un compañero.
 
 88
-00:08:05,325 --> 00:08:08,859
+00:05:21,737 --> 00:05:24,032
 Si puede enseñarlo, lo domina.
 
 89
-00:08:09,639 --> 00:08:12,499
+00:05:24,812 --> 00:05:26,723
 Resumen del capítulo 16.
 
 90
-00:08:12,579 --> 00:08:17,277
+00:05:26,803 --> 00:05:29,957
 Recuerde: Devolución, Merma, Anulación.
 
 91
-00:08:17,357 --> 00:08:26,956
+00:05:30,037 --> 00:05:36,510
 Aplique estos pasos en su negocio, revise
 los reportes y conserve la evidencia.
 
 92
-00:08:27,736 --> 00:08:30,440
+00:05:37,290 --> 00:05:39,079
 Fin del capítulo 16.
 
 93
-00:08:30,520 --> 00:08:39,629
+00:05:39,159 --> 00:05:45,247
 En el próximo capítulo: Caja:
 fondo, retiros, ingresos y propinas.

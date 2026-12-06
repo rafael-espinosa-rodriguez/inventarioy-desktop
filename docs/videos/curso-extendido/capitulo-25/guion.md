@@ -1,6 +1,6 @@
 # Capítulo 25 — Gráficos y evolución de ventas
 
-**Duración:** 8:32
+**Duración:** 5:40
 **Video:** `InventarioY-Curso-Extendido-25.mp4`
 **Miniatura:** `thumbnail.jpg`
 

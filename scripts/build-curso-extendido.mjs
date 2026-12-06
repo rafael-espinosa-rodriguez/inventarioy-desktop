@@ -191,7 +191,7 @@ for (const ch of list) {
   for (const s of scenes) {
     const wav = path.join(audioDir, `${s.id}.wav`);
     if (fs.existsSync(wav) && !process.argv.includes('--force-audio')) continue;
-    const r = spawnSync(PIPER, ['--model', VOICE, '--espeak_data', ESPEAK, '--output_file', wav, '--length_scale', '1.75', '--sentence_silence', '0.35'], { input: s.text, encoding: 'utf8', maxBuffer: 1024 * 1024 * 16 });
+    const r = spawnSync(PIPER, ['--model', VOICE, '--espeak_data', ESPEAK, '--output_file', wav, '--length_scale', '1.0', '--sentence_silence', '0.35'], { input: s.text, encoding: 'utf8', maxBuffer: 1024 * 1024 * 16 });
     if (r.status !== 0) throw new Error(`Piper ${chId}/${s.id}: ${(r.stderr || '').slice(-800)}`);
   }
   for (const s of scenes) s.audioDur = probe(path.join(audioDir, `${s.id}.wav`));

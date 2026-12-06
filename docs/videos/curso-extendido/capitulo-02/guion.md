@@ -1,6 +1,6 @@
 # Capítulo 2 — Configuración inicial del negocio
 
-**Duración:** 9:15
+**Duración:** 6:08
 **Video:** `InventarioY-Curso-Extendido-02.mp4`
 **Miniatura:** `thumbnail.jpg`
 

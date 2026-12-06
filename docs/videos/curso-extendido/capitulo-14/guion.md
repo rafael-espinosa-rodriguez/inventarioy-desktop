@@ -1,6 +1,6 @@
 # Capítulo 14 — Tipos de venta, delivery y notas
 
-**Duración:** 8:52
+**Duración:** 5:52
 **Video:** `InventarioY-Curso-Extendido-14.mp4`
 **Miniatura:** `thumbnail.jpg`
 

@@ -1,6 +1,6 @@
 # Capítulo 10 — Recetas: costo, porciones y consumo
 
-**Duración:** 8:43
+**Duración:** 5:47
 **Video:** `InventarioY-Curso-Extendido-10.mp4`
 **Miniatura:** `thumbnail.jpg`
 

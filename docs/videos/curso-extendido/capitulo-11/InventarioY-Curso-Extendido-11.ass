@@ -11,97 +11,97 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:04.44,Default,,0,0,0,,{\blur1.5}Capítulo 11: Consumo y Centro Filtrado.
-Dialogue: 0,0:00:04.52,0:00:13.61,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NConsumo directo, Gasto variable, Filtros
-Dialogue: 0,0:00:13.69,0:00:14.99,Default,,0,0,0,,{\blur1.5}avanzados.
-Dialogue: 0,0:00:15.07,0:00:24.04,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:24.12,0:00:28.40,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:29.18,0:00:37.32,Default,,0,0,0,,{\blur1.5}Consumo analiza lo que se gastó en\Nrecetas, el consumo directo y los gastos
-Dialogue: 0,0:00:37.40,0:00:39.95,Default,,0,0,0,,{\blur1.5}variables en el período.
-Dialogue: 0,0:00:40.03,0:00:48.06,Default,,0,0,0,,{\blur1.5}Compare ingredientes, detecte desvíos\Ny revise qué productos consumen más.
-Dialogue: 0,0:00:48.14,0:00:54.97,Default,,0,0,0,,{\blur1.5}Use el rango de fechas para cerrar\Nun día, una semana o un mes.
-Dialogue: 0,0:00:55.05,0:01:03.19,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:03.27,0:01:04.50,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:05.28,0:01:12.95,Default,,0,0,0,,{\blur1.5}El Centro Filtrado reúne productos\Npor tipo, categoría, estado y stock.
-Dialogue: 0,0:01:13.03,0:01:21.24,Default,,0,0,0,,{\blur1.5}Sirve para encontrar rápido materias\Nprimas, productos individuales, consumo
-Dialogue: 0,0:01:21.32,0:01:23.97,Default,,0,0,0,,{\blur1.5}directo o gasto variable.
-Dialogue: 0,0:01:24.05,0:01:31.39,Default,,0,0,0,,{\blur1.5}Combine filtros y revise totales\Nantes de comprar o ajustar precios.
-Dialogue: 0,0:01:31.47,0:01:39.58,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:39.66,0:01:40.89,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:41.67,0:01:43.41,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:43.49,0:01:47.40,Default,,0,0,0,,{\blur1.5}Primero: No marcar consumo directo.
-Dialogue: 0,0:01:47.48,0:01:51.62,Default,,0,0,0,,{\blur1.5}Segundo: No revisar gastos variables.
-Dialogue: 0,0:01:51.70,0:01:55.27,Default,,0,0,0,,{\blur1.5}Tercero: Filtrar mal el período.
-Dialogue: 0,0:01:55.35,0:02:04.17,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:04.25,0:02:11.70,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:12.48,0:02:14.49,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:14.57,0:02:18.55,Default,,0,0,0,,{\blur1.5}Primero: Revisar consumo semanal.
-Dialogue: 0,0:02:18.63,0:02:21.99,Default,,0,0,0,,{\blur1.5}Segundo: Cruzar con filtros.
-Dialogue: 0,0:02:22.07,0:02:25.06,Default,,0,0,0,,{\blur1.5}Tercero: Ajustar compras.
-Dialogue: 0,0:02:25.14,0:02:34.03,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:34.11,0:02:36.62,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:37.40,0:02:38.80,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:38.88,0:02:46.88,Default,,0,0,0,,{\blur1.5}El dueño detecta que el café se consume\Nmás de lo vendido y revisa recetas y
-Dialogue: 0,0:02:46.96,0:02:48.58,Default,,0,0,0,,{\blur1.5}consumo directo.
-Dialogue: 0,0:02:48.66,0:02:56.34,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:02:56.42,0:03:02.82,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:03.60,0:03:07.12,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Consumo directo.
-Dialogue: 0,0:03:07.20,0:03:16.43,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:16.51,0:03:21.55,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:21.63,0:03:28.30,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:29.08,0:03:32.60,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Gasto variable.
-Dialogue: 0,0:03:32.68,0:03:41.95,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:42.03,0:03:51.55,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:51.63,0:03:52.99,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:53.77,0:03:57.58,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Filtros avanzados.
-Dialogue: 0,0:03:57.66,0:04:04.57,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:04.65,0:04:11.44,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:11.52,0:04:18.89,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:19.67,0:04:22.96,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:23.04,0:04:31.69,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:31.77,0:04:33.09,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:33.17,0:04:42.40,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:42.48,0:04:44.96,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:45.74,0:04:55.03,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NConsumo directo; Gasto variable; Filtros
-Dialogue: 0,0:04:55.11,0:04:56.43,Default,,0,0,0,,{\blur1.5}avanzados.
-Dialogue: 0,0:04:56.51,0:05:05.09,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:05:05.17,0:05:12.11,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:12.89,0:05:14.14,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:14.22,0:05:22.79,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NConsumo directo; Gasto variable; Filtros
-Dialogue: 0,0:05:22.87,0:05:24.12,Default,,0,0,0,,{\blur1.5}avanzados.
-Dialogue: 0,0:05:24.20,0:05:31.55,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:32.33,0:05:34.18,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:34.26,0:05:42.76,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Consumo directo;\NGasto variable; Filtros avanzados.
-Dialogue: 0,0:05:42.84,0:05:51.94,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:52.02,0:05:53.39,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:54.17,0:05:56.22,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:56.30,0:06:05.10,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:06:05.18,0:06:08.89,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:08.97,0:06:16.11,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:16.89,0:06:18.94,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:19.02,0:06:24.25,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:24.33,0:06:31.57,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:31.65,0:06:40.66,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:40.74,0:06:42.08,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:42.86,0:06:44.20,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:44.28,0:06:52.87,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:52.95,0:07:00.34,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:07:00.42,0:07:07.70,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:08.48,0:07:10.52,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:10.60,0:07:18.89,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:18.97,0:07:27.25,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:27.33,0:07:32.38,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:33.16,0:07:35.60,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:35.68,0:07:38.61,Default,,0,0,0,,{\blur1.5}¿Qué es consumo directo?
-Dialogue: 0,0:07:38.69,0:07:41.50,Default,,0,0,0,,{\blur1.5}¿Qué es gasto variable?
-Dialogue: 0,0:07:41.58,0:07:44.02,Default,,0,0,0,,{\blur1.5}¿Cómo filtro un mes?
-Dialogue: 0,0:07:44.10,0:07:54.07,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:54.85,0:07:56.59,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:56.67,0:08:05.96,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:08:06.04,0:08:08.100,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:09.08,0:08:12.64,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:13.42,0:08:16.10,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 11.
-Dialogue: 0,0:08:16.18,0:08:23.11,Default,,0,0,0,,{\blur1.5}Recuerde: Consumo directo, Gasto\Nvariable, Filtros avanzados.
-Dialogue: 0,0:08:23.19,0:08:32.19,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:32.97,0:08:35.69,Default,,0,0,0,,{\blur1.5}Fin del capítulo 11.
-Dialogue: 0,0:08:35.77,0:08:43.96,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Punto\Nde venta: catálogo y carrito.
+Dialogue: 0,0:00:00.05,0:00:02.85,Default,,0,0,0,,{\blur1.5}Capítulo 11: Consumo y Centro Filtrado.
+Dialogue: 0,0:00:02.93,0:00:08.76,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NConsumo directo, Gasto variable, Filtros
+Dialogue: 0,0:00:08.84,0:00:10.04,Default,,0,0,0,,{\blur1.5}avanzados.
+Dialogue: 0,0:00:09.73,0:00:15.49,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:15.57,0:00:18.30,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:19.08,0:00:24.30,Default,,0,0,0,,{\blur1.5}Consumo analiza lo que se gastó en\Nrecetas, el consumo directo y los gastos
+Dialogue: 0,0:00:24.38,0:00:25.100,Default,,0,0,0,,{\blur1.5}variables en el período.
+Dialogue: 0,0:00:26.08,0:00:31.23,Default,,0,0,0,,{\blur1.5}Compare ingredientes, detecte desvíos\Ny revise qué productos consumen más.
+Dialogue: 0,0:00:31.31,0:00:35.69,Default,,0,0,0,,{\blur1.5}Use el rango de fechas para cerrar\Nun día, una semana o un mes.
+Dialogue: 0,0:00:35.77,0:00:40.99,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:41.07,0:00:42.27,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:42.62,0:00:47.55,Default,,0,0,0,,{\blur1.5}El Centro Filtrado reúne productos\Npor tipo, categoría, estado y stock.
+Dialogue: 0,0:00:47.63,0:00:52.91,Default,,0,0,0,,{\blur1.5}Sirve para encontrar rápido materias\Nprimas, productos individuales, consumo
+Dialogue: 0,0:00:52.99,0:00:54.67,Default,,0,0,0,,{\blur1.5}directo o gasto variable.
+Dialogue: 0,0:00:54.75,0:00:59.47,Default,,0,0,0,,{\blur1.5}Combine filtros y revise totales\Nantes de comprar o ajustar precios.
+Dialogue: 0,0:00:59.55,0:01:04.76,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:04.84,0:01:06.04,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:06.38,0:01:07.58,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:07.60,0:01:10.19,Default,,0,0,0,,{\blur1.5}Primero: No marcar consumo directo.
+Dialogue: 0,0:01:10.27,0:01:13.02,Default,,0,0,0,,{\blur1.5}Segundo: No revisar gastos variables.
+Dialogue: 0,0:01:13.10,0:01:15.46,Default,,0,0,0,,{\blur1.5}Tercero: Filtrar mal el período.
+Dialogue: 0,0:01:15.54,0:01:21.41,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:21.49,0:01:26.45,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:27.23,0:01:28.52,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:28.60,0:01:31.18,Default,,0,0,0,,{\blur1.5}Primero: Revisar consumo semanal.
+Dialogue: 0,0:01:31.26,0:01:33.45,Default,,0,0,0,,{\blur1.5}Segundo: Cruzar con filtros.
+Dialogue: 0,0:01:33.53,0:01:35.47,Default,,0,0,0,,{\blur1.5}Tercero: Ajustar compras.
+Dialogue: 0,0:01:35.55,0:01:41.36,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:41.44,0:01:43.06,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:43.84,0:01:45.04,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:44.82,0:01:50.08,Default,,0,0,0,,{\blur1.5}El dueño detecta que el café se consume\Nmás de lo vendido y revisa recetas y
+Dialogue: 0,0:01:50.16,0:01:51.36,Default,,0,0,0,,{\blur1.5}consumo directo.
+Dialogue: 0,0:01:51.28,0:01:56.33,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:01:56.41,0:02:00.61,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:01.39,0:02:03.66,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Consumo directo.
+Dialogue: 0,0:02:03.74,0:02:09.72,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:09.80,0:02:13.06,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:13.14,0:02:17.45,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:18.23,0:02:20.46,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Gasto variable.
+Dialogue: 0,0:02:20.54,0:02:26.47,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:26.55,0:02:32.63,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:32.71,0:02:33.91,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:34.33,0:02:36.81,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Filtros avanzados.
+Dialogue: 0,0:02:36.89,0:02:41.40,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:41.48,0:02:45.92,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:46.00,0:02:50.82,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:51.60,0:02:53.72,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:53.80,0:02:59.41,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:02:59.49,0:03:00.69,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:03:00.40,0:03:06.38,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:06.46,0:03:08.05,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:08.83,0:03:14.88,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NConsumo directo; Gasto variable; Filtros
+Dialogue: 0,0:03:14.96,0:03:16.16,Default,,0,0,0,,{\blur1.5}avanzados.
+Dialogue: 0,0:03:15.88,0:03:21.47,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:21.55,0:03:26.07,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:26.85,0:03:28.05,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:27.73,0:03:33.37,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NConsumo directo; Gasto variable; Filtros
+Dialogue: 0,0:03:33.45,0:03:34.65,Default,,0,0,0,,{\blur1.5}avanzados.
+Dialogue: 0,0:03:34.34,0:03:39.17,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:39.95,0:03:41.15,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:41.21,0:03:46.68,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Consumo directo;\NGasto variable; Filtros avanzados.
+Dialogue: 0,0:03:46.76,0:03:52.63,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:52.71,0:03:53.91,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:54.35,0:03:55.64,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:55.72,0:04:01.37,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:04:01.45,0:04:03.81,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:04:03.89,0:04:08.47,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:09.25,0:04:10.57,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:10.65,0:04:14.08,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:14.16,0:04:18.91,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:18.99,0:04:24.90,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:24.98,0:04:26.18,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:26.62,0:04:27.82,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:27.55,0:04:33.11,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:33.19,0:04:37.99,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:38.07,0:04:42.79,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:43.57,0:04:44.89,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:44.97,0:04:50.45,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:50.53,0:04:56.00,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:04:56.08,0:04:59.41,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:05:00.19,0:05:01.79,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:05:01.87,0:05:03.81,Default,,0,0,0,,{\blur1.5}¿Qué es consumo directo?
+Dialogue: 0,0:05:03.89,0:05:05.74,Default,,0,0,0,,{\blur1.5}¿Qué es gasto variable?
+Dialogue: 0,0:05:05.82,0:05:07.42,Default,,0,0,0,,{\blur1.5}¿Cómo filtro un mes?
+Dialogue: 0,0:05:07.50,0:05:14.14,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:14.92,0:05:16.12,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:16.11,0:05:22.15,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:22.23,0:05:24.13,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:24.21,0:05:26.52,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:27.30,0:05:29.03,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 11.
+Dialogue: 0,0:05:29.11,0:05:33.64,Default,,0,0,0,,{\blur1.5}Recuerde: Consumo directo, Gasto\Nvariable, Filtros avanzados.
+Dialogue: 0,0:05:33.72,0:05:39.61,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:40.39,0:05:42.11,Default,,0,0,0,,{\blur1.5}Fin del capítulo 11.
+Dialogue: 0,0:05:42.19,0:05:47.42,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Punto\Nde venta: catálogo y carrito.

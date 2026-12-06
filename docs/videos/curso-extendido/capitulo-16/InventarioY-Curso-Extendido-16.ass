@@ -11,96 +11,96 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:05.48,Default,,0,0,0,,{\blur1.5}Capítulo 16: Devoluciones\Ny anulación de ventas.
-Dialogue: 0,0:00:05.56,0:00:13.40,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Devolución, Merma, Anulación.
-Dialogue: 0,0:00:13.48,0:00:22.47,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:22.55,0:00:26.83,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:27.61,0:00:35.86,Default,,0,0,0,,{\blur1.5}Desde una venta del turno puede registrar\Nuna devolución: elija cantidades y si
-Dialogue: 0,0:00:35.94,0:00:41.65,Default,,0,0,0,,{\blur1.5}el producto vuelve a tránsito\No se registra como merma.
-Dialogue: 0,0:00:41.73,0:00:50.09,Default,,0,0,0,,{\blur1.5}La devolución con reposición no sube al\Nalmacén, porque la venta había consumido
-Dialogue: 0,0:00:50.17,0:00:51.37,Default,,0,0,0,,{\blur1.5}tránsito.
-Dialogue: 0,0:00:51.43,0:00:53.98,Default,,0,0,0,,{\blur1.5}El motivo queda auditado.
-Dialogue: 0,0:00:54.06,0:01:01.89,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:01.97,0:01:03.17,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:03.94,0:01:11.45,Default,,0,0,0,,{\blur1.5}La anulación pide un motivo obligatorio\Ny solo la pueden hacer dueño o
-Dialogue: 0,0:01:11.53,0:01:12.75,Default,,0,0,0,,{\blur1.5}supervisor.
-Dialogue: 0,0:01:12.83,0:01:21.31,Default,,0,0,0,,{\blur1.5}Repone los productos a tránsito y la\Nventa deja de contar en totales y cierres,
-Dialogue: 0,0:01:21.39,0:01:24.67,Default,,0,0,0,,{\blur1.5}pero permanece en el historial.
-Dialogue: 0,0:01:24.75,0:01:32.92,Default,,0,0,0,,{\blur1.5}No anule para ocultar errores: use la\Nfigura correcta y documente el motivo.
-Dialogue: 0,0:01:32.100,0:01:41.05,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:41.13,0:01:42.35,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:43.13,0:01:44.89,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:44.97,0:01:49.27,Default,,0,0,0,,{\blur1.5}Primero: Anular para ocultar un error.
-Dialogue: 0,0:01:49.35,0:01:53.41,Default,,0,0,0,,{\blur1.5}Segundo: Devolver más de lo vendido.
-Dialogue: 0,0:01:53.49,0:01:56.52,Default,,0,0,0,,{\blur1.5}Tercero: No indicar motivo.
-Dialogue: 0,0:01:56.60,0:02:05.50,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:05.58,0:02:13.09,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:13.87,0:02:15.85,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:15.93,0:02:19.95,Default,,0,0,0,,{\blur1.5}Primero: Usar devolución correcta.
-Dialogue: 0,0:02:20.03,0:02:23.08,Default,,0,0,0,,{\blur1.5}Segundo: Registrar motivo.
-Dialogue: 0,0:02:23.16,0:02:26.34,Default,,0,0,0,,{\blur1.5}Tercero: Revisar auditoría.
-Dialogue: 0,0:02:26.42,0:02:35.15,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:35.23,0:02:37.68,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:38.46,0:02:39.95,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:40.03,0:02:48.25,Default,,0,0,0,,{\blur1.5}Se devuelve un producto dañado como\Nmerma y se anula otra venta con motivo
-Dialogue: 0,0:02:48.33,0:02:49.59,Default,,0,0,0,,{\blur1.5}documentado.
-Dialogue: 0,0:02:49.67,0:02:57.78,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:02:57.86,0:03:04.62,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:05.40,0:03:08.38,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Devolución.
-Dialogue: 0,0:03:08.46,0:03:17.81,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:17.89,0:03:23.00,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:23.08,0:03:29.84,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:30.62,0:03:33.09,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Merma.
-Dialogue: 0,0:03:33.17,0:03:42.57,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:42.65,0:03:52.30,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:52.38,0:03:53.75,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:54.53,0:03:57.43,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Anulación.
-Dialogue: 0,0:03:57.51,0:04:04.41,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:04.49,0:04:11.28,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:11.36,0:04:18.71,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:19.49,0:04:22.80,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:22.88,0:04:31.56,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:31.64,0:04:32.97,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:33.05,0:04:42.31,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:42.39,0:04:44.88,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:45.66,0:04:54.04,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: Devolución; Merma; Anulación.
-Dialogue: 0,0:04:54.12,0:05:03.11,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:05:03.19,0:05:10.47,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:11.25,0:05:12.54,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:12.62,0:05:20.25,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted\Npodrá Devolución; Merma; Anulación.
-Dialogue: 0,0:05:20.33,0:05:27.95,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:28.73,0:05:30.64,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:30.72,0:05:36.74,Default,,0,0,0,,{\blur1.5}Repase estas ideas:\NDevolución; Merma; Anulación.
-Dialogue: 0,0:05:36.82,0:05:46.21,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:46.29,0:05:47.70,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:48.48,0:05:50.57,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:50.65,0:05:59.60,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:05:59.68,0:06:03.46,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:03.54,0:06:10.80,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:11.58,0:06:13.67,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:13.75,0:06:19.07,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:19.15,0:06:26.52,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:26.60,0:06:35.76,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:35.84,0:06:37.20,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:37.98,0:06:39.31,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:39.39,0:06:47.88,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:47.96,0:06:55.28,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:06:55.36,0:07:02.56,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:03.34,0:07:05.41,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:05.49,0:07:13.88,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:13.96,0:07:22.36,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:22.44,0:07:27.55,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:28.33,0:07:30.85,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:30.93,0:07:35.13,Default,,0,0,0,,{\blur1.5}¿Diferencia devolución/anulación?
-Dialogue: 0,0:07:35.21,0:07:38.38,Default,,0,0,0,,{\blur1.5}¿A dónde vuelve el stock?
-Dialogue: 0,0:07:38.46,0:07:40.07,Default,,0,0,0,,{\blur1.5}¿Quién anula?
-Dialogue: 0,0:07:40.15,0:07:50.45,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:51.23,0:07:52.96,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:53.04,0:08:02.23,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:08:02.31,0:08:05.24,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:05.32,0:08:08.86,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:09.64,0:08:12.50,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 16.
-Dialogue: 0,0:08:12.58,0:08:17.28,Default,,0,0,0,,{\blur1.5}Recuerde: Devolución, Merma, Anulación.
-Dialogue: 0,0:08:17.36,0:08:26.96,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:27.74,0:08:30.44,Default,,0,0,0,,{\blur1.5}Fin del capítulo 16.
-Dialogue: 0,0:08:30.52,0:08:39.63,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Caja:\Nfondo, retiros, ingresos y propinas.
+Dialogue: 0,0:00:00.05,0:00:03.56,Default,,0,0,0,,{\blur1.5}Capítulo 16: Devoluciones\Ny anulación de ventas.
+Dialogue: 0,0:00:03.64,0:00:08.71,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Devolución, Merma, Anulación.
+Dialogue: 0,0:00:08.79,0:00:14.61,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:14.69,0:00:17.45,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:18.23,0:00:23.58,Default,,0,0,0,,{\blur1.5}Desde una venta del turno puede registrar\Nuna devolución: elija cantidades y si
+Dialogue: 0,0:00:23.66,0:00:27.36,Default,,0,0,0,,{\blur1.5}el producto vuelve a tránsito\No se registra como merma.
+Dialogue: 0,0:00:27.44,0:00:32.86,Default,,0,0,0,,{\blur1.5}La devolución con reposición no sube al\Nalmacén, porque la venta había consumido
+Dialogue: 0,0:00:32.94,0:00:34.14,Default,,0,0,0,,{\blur1.5}tránsito.
+Dialogue: 0,0:00:33.77,0:00:35.40,Default,,0,0,0,,{\blur1.5}El motivo queda auditado.
+Dialogue: 0,0:00:35.48,0:00:40.56,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:40.64,0:00:41.84,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:42.17,0:00:47.09,Default,,0,0,0,,{\blur1.5}La anulación pide un motivo obligatorio\Ny solo la pueden hacer dueño o
+Dialogue: 0,0:00:47.17,0:00:48.37,Default,,0,0,0,,{\blur1.5}supervisor.
+Dialogue: 0,0:00:48.02,0:00:53.58,Default,,0,0,0,,{\blur1.5}Repone los productos a tránsito y la\Nventa deja de contar en totales y cierres,
+Dialogue: 0,0:00:53.66,0:00:55.80,Default,,0,0,0,,{\blur1.5}pero permanece en el historial.
+Dialogue: 0,0:00:55.88,0:01:01.22,Default,,0,0,0,,{\blur1.5}No anule para ocultar errores: use la\Nfigura correcta y documente el motivo.
+Dialogue: 0,0:01:01.30,0:01:06.58,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:06.66,0:01:07.86,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:08.22,0:01:09.42,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:09.42,0:01:12.20,Default,,0,0,0,,{\blur1.5}Primero: Anular para ocultar un error.
+Dialogue: 0,0:01:12.28,0:01:14.91,Default,,0,0,0,,{\blur1.5}Segundo: Devolver más de lo vendido.
+Dialogue: 0,0:01:14.99,0:01:16.94,Default,,0,0,0,,{\blur1.5}Tercero: No indicar motivo.
+Dialogue: 0,0:01:17.02,0:01:22.81,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:22.89,0:01:27.78,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:28.56,0:01:29.84,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:29.92,0:01:32.57,Default,,0,0,0,,{\blur1.5}Primero: Usar devolución correcta.
+Dialogue: 0,0:01:32.65,0:01:34.66,Default,,0,0,0,,{\blur1.5}Segundo: Registrar motivo.
+Dialogue: 0,0:01:34.74,0:01:36.83,Default,,0,0,0,,{\blur1.5}Tercero: Revisar auditoría.
+Dialogue: 0,0:01:36.91,0:01:42.69,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:42.77,0:01:44.37,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:45.15,0:01:46.35,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:46.18,0:01:51.52,Default,,0,0,0,,{\blur1.5}Se devuelve un producto dañado como\Nmerma y se anula otra venta con motivo
+Dialogue: 0,0:01:51.60,0:01:52.80,Default,,0,0,0,,{\blur1.5}documentado.
+Dialogue: 0,0:01:52.48,0:01:57.75,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:01:57.83,0:02:02.22,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:03.00,0:02:04.93,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Devolución.
+Dialogue: 0,0:02:05.01,0:02:11.09,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:11.17,0:02:14.48,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:14.56,0:02:18.95,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:19.73,0:02:21.31,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Merma.
+Dialogue: 0,0:02:21.39,0:02:27.49,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:27.57,0:02:33.83,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:33.91,0:02:35.11,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:35.56,0:02:37.44,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Anulación.
+Dialogue: 0,0:02:37.52,0:02:42.04,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:42.12,0:02:46.57,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:46.65,0:02:51.47,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:52.25,0:02:54.37,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:54.45,0:03:00.08,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:03:00.16,0:03:01.36,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:03:01.08,0:03:07.09,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:07.17,0:03:08.76,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:09.54,0:03:14.91,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: Devolución; Merma; Anulación.
+Dialogue: 0,0:03:14.99,0:03:20.75,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:20.83,0:03:25.49,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:26.27,0:03:27.47,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:27.19,0:03:32.25,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted\Npodrá Devolución; Merma; Anulación.
+Dialogue: 0,0:03:32.33,0:03:37.39,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:38.17,0:03:39.38,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:39.46,0:03:43.34,Default,,0,0,0,,{\blur1.5}Repase estas ideas:\NDevolución; Merma; Anulación.
+Dialogue: 0,0:03:43.42,0:03:49.47,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:49.55,0:03:50.75,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:51.22,0:03:52.52,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:52.60,0:03:58.27,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:03:58.35,0:04:00.72,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:04:00.80,0:04:05.39,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:06.17,0:04:07.49,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:07.57,0:04:10.97,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:11.05,0:04:15.76,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:15.84,0:04:21.72,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:21.80,0:04:22.100,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:23.42,0:04:24.62,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:24.35,0:04:29.91,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:29.99,0:04:34.77,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:34.85,0:04:39.56,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:40.34,0:04:41.67,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:41.75,0:04:47.22,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:47.30,0:04:52.77,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:04:52.85,0:04:56.17,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:04:56.95,0:04:58.60,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:04:58.68,0:05:01.47,Default,,0,0,0,,{\blur1.5}¿Diferencia devolución/anulación?
+Dialogue: 0,0:05:01.55,0:05:03.63,Default,,0,0,0,,{\blur1.5}¿A dónde vuelve el stock?
+Dialogue: 0,0:05:03.71,0:05:04.91,Default,,0,0,0,,{\blur1.5}¿Quién anula?
+Dialogue: 0,0:05:04.84,0:05:11.69,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:12.47,0:05:13.67,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:13.66,0:05:19.68,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:19.76,0:05:21.66,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:21.74,0:05:24.03,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:24.81,0:05:26.72,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 16.
+Dialogue: 0,0:05:26.80,0:05:29.96,Default,,0,0,0,,{\blur1.5}Recuerde: Devolución, Merma, Anulación.
+Dialogue: 0,0:05:30.04,0:05:36.51,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:37.29,0:05:39.08,Default,,0,0,0,,{\blur1.5}Fin del capítulo 16.
+Dialogue: 0,0:05:39.16,0:05:45.25,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Caja:\Nfondo, retiros, ingresos y propinas.

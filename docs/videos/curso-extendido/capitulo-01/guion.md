@@ -1,6 +1,6 @@
 # Capítulo 1 — Instalación, entrega y primer arranque
 
-**Duración:** 8:15
+**Duración:** 6:11
 **Video:** `InventarioY-Curso-Extendido-01.mp4`
 **Miniatura:** `thumbnail.jpg`
 

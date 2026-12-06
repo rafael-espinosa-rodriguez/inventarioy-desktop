@@ -1,442 +1,442 @@
 1
-00:00:00,050 --> 00:00:06,103
+00:00:00,050 --> 00:00:03,932
 Capítulo 6: Inventario:
 productos y materias primas.
 
 2
-00:00:06,183 --> 00:00:14,948
+00:00:04,012 --> 00:00:09,647
 En este capítulo vamos a profundizar
 en Producto individual, Materia prima,
 
 3
-00:00:15,028 --> 00:00:17,071
+00:00:09,727 --> 00:00:11,018
 Unidades y costos.
 
 4
-00:00:17,151 --> 00:00:26,388
+00:00:11,098 --> 00:00:17,037
 No veremos solo dónde están los botones:
 entenderemos cuándo usar cada función,
 
 5
-00:00:26,468 --> 00:00:30,869
+00:00:17,117 --> 00:00:19,933
 qué datos mueve y cómo evitar errores.
 
 6
-00:00:31,649 --> 00:00:38,023
+00:00:20,713 --> 00:00:24,853
 En Inventario cree productos
 individuales o materias primas.
 
 7
-00:00:38,103 --> 00:00:45,982
+00:00:24,933 --> 00:00:30,058
 Complete nombre, categoría, unidad,
 costo, precio, stock mínimo y cantidad
 
 8
-00:00:46,062 --> 00:00:47,272
+00:00:30,138 --> 00:00:31,338
 inicial.
 
 9
-00:00:47,352 --> 00:00:55,554
+00:00:30,982 --> 00:00:36,318
 Marque individual si se vende directo,
 o déjelo como ingrediente si se usa en
 
 10
-00:00:55,634 --> 00:00:56,845
+00:00:36,398 --> 00:00:37,598
 recetas.
 
 11
-00:00:56,925 --> 00:01:04,051
+00:00:37,242 --> 00:00:41,875
 El SKU, código de barras y foto
 facilitan la búsqueda y el escaneo.
 
 12
-00:01:04,131 --> 00:01:12,118
+00:00:41,955 --> 00:00:47,150
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 13
-00:01:12,198 --> 00:01:13,408
+00:00:47,230 --> 00:00:48,430
 continuar.
 
 14
-00:01:14,188 --> 00:01:22,247
+00:00:48,774 --> 00:00:54,022
 Revise las unidades: no es lo mismo
 vender unidades que kilogramos, litros o
 
 15
-00:01:22,327 --> 00:01:23,532
+00:00:54,102 --> 00:00:55,302
 libras.
 
 16
-00:01:23,612 --> 00:01:28,672
+00:00:54,944 --> 00:00:58,229
 Use coma para decimales
 y no separador de miles.
 
 17
-00:01:28,752 --> 00:01:36,704
+00:00:58,309 --> 00:01:03,487
 Clasifique correctamente consumo directo
 y gasto variable: esos indicadores
 
 18
-00:01:36,784 --> 00:01:42,380
+00:01:03,567 --> 00:01:07,203
 alimentan Consumo, Análisis
 y los reportes de costos.
 
 19
-00:01:42,460 --> 00:01:50,411
+00:01:07,283 --> 00:01:12,461
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 20
-00:01:50,491 --> 00:01:51,697
+00:01:12,541 --> 00:01:13,741
 continuar.
 
 21
-00:01:52,477 --> 00:01:54,210
+00:01:14,082 --> 00:01:15,282
 Errores comunes.
 
 22
-00:01:54,290 --> 00:01:59,762
+00:01:15,258 --> 00:01:18,777
 Primero: Crear un producto
 con unidad incorrecta.
 
 23
-00:01:59,842 --> 00:02:05,994
+00:01:18,857 --> 00:01:22,818
 Segundo: Mezclar materia
 prima con producto individual.
 
 24
-00:02:06,074 --> 00:02:10,640
+00:01:22,898 --> 00:01:25,830
 Tercero: Poner precio menor que el costo.
 
 25
-00:02:10,720 --> 00:02:19,479
+00:01:25,910 --> 00:01:31,560
 Cualquiera de estos errores afecta el
 inventario, el dinero o la trazabilidad.
 
 26
-00:02:19,559 --> 00:02:26,958
+00:01:31,640 --> 00:01:36,408
 Revise siempre dos veces antes de
 confirmar una operación crítica.
 
 27
-00:02:27,738 --> 00:02:29,676
+00:01:37,188 --> 00:01:38,423
 Buenas prácticas.
 
 28
-00:02:29,756 --> 00:02:35,137
+00:01:38,503 --> 00:01:41,982
 Primero: Definir unidad
 antes de cargar stock.
 
 29
-00:02:35,217 --> 00:02:40,953
+00:01:42,062 --> 00:01:45,774
 Segundo: Marcar consumo
 directo y gasto variable.
 
 30
-00:02:41,033 --> 00:02:44,871
+00:01:45,854 --> 00:01:48,327
 Tercero: Revisar margen al crear.
 
 31
-00:02:44,951 --> 00:02:53,537
+00:01:48,407 --> 00:01:53,975
 Aplique estas rutinas en cada turno:
 la constancia vale más que cualquier
 
 32
-00:02:53,617 --> 00:02:56,029
+00:01:54,055 --> 00:01:55,600
 corrección posterior.
 
 33
-00:02:56,809 --> 00:02:58,368
+00:01:56,380 --> 00:01:57,580
 Caso práctico.
 
 34
-00:02:58,448 --> 00:03:07,499
+00:01:57,441 --> 00:02:03,274
 Se crea el arroz como materia prima en
 unidades, con costo, ROP y precio, y se
 
 35
-00:03:07,579 --> 00:03:10,074
+00:02:03,354 --> 00:02:04,942
 usa luego en el combo.
 
 36
-00:03:10,154 --> 00:03:18,619
+00:02:05,022 --> 00:02:10,477
 Observe cómo la decisión correcta deja
 evidencia, protege el inventario y
 
 37
-00:03:18,699 --> 00:03:25,759
+00:02:10,557 --> 00:02:15,101
 permite explicar el resultado
 a cualquier persona del equipo.
 
 38
-00:03:26,539 --> 00:03:30,595
+00:02:15,881 --> 00:02:18,446
 Ejercicio uno: Producto individual.
 
 39
-00:03:30,675 --> 00:03:40,047
+00:02:18,526 --> 00:02:24,491
 Abra el módulo correspondiente, realice
 la tarea con datos de prueba y verifique
 
 40
-00:03:40,127 --> 00:03:45,246
+00:02:24,571 --> 00:02:27,816
 el resultado en la pantalla y en el reporte.
 
 41
-00:03:45,326 --> 00:03:52,099
+00:02:27,896 --> 00:02:32,199
 Si algo no coincide, no continúe:
 revise el paso anterior.
 
 42
-00:03:52,879 --> 00:03:56,275
+00:02:32,979 --> 00:02:35,147
 Ejercicio dos: Materia prima.
 
 43
-00:03:56,355 --> 00:04:05,624
+00:02:35,227 --> 00:02:41,192
 Repita la tarea cambiando un dato: una
 unidad, una fecha, un rol o una moneda.
 
 44
-00:04:05,704 --> 00:04:15,213
+00:02:41,272 --> 00:02:47,392
 Compruebe que el sistema valida el cambio
 y que el historial refleja exactamente
 
 45
-00:04:15,293 --> 00:04:16,651
+00:02:47,472 --> 00:02:48,672
 lo que hizo.
 
 46
-00:04:17,431 --> 00:04:21,305
+00:02:49,103 --> 00:02:51,614
 Ejercicio tres: Unidades y costos.
 
 47
-00:04:21,385 --> 00:04:28,399
+00:02:51,694 --> 00:02:56,265
 Practique el flujo completo
 desde el inicio hasta el reporte.
 
 48
-00:04:28,479 --> 00:04:35,376
+00:02:56,345 --> 00:03:00,839
 Documente el resultado y compare
 con la teoría del capítulo.
 
 49
-00:04:35,456 --> 00:04:42,935
+00:03:00,919 --> 00:03:05,794
 Esta repetición es lo que convierte
 el conocimiento en habilidad.
 
 50
-00:04:43,715 --> 00:04:47,058
+00:03:06,574 --> 00:03:08,679
 Ejercicio final del capítulo.
 
 51
-00:04:47,138 --> 00:04:55,911
+00:03:08,759 --> 00:03:14,328
 Repita el flujo con un caso distinto,
 verifique los totales y documente qué
 
 52
-00:04:55,991 --> 00:04:57,327
+00:03:14,408 --> 00:03:15,608
 aprendió.
 
 53
-00:04:57,407 --> 00:05:06,771
+00:03:15,312 --> 00:03:21,258
 Si puede explicar cada paso a un compañero,
 ya domina esta función y puede pasar
 
 54
-00:05:06,851 --> 00:05:09,367
+00:03:21,338 --> 00:03:22,916
 al siguiente capítulo.
 
 55
-00:05:10,147 --> 00:05:19,202
+00:03:23,696 --> 00:03:29,482
 Antes de continuar, confirme que puede:
 Producto individual; Materia prima;
 
 56
-00:05:19,282 --> 00:05:21,395
+00:03:29,562 --> 00:03:30,890
 Unidades y costos.
 
 57
-00:05:21,475 --> 00:05:30,408
+00:03:30,970 --> 00:03:36,679
 Si alguna tarea no le sale sin ayuda,
 repita el capítulo y los ejercicios.
 
 58
-00:05:30,488 --> 00:05:37,716
+00:03:36,759 --> 00:03:41,372
 No avance con dudas: cada
 capítulo es la base del siguiente.
 
 59
-00:05:38,496 --> 00:05:39,837
+00:03:42,152 --> 00:03:43,352
 Objetivos.
 
 60
-00:05:39,917 --> 00:05:48,484
+00:03:43,076 --> 00:03:48,617
 Al terminar este capítulo usted podrá
 Producto individual; Materia prima;
 
 61
-00:05:48,564 --> 00:05:50,616
+00:03:48,697 --> 00:03:50,003
 Unidades y costos.
 
 62
-00:05:50,696 --> 00:05:58,553
+00:03:50,083 --> 00:03:55,162
 Tome nota de cada objetivo y
 compruébelo al final con el checklist.
 
 63
-00:05:59,333 --> 00:06:01,257
+00:03:55,942 --> 00:03:57,187
 Conceptos clave.
 
 64
-00:06:01,337 --> 00:06:10,526
+00:03:57,267 --> 00:04:03,314
 Repase estas ideas: Producto individual;
 Materia prima; Unidades y costos.
 
 65
-00:06:10,606 --> 00:06:20,046
+00:04:03,394 --> 00:04:09,606
 No memorice botones: entienda qué dato
 entra, qué se guarda y qué reporte se
 
 66
-00:06:20,126 --> 00:06:21,549
+00:04:09,686 --> 00:04:10,886
 afecta.
 
 67
-00:06:22,329 --> 00:06:24,427
+00:04:11,380 --> 00:04:12,705
 Flujo recomendado.
 
 68
-00:06:24,507 --> 00:06:33,501
+00:04:12,785 --> 00:04:18,559
 Primero prepare los datos; después
 ejecute la operación; luego verifique el
 
 69
-00:06:33,581 --> 00:06:37,373
+00:04:18,639 --> 00:04:21,056
 resultado; finalmente documente.
 
 70
-00:06:37,453 --> 00:06:44,754
+00:04:21,136 --> 00:04:25,817
 Este orden evita duplicados,
 faltantes y ventas mal cobradas.
 
 71
-00:06:45,534 --> 00:06:47,620
+00:04:26,597 --> 00:04:27,928
 Datos y auditoría.
 
 72
-00:06:47,700 --> 00:06:53,037
+00:04:28,008 --> 00:04:31,455
 Cada operación deja
 fecha, usuario y detalle.
 
 73
-00:06:53,117 --> 00:07:00,499
+00:04:31,535 --> 00:04:36,314
 Por eso es importante usar el
 rol correcto y no compartir PIN.
 
 74
-00:07:00,579 --> 00:07:09,767
+00:04:36,394 --> 00:04:42,348
 Si algo sale mal, el historial permite
 reconstruir lo ocurrido y corregir con
 
 75
-00:07:09,847 --> 00:07:11,212
+00:04:42,428 --> 00:04:43,628
 evidencia.
 
 76
-00:07:11,992 --> 00:07:13,324
+00:04:44,069 --> 00:04:45,269
 Integración.
 
 77
-00:07:13,404 --> 00:07:21,914
+00:04:44,999 --> 00:04:50,580
 Este módulo se relaciona con almacén,
 ventas, caja, reportes y auditoría.
 
 78
-00:07:21,994 --> 00:07:29,328
+00:04:50,660 --> 00:04:55,465
 Un dato mal puesto aquí aparece
 como diferencia en otro módulo.
 
 79
-00:07:29,408 --> 00:07:36,624
+00:04:55,545 --> 00:05:00,273
 Revise siempre el efecto completo,
 no solo la pantalla actual.
 
 80
-00:07:37,404 --> 00:07:39,425
+00:05:01,053 --> 00:05:02,384
 Control de calidad.
 
 81
-00:07:39,505 --> 00:07:47,718
+00:05:02,464 --> 00:05:07,955
 Antes de cerrar el día revise totales,
 movimientos, devoluciones y alertas.
 
 82
-00:07:47,798 --> 00:07:56,010
+00:05:08,035 --> 00:05:13,526
 Si encuentra una diferencia, investigue
 el origen y registre la corrección.
 
 83
-00:07:56,090 --> 00:08:01,097
+00:05:13,606 --> 00:05:16,943
 Nunca oculte un problema
 borrando información.
 
 84
-00:08:01,877 --> 00:08:04,273
+00:05:17,723 --> 00:05:19,262
 Preguntas de repaso.
 
 85
-00:08:04,353 --> 00:08:06,996
+00:05:19,342 --> 00:05:21,043
 ¿Cuándo es individual?
 
 86
-00:08:07,076 --> 00:08:10,710
+00:05:21,123 --> 00:05:23,471
 ¿Qué unidad uso para líquidos?
 
 87
-00:08:10,790 --> 00:08:14,796
+00:05:23,551 --> 00:05:26,142
 ¿Puedo cambiar la unidad después?
 
 88
-00:08:14,876 --> 00:08:24,700
+00:05:26,222 --> 00:05:32,617
 Responda cada una en voz alta; si duda,
 vuelva al ejemplo y repita el ejercicio.
 
 89
-00:08:25,480 --> 00:08:27,225
+00:05:33,397 --> 00:05:34,597
 Práctica final.
 
 90
-00:08:27,305 --> 00:08:36,593
+00:05:34,590 --> 00:05:40,637
 Repita el flujo completo con datos
 distintos, revise el reporte y explique el
 
 91
-00:08:36,673 --> 00:08:39,634
+00:05:40,717 --> 00:05:42,626
 resultado a un compañero.
 
 92
-00:08:39,714 --> 00:08:43,284
+00:05:42,706 --> 00:05:45,013
 Si puede enseñarlo, lo domina.
 
 93
-00:08:44,064 --> 00:08:46,834
+00:05:45,793 --> 00:05:47,538
 Resumen del capítulo 6.
 
 94
-00:08:46,914 --> 00:08:54,763
+00:05:47,618 --> 00:05:52,616
 Recuerde: Producto individual,
 Materia prima, Unidades y costos.
 
 95
-00:08:54,843 --> 00:09:04,551
+00:05:52,696 --> 00:05:58,884
 Aplique estos pasos en su negocio, revise
 los reportes y conserve la evidencia.
 
 96
-00:09:05,331 --> 00:09:07,519
+00:05:59,664 --> 00:06:01,114
 Fin del capítulo 6.
 
 97
-00:09:07,599 --> 00:09:14,205
+00:06:01,194 --> 00:06:05,624
 En el próximo capítulo:
 Importar inventario desde Excel.

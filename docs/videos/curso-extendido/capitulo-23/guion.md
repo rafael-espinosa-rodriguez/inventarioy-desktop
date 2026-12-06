@@ -1,6 +1,6 @@
 # Capítulo 23 — Centro Filtrado: encontrar y comparar
 
-**Duración:** 8:21
+**Duración:** 5:33
 **Video:** `InventarioY-Curso-Extendido-23.mp4`
 **Miniatura:** `thumbnail.jpg`
 

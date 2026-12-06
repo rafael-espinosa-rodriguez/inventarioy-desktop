@@ -1,6 +1,6 @@
 # Capítulo 31 — Cajas, multi-caja y tablets
 
-**Duración:** 8:37
+**Duración:** 5:41
 **Video:** `InventarioY-Curso-Extendido-31.mp4`
 **Miniatura:** `thumbnail.jpg`
 

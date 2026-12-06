@@ -1,6 +1,6 @@
 # Capítulo 12 — Punto de venta: catálogo y carrito
 
-**Duración:** 9:20
+**Duración:** 6:13
 **Video:** `InventarioY-Curso-Extendido-12.mp4`
 **Miniatura:** `thumbnail.jpg`
 

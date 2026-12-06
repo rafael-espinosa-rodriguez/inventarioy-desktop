@@ -11,96 +11,96 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:05.48,Default,,0,0,0,,{\blur1.5}Capítulo 10: Recetas:\Ncosto, porciones y consumo.
-Dialogue: 0,0:00:05.56,0:00:14.49,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NIngredientes, Costo y margen, Porciones.
-Dialogue: 0,0:00:14.57,0:00:23.38,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:23.46,0:00:27.65,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:28.43,0:00:36.60,Default,,0,0,0,,{\blur1.5}En Recetas cree un plato, agregue ingredientes con cantidad y unidad, y fije su
-Dialogue: 0,0:00:36.68,0:00:37.88,Default,,0,0,0,,{\blur1.5}precio.
-Dialogue: 0,0:00:37.94,0:00:45.79,Default,,0,0,0,,{\blur1.5}La app suma el costo actual de los\Ningredientes y calcula ganancia y margen.
-Dialogue: 0,0:00:45.87,0:00:52.06,Default,,0,0,0,,{\blur1.5}Puede editar la receta, cambiar\Nun ingrediente o eliminarla.
-Dialogue: 0,0:00:52.14,0:00:58.74,Default,,0,0,0,,{\blur1.5}Las recetas usan cantidades enteras\Npara simplificar el control.
-Dialogue: 0,0:00:58.82,0:01:06.57,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:06.65,0:01:07.85,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:08.60,0:01:15.62,Default,,0,0,0,,{\blur1.5}La cantidad de porciones disponibles\Ndepende del ingrediente con menor
-Dialogue: 0,0:01:15.70,0:01:17.95,Default,,0,0,0,,{\blur1.5}existencia en tránsito.
-Dialogue: 0,0:01:18.03,0:01:21.39,Default,,0,0,0,,{\blur1.5}Si falta uno, la venta se bloquea.
-Dialogue: 0,0:01:21.47,0:01:29.40,Default,,0,0,0,,{\blur1.5}Al vender, la receta descuenta todos sus\Ningredientes y guarda un snapshot para
-Dialogue: 0,0:01:29.48,0:01:34.87,Default,,0,0,0,,{\blur1.5}que los cambios futuros no\Nalteren las ventas pasadas.
-Dialogue: 0,0:01:34.95,0:01:42.47,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:42.55,0:01:43.75,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:44.47,0:01:46.19,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:46.27,0:01:51.28,Default,,0,0,0,,{\blur1.5}Primero: Receta con\Ningrediente sin tránsito.
-Dialogue: 0,0:01:51.36,0:01:54.89,Default,,0,0,0,,{\blur1.5}Segundo: Precio menor que costo.
-Dialogue: 0,0:01:54.97,0:01:59.75,Default,,0,0,0,,{\blur1.5}Tercero: Cantidades decimales innecesarias.
-Dialogue: 0,0:01:59.83,0:02:08.56,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:08.64,0:02:16.01,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:16.79,0:02:18.67,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:18.75,0:02:23.97,Default,,0,0,0,,{\blur1.5}Primero: Revisar porciones\Nantes del servicio.
-Dialogue: 0,0:02:24.05,0:02:26.96,Default,,0,0,0,,{\blur1.5}Segundo: Actualizar costo.
-Dialogue: 0,0:02:27.04,0:02:30.65,Default,,0,0,0,,{\blur1.5}Tercero: Probar venta de receta.
-Dialogue: 0,0:02:30.73,0:02:39.06,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:39.14,0:02:41.48,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:42.26,0:02:43.68,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:43.76,0:02:51.89,Default,,0,0,0,,{\blur1.5}El combo cubano se crea con cuatro\Ningredientes, se calcula margen y se vende
-Dialogue: 0,0:02:51.97,0:02:54.14,Default,,0,0,0,,{\blur1.5}descontando tránsito.
-Dialogue: 0,0:02:54.22,0:03:01.93,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:03:02.01,0:03:08.44,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:09.22,0:03:12.42,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Ingredientes.
-Dialogue: 0,0:03:12.50,0:03:21.79,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:21.87,0:03:26.95,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:27.03,0:03:33.74,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:34.52,0:03:38.09,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Costo y margen.
-Dialogue: 0,0:03:38.17,0:03:47.56,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:47.64,0:03:57.27,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:57.35,0:03:58.73,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:59.51,0:04:02.30,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Porciones.
-Dialogue: 0,0:04:02.38,0:04:09.04,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:09.12,0:04:15.67,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:15.75,0:04:22.85,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:23.63,0:04:26.96,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:27.04,0:04:35.78,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:35.86,0:04:37.19,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:37.27,0:04:46.60,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:46.68,0:04:49.19,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:49.97,0:04:59.29,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NIngredientes; Costo y margen; Porciones.
-Dialogue: 0,0:04:59.37,0:05:07.99,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:05:08.07,0:05:15.04,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:15.82,0:05:17.05,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:17.13,0:05:25.53,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NIngredientes; Costo y margen; Porciones.
-Dialogue: 0,0:05:25.61,0:05:32.81,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:33.59,0:05:35.44,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:35.52,0:05:42.66,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Ingredientes;\NCosto y margen; Porciones.
-Dialogue: 0,0:05:42.74,0:05:51.80,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:51.88,0:05:53.24,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:54.02,0:05:56.07,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:56.15,0:06:04.91,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:06:04.99,0:06:08.69,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:08.77,0:06:15.88,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:16.66,0:06:18.74,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:18.82,0:06:24.15,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:24.23,0:06:31.60,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:31.68,0:06:40.85,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:40.93,0:06:42.29,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:43.07,0:06:44.43,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:44.51,0:06:53.17,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:53.25,0:07:00.71,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:07:00.79,0:07:08.13,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:08.91,0:07:10.97,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:11.05,0:07:19.42,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:19.50,0:07:27.88,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:27.96,0:07:33.06,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:33.84,0:07:36.24,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:36.32,0:07:39.72,Default,,0,0,0,,{\blur1.5}¿Cómo se calculan porciones?
-Dialogue: 0,0:07:39.80,0:07:42.70,Default,,0,0,0,,{\blur1.5}¿Qué guarda el snapshot?
-Dialogue: 0,0:07:42.78,0:07:45.81,Default,,0,0,0,,{\blur1.5}¿Puedo editar una receta?
-Dialogue: 0,0:07:45.89,0:07:55.74,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:56.52,0:07:58.29,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:58.37,0:08:07.77,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:08:07.85,0:08:10.85,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:10.93,0:08:14.54,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:15.32,0:08:17.97,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 10.
-Dialogue: 0,0:08:18.05,0:08:23.65,Default,,0,0,0,,{\blur1.5}Recuerde: Ingredientes,\NCosto y margen, Porciones.
-Dialogue: 0,0:08:23.73,0:08:32.62,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:33.40,0:08:35.95,Default,,0,0,0,,{\blur1.5}Fin del capítulo 10.
-Dialogue: 0,0:08:36.03,0:08:42.51,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NConsumo y Centro Filtrado.
+Dialogue: 0,0:00:00.05,0:00:03.58,Default,,0,0,0,,{\blur1.5}Capítulo 10: Recetas:\Ncosto, porciones y consumo.
+Dialogue: 0,0:00:03.66,0:00:09.48,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NIngredientes, Costo y margen, Porciones.
+Dialogue: 0,0:00:09.56,0:00:15.30,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:15.38,0:00:18.10,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:18.88,0:00:24.25,Default,,0,0,0,,{\blur1.5}En Recetas cree un plato, agregue ingredientes con cantidad y unidad, y fije su
+Dialogue: 0,0:00:24.33,0:00:25.53,Default,,0,0,0,,{\blur1.5}precio.
+Dialogue: 0,0:00:25.16,0:00:30.32,Default,,0,0,0,,{\blur1.5}La app suma el costo actual de los\Ningredientes y calcula ganancia y margen.
+Dialogue: 0,0:00:30.40,0:00:34.46,Default,,0,0,0,,{\blur1.5}Puede editar la receta, cambiar\Nun ingrediente o eliminarla.
+Dialogue: 0,0:00:34.54,0:00:38.88,Default,,0,0,0,,{\blur1.5}Las recetas usan cantidades enteras\Npara simplificar el control.
+Dialogue: 0,0:00:38.96,0:00:44.05,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:44.13,0:00:45.33,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:45.66,0:00:50.24,Default,,0,0,0,,{\blur1.5}La cantidad de porciones disponibles\Ndepende del ingrediente con menor
+Dialogue: 0,0:00:50.32,0:00:51.77,Default,,0,0,0,,{\blur1.5}existencia en tránsito.
+Dialogue: 0,0:00:51.85,0:00:54.04,Default,,0,0,0,,{\blur1.5}Si falta uno, la venta se bloquea.
+Dialogue: 0,0:00:54.12,0:00:59.30,Default,,0,0,0,,{\blur1.5}Al vender, la receta descuenta todos sus\Ningredientes y guarda un snapshot para
+Dialogue: 0,0:00:59.38,0:01:02.89,Default,,0,0,0,,{\blur1.5}que los cambios futuros no\Nalteren las ventas pasadas.
+Dialogue: 0,0:01:02.97,0:01:07.88,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:07.96,0:01:09.16,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:09.46,0:01:10.66,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:10.66,0:01:13.93,Default,,0,0,0,,{\blur1.5}Primero: Receta con\Ningrediente sin tránsito.
+Dialogue: 0,0:01:14.01,0:01:16.32,Default,,0,0,0,,{\blur1.5}Segundo: Precio menor que costo.
+Dialogue: 0,0:01:16.40,0:01:19.53,Default,,0,0,0,,{\blur1.5}Tercero: Cantidades decimales innecesarias.
+Dialogue: 0,0:01:19.61,0:01:25.35,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:25.43,0:01:30.28,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:31.06,0:01:32.26,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:32.34,0:01:35.74,Default,,0,0,0,,{\blur1.5}Primero: Revisar porciones\Nantes del servicio.
+Dialogue: 0,0:01:35.82,0:01:37.70,Default,,0,0,0,,{\blur1.5}Segundo: Actualizar costo.
+Dialogue: 0,0:01:37.78,0:01:40.12,Default,,0,0,0,,{\blur1.5}Tercero: Probar venta de receta.
+Dialogue: 0,0:01:40.20,0:01:45.63,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:45.71,0:01:47.22,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:47.100,0:01:49.20,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:48.98,0:01:54.31,Default,,0,0,0,,{\blur1.5}El combo cubano se crea con cuatro\Ningredientes, se calcula margen y se vende
+Dialogue: 0,0:01:54.39,0:01:55.78,Default,,0,0,0,,{\blur1.5}descontando tránsito.
+Dialogue: 0,0:01:55.86,0:02:00.90,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:02:00.98,0:02:05.19,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:05.97,0:02:07.99,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Ingredientes.
+Dialogue: 0,0:02:08.07,0:02:13.99,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:14.07,0:02:17.28,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:17.36,0:02:21.63,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:22.41,0:02:24.70,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Costo y margen.
+Dialogue: 0,0:02:24.78,0:02:30.86,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:30.94,0:02:37.17,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:37.25,0:02:38.45,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:38.90,0:02:40.71,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Porciones.
+Dialogue: 0,0:02:40.79,0:02:45.14,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:45.22,0:02:49.50,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:49.58,0:02:54.22,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:54.100,0:02:57.12,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:57.20,0:03:02.80,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:03:02.88,0:03:04.08,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:03:03.79,0:03:09.77,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:09.85,0:03:11.43,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:12.21,0:03:18.17,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NIngredientes; Costo y margen; Porciones.
+Dialogue: 0,0:03:18.25,0:03:23.75,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:23.83,0:03:28.28,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:29.06,0:03:30.26,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:29.93,0:03:35.53,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NIngredientes; Costo y margen; Porciones.
+Dialogue: 0,0:03:35.61,0:03:40.41,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:41.19,0:03:42.39,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:42.46,0:03:47.17,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Ingredientes;\NCosto y margen; Porciones.
+Dialogue: 0,0:03:47.25,0:03:53.24,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:53.32,0:03:54.52,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:54.97,0:03:56.28,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:56.36,0:04:02.04,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:04:02.12,0:04:04.50,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:04:04.58,0:04:09.18,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:09.96,0:04:11.29,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:11.37,0:04:14.80,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:14.88,0:04:19.64,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:19.72,0:04:25.66,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:25.74,0:04:26.94,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:27.37,0:04:28.57,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:28.31,0:04:33.94,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:34.02,0:04:38.86,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:38.94,0:04:43.71,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:44.49,0:04:45.80,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:45.88,0:04:51.33,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:51.41,0:04:56.85,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:04:56.93,0:05:00.24,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:05:01.02,0:05:02.59,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:05:02.67,0:05:04.91,Default,,0,0,0,,{\blur1.5}¿Cómo se calculan porciones?
+Dialogue: 0,0:05:04.99,0:05:06.90,Default,,0,0,0,,{\blur1.5}¿Qué guarda el snapshot?
+Dialogue: 0,0:05:06.98,0:05:08.97,Default,,0,0,0,,{\blur1.5}¿Puedo editar una receta?
+Dialogue: 0,0:05:09.05,0:05:15.60,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:16.38,0:05:17.58,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:17.56,0:05:23.56,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:23.64,0:05:25.53,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:25.61,0:05:27.90,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:28.68,0:05:30.39,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 10.
+Dialogue: 0,0:05:30.47,0:05:34.11,Default,,0,0,0,,{\blur1.5}Recuerde: Ingredientes,\NCosto y margen, Porciones.
+Dialogue: 0,0:05:34.19,0:05:39.98,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:40.76,0:05:42.40,Default,,0,0,0,,{\blur1.5}Fin del capítulo 10.
+Dialogue: 0,0:05:42.48,0:05:46.68,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NConsumo y Centro Filtrado.

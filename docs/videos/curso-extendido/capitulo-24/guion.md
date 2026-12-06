@@ -1,6 +1,6 @@
 # Capítulo 24 — Análisis y auditoría de inventario
 
-**Duración:** 8:24
+**Duración:** 5:35
 **Video:** `InventarioY-Curso-Extendido-24.mp4`
 **Miniatura:** `thumbnail.jpg`
 

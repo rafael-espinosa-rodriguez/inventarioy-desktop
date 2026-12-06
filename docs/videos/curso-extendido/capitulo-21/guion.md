@@ -1,6 +1,6 @@
 # Capítulo 21 — Mesas y comandas
 
-**Duración:** 8:38
+**Duración:** 5:44
 **Video:** `InventarioY-Curso-Extendido-21.mp4`
 **Miniatura:** `thumbnail.jpg`
 

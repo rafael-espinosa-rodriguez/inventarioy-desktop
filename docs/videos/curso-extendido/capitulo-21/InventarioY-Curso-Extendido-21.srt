@@ -1,411 +1,411 @@
 1
-00:00:00,050 --> 00:00:03,632
+00:00:00,050 --> 00:00:02,314
 Capítulo 21: Mesas y comandas.
 
 2
-00:00:03,712 --> 00:00:13,033
+00:00:02,394 --> 00:00:08,330
 En este capítulo vamos a profundizar en
 Mesas, Enviar comanda, Agregar ítems.
 
 3
-00:00:13,113 --> 00:00:22,677
+00:00:08,410 --> 00:00:14,502
 No veremos solo dónde están los botones:
 entenderemos cuándo usar cada función,
 
 4
-00:00:22,757 --> 00:00:27,317
+00:00:14,582 --> 00:00:17,471
 qué datos mueve y cómo evitar errores.
 
 5
-00:00:28,097 --> 00:00:33,501
+00:00:18,251 --> 00:00:21,748
 Cree mesas con nombre y
 zona desde Configuración.
 
 6
-00:00:33,581 --> 00:00:40,1000
+00:00:21,828 --> 00:00:26,639
 En Ventas seleccione la mesa,
 agregue productos y envíe la comanda.
 
 7
-00:00:41,080 --> 00:00:45,924
+00:00:26,719 --> 00:00:29,851
 Cada mesa mantiene una sola comanda abierta.
 
 8
-00:00:46,004 --> 00:00:54,655
+00:00:29,931 --> 00:00:35,545
 Si agrega productos después, solo se
 envían los nuevos, sin duplicar lo que ya
 
 9
-00:00:54,735 --> 00:00:56,333
+00:00:35,625 --> 00:00:36,825
 está en cocina.
 
 10
-00:00:56,413 --> 00:01:04,728
+00:00:36,719 --> 00:00:42,114
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 11
-00:01:04,808 --> 00:01:06,071
+00:00:42,194 --> 00:00:43,394
 continuar.
 
 12
-00:01:06,851 --> 00:01:14,326
+00:00:43,770 --> 00:00:48,690
 Puede cargar una comanda existente
 para cobrarla o seguir agregando ítems.
 
 13
-00:01:14,406 --> 00:01:22,493
+00:00:48,770 --> 00:00:54,094
 Al cobrar la mesa se registra la venta,
 se descuenta el tránsito y la comanda se
 
 14
-00:01:22,573 --> 00:01:23,773
+00:00:54,174 --> 00:00:55,374
 cierra.
 
 15
-00:01:23,798 --> 00:01:29,742
+00:00:54,985 --> 00:00:58,891
 Si cancela la comanda, la mesa
 queda libre para abrir otra.
 
 16
-00:01:29,822 --> 00:01:37,399
+00:00:58,971 --> 00:01:03,958
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 17
-00:01:37,479 --> 00:01:38,679
+00:01:04,038 --> 00:01:05,238
 continuar.
 
 18
-00:01:39,404 --> 00:01:41,212
+00:01:05,549 --> 00:01:06,749
 Errores comunes.
 
 19
-00:01:41,292 --> 00:01:44,282
+00:01:06,788 --> 00:01:08,720
 Primero: Duplicar comanda.
 
 20
-00:01:44,362 --> 00:01:48,059
+00:01:08,800 --> 00:01:11,197
 Segundo: Cobrar mesa sin cargar.
 
 21
-00:01:48,139 --> 00:01:51,836
+00:01:11,277 --> 00:01:13,674
 Tercero: No cancelar mesa libre.
 
 22
-00:01:51,916 --> 00:02:01,044
+00:01:13,754 --> 00:01:19,712
 Cualquiera de estos errores afecta el
 inventario, el dinero o la trazabilidad.
 
 23
-00:02:01,124 --> 00:02:08,835
+00:01:19,792 --> 00:01:24,821
 Revise siempre dos veces antes de
 confirmar una operación crítica.
 
 24
-00:02:09,615 --> 00:02:11,599
+00:01:25,601 --> 00:01:26,884
 Buenas prácticas.
 
 25
-00:02:11,679 --> 00:02:14,998
+00:01:26,964 --> 00:01:29,129
 Primero: Enviar solo nuevos.
 
 26
-00:02:15,078 --> 00:02:18,883
+00:01:29,209 --> 00:01:31,694
 Segundo: Cargar antes de cobrar.
 
 27
-00:02:18,963 --> 00:02:22,768
+00:01:31,774 --> 00:01:34,260
 Tercero: Revisar mesas ocupadas.
 
 28
-00:02:22,848 --> 00:02:31,630
+00:01:34,340 --> 00:01:40,112
 Aplique estas rutinas en cada turno:
 la constancia vale más que cualquier
 
 29
-00:02:31,710 --> 00:02:34,179
+00:01:40,192 --> 00:01:41,795
 corrección posterior.
 
 30
-00:02:34,959 --> 00:02:36,477
+00:01:42,575 --> 00:01:43,775
 Caso práctico.
 
 31
-00:02:36,557 --> 00:02:44,919
+00:01:43,625 --> 00:01:49,092
 Mesa 1 envía comanda, agrega cerveza
 y luego se cobra cerrando la comanda.
 
 32
-00:02:44,999 --> 00:02:53,247
+00:01:49,172 --> 00:01:54,565
 Observe cómo la decisión correcta deja
 evidencia, protege el inventario y
 
 33
-00:02:53,327 --> 00:03:00,206
+00:01:54,645 --> 00:01:59,137
 permite explicar el resultado
 a cualquier persona del equipo.
 
 34
-00:03:00,986 --> 00:03:03,344
+00:01:59,917 --> 00:02:01,424
 Ejercicio uno: Mesas.
 
 35
-00:03:03,424 --> 00:03:12,634
+00:02:01,504 --> 00:02:07,471
 Abra el módulo correspondiente, realice
 la tarea con datos de prueba y verifique
 
 36
-00:03:12,714 --> 00:03:17,744
+00:02:07,551 --> 00:02:10,796
 el resultado en la pantalla y en el reporte.
 
 37
-00:03:17,824 --> 00:03:24,479
+00:02:10,876 --> 00:02:15,179
 Si algo no coincide, no continúe:
 revise el paso anterior.
 
 38
-00:03:25,259 --> 00:03:28,760
+00:02:15,959 --> 00:02:18,198
 Ejercicio dos: Enviar comanda.
 
 39
-00:03:28,840 --> 00:03:38,072
+00:02:18,278 --> 00:02:24,226
 Repita la tarea cambiando un dato: una
 unidad, una fecha, un rol o una moneda.
 
 40
-00:03:38,152 --> 00:03:47,622
+00:02:24,306 --> 00:02:30,410
 Compruebe que el sistema valida el cambio
 y que el historial refleja exactamente
 
 41
-00:03:47,702 --> 00:03:49,054
+00:02:30,490 --> 00:02:31,690
 lo que hizo.
 
 42
-00:03:49,834 --> 00:03:53,119
+00:02:32,117 --> 00:02:34,286
 Ejercicio tres: Agregar ítems.
 
 43
-00:03:53,199 --> 00:03:59,960
+00:02:34,366 --> 00:02:38,858
 Practique el flujo completo
 desde el inicio hasta el reporte.
 
 44
-00:04:00,040 --> 00:04:06,689
+00:02:38,938 --> 00:02:43,356
 Documente el resultado y compare
 con la teoría del capítulo.
 
 45
-00:04:06,769 --> 00:04:13,979
+00:02:43,436 --> 00:02:48,228
 Esta repetición es lo que convierte
 el conocimiento en habilidad.
 
 46
-00:04:14,759 --> 00:04:18,058
+00:02:49,008 --> 00:02:51,108
 Ejercicio final del capítulo.
 
 47
-00:04:18,138 --> 00:04:26,795
+00:02:51,188 --> 00:02:56,746
 Repita el flujo con un caso distinto,
 verifique los totales y documente qué
 
 48
-00:04:26,875 --> 00:04:28,193
+00:02:56,826 --> 00:02:58,026
 aprendió.
 
 49
-00:04:28,273 --> 00:04:37,513
+00:02:57,728 --> 00:03:03,661
 Si puede explicar cada paso a un compañero,
 ya domina esta función y puede pasar
 
 50
-00:04:37,593 --> 00:04:40,075
+00:03:03,741 --> 00:03:05,315
 al siguiente capítulo.
 
 51
-00:04:40,855 --> 00:04:50,103
+00:03:06,095 --> 00:03:12,041
 Antes de continuar, confirme que puede:
 Mesas; Enviar comanda; Agregar ítems.
 
 52
-00:04:50,183 --> 00:04:59,066
+00:03:12,121 --> 00:03:17,833
 Si alguna tarea no le sale sin ayuda,
 repita el capítulo y los ejercicios.
 
 53
-00:04:59,146 --> 00:05:06,334
+00:03:17,913 --> 00:03:22,529
 No avance con dudas: cada
 capítulo es la base del siguiente.
 
 54
-00:05:07,114 --> 00:05:08,481
+00:03:23,309 --> 00:03:24,509
 Objetivos.
 
 55
-00:05:08,561 --> 00:05:17,525
+00:03:24,258 --> 00:03:30,106
 Al terminar este capítulo usted podrá
 Mesas; Enviar comanda; Agregar ítems.
 
 56
-00:05:17,605 --> 00:05:25,603
+00:03:30,186 --> 00:03:35,402
 Tome nota de cada objetivo y
 compruébelo al final con el checklist.
 
 57
-00:05:26,383 --> 00:05:28,306
+00:03:36,182 --> 00:03:37,423
 Conceptos clave.
 
 58
-00:05:28,386 --> 00:05:35,439
+00:03:37,503 --> 00:03:42,131
 Repase estas ideas: Mesas;
 Enviar comanda; Agregar ítems.
 
 59
-00:05:35,519 --> 00:05:44,950
+00:03:42,211 --> 00:03:48,409
 No memorice botones: entienda qué dato
 entra, qué se guarda y qué reporte se
 
 60
-00:05:45,030 --> 00:05:46,452
+00:03:48,489 --> 00:03:49,689
 afecta.
 
 61
-00:05:47,232 --> 00:05:49,276
+00:03:50,180 --> 00:03:51,480
 Flujo recomendado.
 
 62
-00:05:49,356 --> 00:05:58,126
+00:03:51,560 --> 00:03:57,231
 Primero prepare los datos; después
 ejecute la operación; luego verifique el
 
 63
-00:05:58,206 --> 00:06:01,902
+00:03:57,311 --> 00:03:59,685
 resultado; finalmente documente.
 
 64
-00:06:01,982 --> 00:06:09,100
+00:03:59,765 --> 00:04:04,362
 Este orden evita duplicados,
 faltantes y ventas mal cobradas.
 
 65
-00:06:09,880 --> 00:06:11,925
+00:04:05,142 --> 00:04:06,480
 Datos y auditoría.
 
 66
-00:06:12,005 --> 00:06:17,239
+00:04:06,560 --> 00:04:10,023
 Cada operación deja
 fecha, usuario y detalle.
 
 67
-00:06:17,319 --> 00:06:24,560
+00:04:10,103 --> 00:04:14,906
 Por eso es importante usar el
 rol correcto y no compartir PIN.
 
 68
-00:06:24,640 --> 00:06:33,653
+00:04:14,986 --> 00:04:20,970
 Si algo sale mal, el historial permite
 reconstruir lo ocurrido y corregir con
 
 69
-00:06:33,733 --> 00:06:35,070
+00:04:21,050 --> 00:04:22,250
 evidencia.
 
 70
-00:06:35,850 --> 00:06:37,208
+00:04:22,695 --> 00:04:23,895
 Integración.
 
 71
-00:06:37,288 --> 00:06:45,956
+00:04:23,621 --> 00:04:29,178
 Este módulo se relaciona con almacén,
 ventas, caja, reportes y auditoría.
 
 72
-00:06:46,036 --> 00:06:53,505
+00:04:29,258 --> 00:04:34,042
 Un dato mal puesto aquí aparece
 como diferencia en otro módulo.
 
 73
-00:06:53,585 --> 00:07:00,935
+00:04:34,122 --> 00:04:38,829
 Revise siempre el efecto completo,
 no solo la pantalla actual.
 
 74
-00:07:01,715 --> 00:07:03,776
+00:04:39,609 --> 00:04:40,949
 Control de calidad.
 
 75
-00:07:03,856 --> 00:07:12,227
+00:04:41,029 --> 00:04:46,552
 Antes de cerrar el día revise totales,
 movimientos, devoluciones y alertas.
 
 76
-00:07:12,307 --> 00:07:20,677
+00:04:46,632 --> 00:04:52,156
 Si encuentra una diferencia, investigue
 el origen y registre la corrección.
 
 77
-00:07:20,757 --> 00:07:25,860
+00:04:52,236 --> 00:04:55,592
 Nunca oculte un problema
 borrando información.
 
 78
-00:07:26,640 --> 00:07:29,214
+00:04:56,372 --> 00:04:58,039
 Preguntas de repaso.
 
 79
-00:07:29,294 --> 00:07:32,132
+00:04:58,119 --> 00:04:59,959
 ¿Una comanda por mesa?
 
 80
-00:07:32,212 --> 00:07:34,653
+00:05:00,039 --> 00:05:01,618
 ¿Cómo agrego ítems?
 
 81
-00:07:34,733 --> 00:07:37,306
+00:05:01,698 --> 00:05:03,364
 ¿Qué pasa al cobrar?
 
 82
-00:07:37,386 --> 00:07:47,920
+00:05:03,444 --> 00:05:10,349
 Responda cada una en voz alta; si duda,
 vuelva al ejemplo y repita el ejercicio.
 
 83
-00:07:48,700 --> 00:07:50,442
+00:05:11,129 --> 00:05:12,329
 Práctica final.
 
 84
-00:07:50,522 --> 00:07:59,798
+00:05:12,303 --> 00:05:18,253
 Repita el flujo completo con datos
 distintos, revise el reporte y explique el
 
 85
-00:07:59,878 --> 00:08:02,836
+00:05:18,333 --> 00:05:20,210
 resultado a un compañero.
 
 86
-00:08:02,916 --> 00:08:06,481
+00:05:20,290 --> 00:05:22,559
 Si puede enseñarlo, lo domina.
 
 87
-00:08:07,261 --> 00:08:10,163
+00:05:23,339 --> 00:05:25,218
 Resumen del capítulo 21.
 
 88
-00:08:10,243 --> 00:08:16,003
+00:05:25,298 --> 00:05:29,054
 Recuerde: Mesas, Enviar
 comanda, Agregar ítems.
 
 89
-00:08:16,083 --> 00:08:25,820
+00:05:29,134 --> 00:05:35,501
 Aplique estos pasos en su negocio, revise
 los reportes y conserve la evidencia.
 
 90
-00:08:26,600 --> 00:08:29,271
+00:05:36,281 --> 00:05:38,015
 Fin del capítulo 21.
 
 91
-00:08:29,351 --> 00:08:37,111
+00:05:38,095 --> 00:05:43,182
 En el próximo capítulo: Pantalla
 Cocina y trabajo en red.

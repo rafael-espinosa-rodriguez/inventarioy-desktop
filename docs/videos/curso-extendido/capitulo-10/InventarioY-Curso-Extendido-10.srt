@@ -1,422 +1,422 @@
 1
-00:00:00,050 --> 00:00:05,484
+00:00:00,050 --> 00:00:03,581
 Capítulo 10: Recetas:
 costo, porciones y consumo.
 
 2
-00:00:05,564 --> 00:00:14,487
+00:00:03,661 --> 00:00:09,476
 En este capítulo vamos a profundizar en
 Ingredientes, Costo y margen, Porciones.
 
 3
-00:00:14,567 --> 00:00:23,377
+00:00:09,556 --> 00:00:15,298
 No veremos solo dónde están los botones:
 entenderemos cuándo usar cada función,
 
 4
-00:00:23,457 --> 00:00:27,653
+00:00:15,378 --> 00:00:18,098
 qué datos mueve y cómo evitar errores.
 
 5
-00:00:28,433 --> 00:00:36,602
+00:00:18,878 --> 00:00:24,250
 En Recetas cree un plato, agregue ingredientes con cantidad y unidad, y fije su
 
 6
-00:00:36,682 --> 00:00:37,882
+00:00:24,330 --> 00:00:25,530
 precio.
 
 7
-00:00:37,935 --> 00:00:45,791
+00:00:25,158 --> 00:00:30,322
 La app suma el costo actual de los
 ingredientes y calcula ganancia y margen.
 
 8
-00:00:45,871 --> 00:00:52,057
+00:00:30,402 --> 00:00:34,463
 Puede editar la receta, cambiar
 un ingrediente o eliminarla.
 
 9
-00:00:52,137 --> 00:00:58,739
+00:00:34,543 --> 00:00:38,879
 Las recetas usan cantidades enteras
 para simplificar el control.
 
 10
-00:00:58,819 --> 00:01:06,571
+00:00:38,959 --> 00:00:44,055
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 11
-00:01:06,651 --> 00:01:07,851
+00:00:44,135 --> 00:00:45,335
 continuar.
 
 12
-00:01:08,604 --> 00:01:15,617
+00:00:45,663 --> 00:00:50,242
 La cantidad de porciones disponibles
 depende del ingrediente con menor
 
 13
-00:01:15,697 --> 00:01:17,948
+00:00:50,322 --> 00:00:51,773
 existencia en tránsito.
 
 14
-00:01:18,028 --> 00:01:21,393
+00:00:51,853 --> 00:00:54,037
 Si falta uno, la venta se bloquea.
 
 15
-00:01:21,473 --> 00:01:29,398
+00:00:54,117 --> 00:00:59,296
 Al vender, la receta descuenta todos sus
 ingredientes y guarda un snapshot para
 
 16
-00:01:29,478 --> 00:01:34,870
+00:00:59,376 --> 00:01:02,890
 que los cambios futuros no
 alteren las ventas pasadas.
 
 17
-00:01:34,950 --> 00:01:42,470
+00:01:02,970 --> 00:01:07,883
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 18
-00:01:42,550 --> 00:01:43,750
+00:01:07,963 --> 00:01:09,163
 continuar.
 
 19
-00:01:44,466 --> 00:01:46,193
+00:01:09,462 --> 00:01:10,662
 Errores comunes.
 
 20
-00:01:46,273 --> 00:01:51,275
+00:01:10,656 --> 00:01:13,934
 Primero: Receta con
 ingrediente sin tránsito.
 
 21
-00:01:51,355 --> 00:01:54,889
+00:01:14,014 --> 00:01:16,322
 Segundo: Precio menor que costo.
 
 22
-00:01:54,969 --> 00:01:59,746
+00:01:16,402 --> 00:01:19,531
 Tercero: Cantidades decimales innecesarias.
 
 23
-00:01:59,826 --> 00:02:08,555
+00:01:19,611 --> 00:01:25,352
 Cualquiera de estos errores afecta el
 inventario, el dinero o la trazabilidad.
 
 24
-00:02:08,635 --> 00:02:16,010
+00:01:25,432 --> 00:01:30,278
 Revise siempre dos veces antes de
 confirmar una operación crítica.
 
 25
-00:02:16,790 --> 00:02:18,668
+00:01:31,058 --> 00:01:32,262
 Buenas prácticas.
 
 26
-00:02:18,748 --> 00:02:23,969
+00:01:32,342 --> 00:01:35,736
 Primero: Revisar porciones
 antes del servicio.
 
 27
-00:02:24,049 --> 00:02:26,964
+00:01:35,816 --> 00:01:37,700
 Segundo: Actualizar costo.
 
 28
-00:02:27,044 --> 00:02:30,651
+00:01:37,780 --> 00:01:40,117
 Tercero: Probar venta de receta.
 
 29
-00:02:30,731 --> 00:02:39,063
+00:01:40,197 --> 00:01:45,631
 Aplique estas rutinas en cada turno:
 la constancia vale más que cualquier
 
 30
-00:02:39,143 --> 00:02:41,482
+00:01:45,711 --> 00:01:47,217
 corrección posterior.
 
 31
-00:02:42,262 --> 00:02:43,676
+00:01:47,997 --> 00:01:49,197
 Caso práctico.
 
 32
-00:02:43,756 --> 00:02:51,894
+00:01:48,980 --> 00:01:54,305
 El combo cubano se crea con cuatro
 ingredientes, se calcula margen y se vende
 
 33
-00:02:51,974 --> 00:02:54,136
+00:01:54,385 --> 00:01:55,779
 descontando tránsito.
 
 34
-00:02:54,216 --> 00:03:01,927
+00:01:55,859 --> 00:02:00,904
 Observe cómo la decisión correcta deja
 evidencia, protege el inventario y
 
 35
-00:03:02,007 --> 00:03:08,437
+00:02:00,984 --> 00:02:05,186
 permite explicar el resultado
 a cualquier persona del equipo.
 
 36
-00:03:09,217 --> 00:03:12,418
+00:02:05,966 --> 00:02:07,986
 Ejercicio uno: Ingredientes.
 
 37
-00:03:12,498 --> 00:03:21,792
+00:02:08,066 --> 00:02:13,985
 Abra el módulo correspondiente, realice
 la tarea con datos de prueba y verifique
 
 38
-00:03:21,872 --> 00:03:26,948
+00:02:14,065 --> 00:02:17,285
 el resultado en la pantalla y en el reporte.
 
 39
-00:03:27,028 --> 00:03:33,744
+00:02:17,365 --> 00:02:21,634
 Si algo no coincide, no continúe:
 revise el paso anterior.
 
 40
-00:03:34,524 --> 00:03:38,086
+00:02:22,414 --> 00:02:24,702
 Ejercicio dos: Costo y margen.
 
 41
-00:03:38,166 --> 00:03:47,556
+00:02:24,782 --> 00:02:30,857
 Repita la tarea cambiando un dato: una
 unidad, una fecha, un rol o una moneda.
 
 42
-00:03:47,636 --> 00:03:57,269
+00:02:30,937 --> 00:02:37,170
 Compruebe que el sistema valida el cambio
 y que el historial refleja exactamente
 
 43
-00:03:57,349 --> 00:03:58,725
+00:02:37,250 --> 00:02:38,450
 lo que hizo.
 
 44
-00:03:59,505 --> 00:04:02,298
+00:02:38,897 --> 00:02:40,706
 Ejercicio tres: Porciones.
 
 45
-00:04:02,378 --> 00:04:09,038
+00:02:40,786 --> 00:02:45,138
 Practique el flujo completo
 desde el inicio hasta el reporte.
 
 46
-00:04:09,118 --> 00:04:15,668
+00:02:45,218 --> 00:02:49,497
 Documente el resultado y compare
 con la teoría del capítulo.
 
 47
-00:04:15,748 --> 00:04:22,849
+00:02:49,577 --> 00:02:54,219
 Esta repetición es lo que convierte
 el conocimiento en habilidad.
 
 48
-00:04:23,629 --> 00:04:26,960
+00:02:54,999 --> 00:02:57,116
 Ejercicio final del capítulo.
 
 49
-00:04:27,040 --> 00:04:35,781
+00:02:57,196 --> 00:03:02,797
 Repita el flujo con un caso distinto,
 verifique los totales y documente qué
 
 50
-00:04:35,861 --> 00:04:37,193
+00:03:02,877 --> 00:03:04,077
 aprendió.
 
 51
-00:04:37,273 --> 00:04:46,602
+00:03:03,786 --> 00:03:09,767
 Si puede explicar cada paso a un compañero,
 ya domina esta función y puede pasar
 
 52
-00:04:46,682 --> 00:04:49,189
+00:03:09,847 --> 00:03:11,433
 al siguiente capítulo.
 
 53
-00:04:49,969 --> 00:04:59,292
+00:03:12,213 --> 00:03:18,168
 Antes de continuar, confirme que puede:
 Ingredientes; Costo y margen; Porciones.
 
 54
-00:04:59,372 --> 00:05:07,990
+00:03:18,248 --> 00:03:23,750
 Si alguna tarea no le sale sin ayuda,
 repita el capítulo y los ejercicios.
 
 55
-00:05:08,070 --> 00:05:15,042
+00:03:23,830 --> 00:03:28,276
 No avance con dudas: cada
 capítulo es la base del siguiente.
 
 56
-00:05:15,822 --> 00:05:17,046
+00:03:29,056 --> 00:03:30,256
 Objetivos.
 
 57
-00:05:17,126 --> 00:05:25,528
+00:03:29,930 --> 00:03:35,528
 Al terminar este capítulo usted podrá
 Ingredientes; Costo y margen; Porciones.
 
 58
-00:05:25,608 --> 00:05:32,813
+00:03:35,608 --> 00:03:40,405
 Tome nota de cada objetivo y
 compruébelo al final con el checklist.
 
 59
-00:05:33,593 --> 00:05:35,438
+00:03:41,185 --> 00:03:42,385
 Conceptos clave.
 
 60
-00:05:35,518 --> 00:05:42,657
+00:03:42,462 --> 00:03:47,171
 Repase estas ideas: Ingredientes;
 Costo y margen; Porciones.
 
 61
-00:05:42,737 --> 00:05:51,800
+00:03:47,251 --> 00:03:53,237
 No memorice botones: entienda qué dato
 entra, qué se guarda y qué reporte se
 
 62
-00:05:51,880 --> 00:05:53,244
+00:03:53,317 --> 00:03:54,517
 afecta.
 
 63
-00:05:54,024 --> 00:05:56,067
+00:03:54,975 --> 00:03:56,277
 Flujo recomendado.
 
 64
-00:05:56,147 --> 00:06:04,912
+00:03:56,357 --> 00:04:02,038
 Primero prepare los datos; después
 ejecute la operación; luego verifique el
 
 65
-00:06:04,992 --> 00:06:08,686
+00:04:02,118 --> 00:04:04,495
 resultado; finalmente documente.
 
 66
-00:06:08,766 --> 00:06:15,880
+00:04:04,575 --> 00:04:09,180
 Este orden evita duplicados,
 faltantes y ventas mal cobradas.
 
 67
-00:06:16,660 --> 00:06:18,743
+00:04:09,960 --> 00:04:11,286
 Datos y auditoría.
 
 68
-00:06:18,823 --> 00:06:24,149
+00:04:11,366 --> 00:04:14,801
 Cada operación deja
 fecha, usuario y detalle.
 
 69
-00:06:24,229 --> 00:06:31,598
+00:04:14,881 --> 00:04:19,643
 Por eso es importante usar el
 rol correcto y no compartir PIN.
 
 70
-00:06:31,678 --> 00:06:40,849
+00:04:19,723 --> 00:04:25,657
 Si algo sale mal, el historial permite
 reconstruir lo ocurrido y corregir con
 
 71
-00:06:40,929 --> 00:06:42,291
+00:04:25,737 --> 00:04:26,937
 evidencia.
 
 72
-00:06:43,071 --> 00:06:44,428
+00:04:27,374 --> 00:04:28,574
 Integración.
 
 73
-00:06:44,508 --> 00:06:53,168
+00:04:28,312 --> 00:04:33,937
 Este módulo se relaciona con almacén,
 ventas, caja, reportes y auditoría.
 
 74
-00:06:53,248 --> 00:07:00,710
+00:04:34,017 --> 00:04:38,860
 Un dato mal puesto aquí aparece
 como diferencia en otro módulo.
 
 75
-00:07:00,790 --> 00:07:08,133
+00:04:38,940 --> 00:04:43,705
 Revise siempre el efecto completo,
 no solo la pantalla actual.
 
 76
-00:07:08,913 --> 00:07:10,974
+00:04:44,485 --> 00:04:45,804
 Control de calidad.
 
 77
-00:07:11,054 --> 00:07:19,425
+00:04:45,884 --> 00:04:51,327
 Antes de cerrar el día revise totales,
 movimientos, devoluciones y alertas.
 
 78
-00:07:19,505 --> 00:07:27,876
+00:04:51,407 --> 00:04:56,849
 Si encuentra una diferencia, investigue
 el origen y registre la corrección.
 
 79
-00:07:27,956 --> 00:07:33,059
+00:04:56,929 --> 00:05:00,236
 Nunca oculte un problema
 borrando información.
 
 80
-00:07:33,839 --> 00:07:36,243
+00:05:01,016 --> 00:05:02,593
 Preguntas de repaso.
 
 81
-00:07:36,323 --> 00:07:39,721
+00:05:02,673 --> 00:05:04,912
 ¿Cómo se calculan porciones?
 
 82
-00:07:39,801 --> 00:07:42,702
+00:05:04,992 --> 00:05:06,900
 ¿Qué guarda el snapshot?
 
 83
-00:07:42,782 --> 00:07:45,807
+00:05:06,980 --> 00:05:08,971
 ¿Puedo editar una receta?
 
 84
-00:07:45,887 --> 00:07:55,745
+00:05:09,051 --> 00:05:15,597
 Responda cada una en voz alta; si duda,
 vuelva al ejemplo y repita el ejercicio.
 
 85
-00:07:56,525 --> 00:07:58,291
+00:05:16,377 --> 00:05:17,577
 Práctica final.
 
 86
-00:07:58,371 --> 00:08:07,768
+00:05:17,561 --> 00:05:23,559
 Repita el flujo completo con datos
 distintos, revise el reporte y explique el
 
 87
-00:08:07,848 --> 00:08:10,846
+00:05:23,639 --> 00:05:25,532
 resultado a un compañero.
 
 88
-00:08:10,926 --> 00:08:14,538
+00:05:25,612 --> 00:05:27,900
 Si puede enseñarlo, lo domina.
 
 89
-00:08:15,318 --> 00:08:17,965
+00:05:28,680 --> 00:05:30,386
 Resumen del capítulo 10.
 
 90
-00:08:18,045 --> 00:08:23,647
+00:05:30,466 --> 00:05:34,105
 Recuerde: Ingredientes,
 Costo y margen, Porciones.
 
 91
-00:08:23,727 --> 00:08:32,623
+00:05:34,185 --> 00:05:39,983
 Aplique estos pasos en su negocio, revise
 los reportes y conserve la evidencia.
 
 92
-00:08:33,403 --> 00:08:35,948
+00:05:40,763 --> 00:05:42,395
 Fin del capítulo 10.
 
 93
-00:08:36,028 --> 00:08:42,510
+00:05:42,475 --> 00:05:46,677
 En el próximo capítulo:
 Consumo y Centro Filtrado.

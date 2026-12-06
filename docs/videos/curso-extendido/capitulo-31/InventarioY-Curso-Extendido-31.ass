@@ -11,94 +11,94 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:04.93,Default,,0,0,0,,{\blur1.5}Capítulo 31: Cajas, multi-caja y tablets.
-Dialogue: 0,0:00:05.01,0:00:13.63,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Cajas, Red local, Stock atómico.
-Dialogue: 0,0:00:13.71,0:00:23.19,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:23.27,0:00:27.78,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:28.56,0:00:34.23,Default,,0,0,0,,{\blur1.5}Registre cada caja o punto\Nde cobro en Configuración.
-Dialogue: 0,0:00:34.31,0:00:42.81,Default,,0,0,0,,{\blur1.5}Cada dispositivo elige su caja al conectar\Ny las ventas quedan etiquetadas para
-Dialogue: 0,0:00:42.89,0:00:44.22,Default,,0,0,0,,{\blur1.5}los reportes.
-Dialogue: 0,0:00:44.30,0:00:52.14,Default,,0,0,0,,{\blur1.5}Una caja no es un almacén: todas\Ncomparten el mismo inventario y el mismo
-Dialogue: 0,0:00:52.22,0:00:53.45,Default,,0,0,0,,{\blur1.5}tránsito.
-Dialogue: 0,0:00:53.53,0:01:01.59,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:01.67,0:01:02.89,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:03.67,0:01:11.47,Default,,0,0,0,,{\blur1.5}Las tablets y PC de la misma red\Nabren la app desde la PC principal.
-Dialogue: 0,0:01:11.55,0:01:20.40,Default,,0,0,0,,{\blur1.5}El servidor valida el stock de forma\Natómica: si dos cajas intentan vender la
-Dialogue: 0,0:01:20.48,0:01:24.23,Default,,0,0,0,,{\blur1.5}última unidad, solo una lo logra.
-Dialogue: 0,0:01:24.31,0:01:32.34,Default,,0,0,0,,{\blur1.5}La PC principal debe estar encendida;\Nsin ella, las demás no conectan.
-Dialogue: 0,0:01:32.42,0:01:41.04,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:41.12,0:01:42.43,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:43.21,0:01:45.04,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:45.12,0:01:49.21,Default,,0,0,0,,{\blur1.5}Primero: Dos cajas sin identificar.
-Dialogue: 0,0:01:49.29,0:01:51.84,Default,,0,0,0,,{\blur1.5}Segundo: Red distinta.
-Dialogue: 0,0:01:51.92,0:01:54.22,Default,,0,0,0,,{\blur1.5}Tercero: PC apagada.
-Dialogue: 0,0:01:54.30,0:02:03.53,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:03.61,0:02:11.40,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:12.18,0:02:14.25,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:14.33,0:02:18.04,Default,,0,0,0,,{\blur1.5}Primero: Caja por dispositivo.
-Dialogue: 0,0:02:18.12,0:02:20.44,Default,,0,0,0,,{\blur1.5}Segundo: Misma red.
-Dialogue: 0,0:02:20.52,0:02:22.97,Default,,0,0,0,,{\blur1.5}Tercero: Revisar IP.
-Dialogue: 0,0:02:23.05,0:02:32.20,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:32.28,0:02:34.85,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:35.63,0:02:37.15,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:37.23,0:02:43.100,Default,,0,0,0,,{\blur1.5}Dos cajas venden a la vez y\Nsolo una logra la última unidad.
-Dialogue: 0,0:02:44.08,0:02:52.33,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:02:52.41,0:02:59.30,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:00.08,0:03:02.44,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Cajas.
-Dialogue: 0,0:03:02.52,0:03:11.73,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:11.81,0:03:16.84,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:16.92,0:03:23.58,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:24.36,0:03:27.30,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Red local.
-Dialogue: 0,0:03:27.38,0:03:36.70,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:36.78,0:03:46.35,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:46.43,0:03:47.80,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:48.58,0:03:51.91,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Stock atómico.
-Dialogue: 0,0:03:51.99,0:03:58.85,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:03:58.93,0:04:05.67,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:05.75,0:04:13.06,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:13.84,0:04:17.22,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:17.30,0:04:26.16,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:26.24,0:04:27.60,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:27.68,0:04:37.14,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:37.22,0:04:39.76,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:40.54,0:04:49.29,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: Cajas; Red local; Stock atómico.
-Dialogue: 0,0:04:49.37,0:04:58.37,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:04:58.45,0:05:05.73,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:06.51,0:05:07.88,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:07.96,0:05:16.33,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NCajas; Red local; Stock atómico.
-Dialogue: 0,0:05:16.41,0:05:24.42,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:25.20,0:05:27.17,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:27.25,0:05:33.82,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Cajas;\NRed local; Stock atómico.
-Dialogue: 0,0:05:33.90,0:05:43.54,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:43.62,0:05:45.08,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:45.86,0:05:47.92,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:47.100,0:05:56.84,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:05:56.92,0:06:00.64,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:00.72,0:06:07.89,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:08.67,0:06:10.75,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:10.83,0:06:16.16,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:16.24,0:06:23.60,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:23.68,0:06:32.85,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:32.93,0:06:34.29,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:35.07,0:06:36.43,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:36.51,0:06:45.20,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:45.28,0:06:52.76,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:06:52.84,0:07:00.20,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:00.98,0:07:03.03,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:03.11,0:07:11.44,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:11.52,0:07:19.85,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:19.93,0:07:25.01,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:25.79,0:07:28.42,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:28.50,0:07:31.27,Default,,0,0,0,,{\blur1.5}¿Cómo conecto tablet?
-Dialogue: 0,0:07:31.35,0:07:33.57,Default,,0,0,0,,{\blur1.5}¿Qué pasa sin PC?
-Dialogue: 0,0:07:33.65,0:07:36.01,Default,,0,0,0,,{\blur1.5}¿Cómo asigno caja?
-Dialogue: 0,0:07:36.09,0:07:46.85,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:47.63,0:07:49.35,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:49.43,0:07:58.60,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:07:58.68,0:08:01.61,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:01.69,0:08:05.21,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:05.99,0:08:08.88,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 31.
-Dialogue: 0,0:08:08.96,0:08:14.06,Default,,0,0,0,,{\blur1.5}Recuerde: Cajas, Red local, Stock atómico.
-Dialogue: 0,0:08:14.14,0:08:23.81,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:24.59,0:08:27.21,Default,,0,0,0,,{\blur1.5}Fin del capítulo 31.
-Dialogue: 0,0:08:27.29,0:08:35.100,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Roles,\NPIN, auditoría y cierre del curso.
+Dialogue: 0,0:00:00.05,0:00:03.19,Default,,0,0,0,,{\blur1.5}Capítulo 31: Cajas, multi-caja y tablets.
+Dialogue: 0,0:00:03.27,0:00:08.84,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Cajas, Red local, Stock atómico.
+Dialogue: 0,0:00:08.92,0:00:15.04,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:15.12,0:00:18.02,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:18.80,0:00:22.49,Default,,0,0,0,,{\blur1.5}Registre cada caja o punto\Nde cobro en Configuración.
+Dialogue: 0,0:00:22.57,0:00:28.10,Default,,0,0,0,,{\blur1.5}Cada dispositivo elige su caja al conectar\Ny las ventas quedan etiquetadas para
+Dialogue: 0,0:00:28.18,0:00:29.38,Default,,0,0,0,,{\blur1.5}los reportes.
+Dialogue: 0,0:00:29.11,0:00:34.22,Default,,0,0,0,,{\blur1.5}Una caja no es un almacén: todas\Ncomparten el mismo inventario y el mismo
+Dialogue: 0,0:00:34.30,0:00:35.50,Default,,0,0,0,,{\blur1.5}tránsito.
+Dialogue: 0,0:00:35.15,0:00:40.41,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:40.49,0:00:41.69,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:42.04,0:00:47.02,Default,,0,0,0,,{\blur1.5}Las tablets y PC de la misma red\Nabren la app desde la PC principal.
+Dialogue: 0,0:00:47.10,0:00:52.75,Default,,0,0,0,,{\blur1.5}El servidor valida el stock de forma\Natómica: si dos cajas intentan vender la
+Dialogue: 0,0:00:52.83,0:00:55.20,Default,,0,0,0,,{\blur1.5}última unidad, solo una lo logra.
+Dialogue: 0,0:00:55.28,0:01:00.41,Default,,0,0,0,,{\blur1.5}La PC principal debe estar encendida;\Nsin ella, las demás no conectan.
+Dialogue: 0,0:01:00.49,0:01:05.99,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:06.07,0:01:07.27,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:07.66,0:01:08.86,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:08.93,0:01:11.64,Default,,0,0,0,,{\blur1.5}Primero: Dos cajas sin identificar.
+Dialogue: 0,0:01:11.72,0:01:13.39,Default,,0,0,0,,{\blur1.5}Segundo: Red distinta.
+Dialogue: 0,0:01:13.47,0:01:14.99,Default,,0,0,0,,{\blur1.5}Tercero: PC apagada.
+Dialogue: 0,0:01:15.07,0:01:21.20,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:21.28,0:01:26.46,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:27.24,0:01:28.57,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:28.65,0:01:31.06,Default,,0,0,0,,{\blur1.5}Primero: Caja por dispositivo.
+Dialogue: 0,0:01:31.14,0:01:32.64,Default,,0,0,0,,{\blur1.5}Segundo: Misma red.
+Dialogue: 0,0:01:32.72,0:01:34.31,Default,,0,0,0,,{\blur1.5}Tercero: Revisar IP.
+Dialogue: 0,0:01:34.39,0:01:40.37,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:40.45,0:01:42.12,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:42.90,0:01:44.10,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:43.95,0:01:48.36,Default,,0,0,0,,{\blur1.5}Dos cajas venden a la vez y\Nsolo una logra la última unidad.
+Dialogue: 0,0:01:48.44,0:01:53.82,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:01:53.90,0:01:58.38,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:01:59.16,0:02:00.66,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Cajas.
+Dialogue: 0,0:02:00.74,0:02:06.69,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:06.77,0:02:09.100,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:10.08,0:02:14.36,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:15.14,0:02:17.00,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Red local.
+Dialogue: 0,0:02:17.08,0:02:23.06,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:23.14,0:02:29.27,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:29.35,0:02:30.55,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:30.98,0:02:33.14,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Stock atómico.
+Dialogue: 0,0:02:33.22,0:02:37.68,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:37.76,0:02:42.16,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:42.24,0:02:47.01,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:47.79,0:02:49.90,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:49.98,0:02:55.59,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:02:55.67,0:02:56.87,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:02:56.57,0:03:02.56,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:02.64,0:03:04.22,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:05.00,0:03:10.69,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: Cajas; Red local; Stock atómico.
+Dialogue: 0,0:03:10.77,0:03:16.63,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:16.71,0:03:21.44,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:22.22,0:03:23.42,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:23.15,0:03:28.50,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NCajas; Red local; Stock atómico.
+Dialogue: 0,0:03:28.58,0:03:33.70,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:34.48,0:03:35.73,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:35.81,0:03:40.02,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Cajas;\NRed local; Stock atómico.
+Dialogue: 0,0:03:40.10,0:03:46.31,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:46.39,0:03:47.59,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:48.08,0:03:49.39,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:49.47,0:03:55.19,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:03:55.27,0:03:57.67,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:03:57.75,0:04:02.39,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:03.17,0:04:04.49,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:04.57,0:04:08.01,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:08.09,0:04:12.86,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:12.94,0:04:18.87,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:18.95,0:04:20.15,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:20.59,0:04:21.79,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:21.52,0:04:27.11,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:27.19,0:04:32.00,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:32.08,0:04:36.82,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:37.60,0:04:38.92,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:39.00,0:04:44.46,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:44.54,0:04:49.100,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:04:50.08,0:04:53.40,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:04:54.18,0:04:55.84,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:04:55.92,0:04:57.67,Default,,0,0,0,,{\blur1.5}¿Cómo conecto tablet?
+Dialogue: 0,0:04:57.75,0:04:59.15,Default,,0,0,0,,{\blur1.5}¿Qué pasa sin PC?
+Dialogue: 0,0:04:59.23,0:05:00.72,Default,,0,0,0,,{\blur1.5}¿Cómo asigno caja?
+Dialogue: 0,0:05:00.80,0:05:07.70,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:08.48,0:05:09.68,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:09.66,0:05:15.66,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:15.74,0:05:17.64,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:17.72,0:05:20.00,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:20.78,0:05:22.62,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 31.
+Dialogue: 0,0:05:22.70,0:05:25.96,Default,,0,0,0,,{\blur1.5}Recuerde: Cajas, Red local, Stock atómico.
+Dialogue: 0,0:05:26.04,0:05:32.26,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:33.04,0:05:34.74,Default,,0,0,0,,{\blur1.5}Fin del capítulo 31.
+Dialogue: 0,0:05:34.82,0:05:40.53,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Roles,\NPIN, auditoría y cierre del curso.

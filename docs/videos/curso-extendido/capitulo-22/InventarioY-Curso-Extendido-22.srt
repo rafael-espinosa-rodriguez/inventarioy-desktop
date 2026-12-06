@@ -1,424 +1,424 @@
 1
-00:00:00,050 --> 00:00:05,191
+00:00:00,050 --> 00:00:03,393
 Capítulo 22: Pantalla
 Cocina y trabajo en red.
 
 2
-00:00:05,271 --> 00:00:13,476
+00:00:03,473 --> 00:00:08,825
 En este capítulo vamos a profundizar
 en Estados, Actualización, Otra PC o
 
 3
-00:00:13,556 --> 00:00:14,838
+00:00:08,905 --> 00:00:10,105
 tablet.
 
 4
-00:00:14,918 --> 00:00:23,805
+00:00:09,798 --> 00:00:15,596
 No veremos solo dónde están los botones:
 entenderemos cuándo usar cada función,
 
 5
-00:00:23,885 --> 00:00:28,118
+00:00:15,676 --> 00:00:18,423
 qué datos mueve y cómo evitar errores.
 
 6
-00:00:28,898 --> 00:00:35,619
+00:00:19,203 --> 00:00:23,615
 La pantalla Cocina muestra
 pendientes, en preparación y listas.
 
 7
-00:00:35,699 --> 00:00:39,722
+00:00:23,695 --> 00:00:26,325
 Avance con Iniciar, Listo y Entregado.
 
 8
-00:00:39,802 --> 00:00:47,711
+00:00:26,405 --> 00:00:31,601
 Se actualiza cada cinco segundos, así
 que los cambios de una caja llegan a
 
 9
-00:00:47,791 --> 00:00:49,870
+00:00:31,681 --> 00:00:33,028
 cocina sin recargar.
 
 10
-00:00:49,950 --> 00:00:55,808
+00:00:33,108 --> 00:00:36,949
 El identificador de la comanda
 permite ubicarla rápido.
 
 11
-00:00:55,888 --> 00:01:03,905
+00:00:37,029 --> 00:00:42,297
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 12
-00:01:03,985 --> 00:01:05,200
+00:00:42,377 --> 00:00:43,577
 continuar.
 
 13
-00:01:05,980 --> 00:01:14,208
+00:00:43,933 --> 00:00:49,342
 Desde otra PC o tablet en la misma red
 puede abrir Cocina con la dirección de la
 
 14
-00:01:14,288 --> 00:01:15,558
+00:00:49,422 --> 00:00:50,622
 PC principal.
 
 15
-00:01:15,638 --> 00:01:20,855
+00:00:50,315 --> 00:00:53,734
 La PC debe estar encendida
 y todos en la misma red.
 
 16
-00:01:20,935 --> 00:01:28,644
+00:00:53,814 --> 00:00:58,881
 Configure cada dispositivo con su caja
 para que las ventas y cierres queden
 
 17
-00:01:28,724 --> 00:01:29,924
+00:00:58,961 --> 00:01:00,161
 separados.
 
 18
-00:01:29,970 --> 00:01:37,679
+00:00:59,784 --> 00:01:04,851
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 19
-00:01:37,759 --> 00:01:38,959
+00:01:04,931 --> 00:01:06,131
 continuar.
 
 20
-00:01:39,706 --> 00:01:41,517
+00:01:06,455 --> 00:01:07,655
 Errores comunes.
 
 21
-00:01:41,597 --> 00:01:45,062
+00:01:07,709 --> 00:01:09,982
 Primero: PC principal apagada.
 
 22
-00:01:45,142 --> 00:01:49,081
+00:01:10,062 --> 00:01:12,648
 Segundo: Dispositivos en otra red.
 
 23
-00:01:49,161 --> 00:01:52,036
+00:01:12,728 --> 00:01:14,609
 Tercero: No asignar caja.
 
 24
-00:01:52,116 --> 00:02:01,255
+00:01:14,689 --> 00:01:20,725
 Cualquiera de estos errores afecta el
 inventario, el dinero o la trazabilidad.
 
 25
-00:02:01,335 --> 00:02:09,055
+00:01:20,805 --> 00:01:25,901
 Revise siempre dos veces antes de
 confirmar una operación crítica.
 
 26
-00:02:09,835 --> 00:02:11,886
+00:01:26,681 --> 00:01:27,994
 Buenas prácticas.
 
 27
-00:02:11,966 --> 00:02:14,267
+00:01:28,074 --> 00:01:29,551
 Primero: Misma red.
 
 28
-00:02:14,347 --> 00:02:17,025
+00:01:29,631 --> 00:01:31,354
 Segundo: PC encendida.
 
 29
-00:02:17,105 --> 00:02:20,785
+00:01:31,434 --> 00:01:33,813
 Tercero: Caja por dispositivo.
 
 30
-00:02:20,865 --> 00:02:29,934
+00:01:33,893 --> 00:01:39,796
 Aplique estas rutinas en cada turno:
 la constancia vale más que cualquier
 
 31
-00:02:30,014 --> 00:02:32,566
+00:01:39,876 --> 00:01:41,517
 corrección posterior.
 
 32
-00:02:33,346 --> 00:02:34,728
+00:01:42,297 --> 00:01:43,497
 Caso práctico.
 
 33
-00:02:34,808 --> 00:02:41,413
+00:01:43,261 --> 00:01:47,592
 La tablet de cocina ve la comanda
 actualizada en cinco segundos.
 
 34
-00:02:41,493 --> 00:02:49,039
+00:01:47,672 --> 00:01:52,623
 Observe cómo la decisión correcta deja
 evidencia, protege el inventario y
 
 35
-00:02:49,119 --> 00:02:55,411
+00:01:52,703 --> 00:01:56,827
 permite explicar el resultado
 a cualquier persona del equipo.
 
 36
-00:02:56,191 --> 00:02:58,814
+00:01:57,607 --> 00:01:59,283
 Ejercicio uno: Estados.
 
 37
-00:02:58,894 --> 00:03:08,218
+00:01:59,363 --> 00:02:05,393
 Abra el módulo correspondiente, realice
 la tarea con datos de prueba y verifique
 
 38
-00:03:08,298 --> 00:03:13,389
+00:02:05,473 --> 00:02:08,753
 el resultado en la pantalla y en el reporte.
 
 39
-00:03:13,469 --> 00:03:20,207
+00:02:08,833 --> 00:02:13,182
 Si algo no coincide, no continúe:
 revise el paso anterior.
 
 40
-00:03:20,987 --> 00:03:24,322
+00:02:13,962 --> 00:02:16,118
 Ejercicio dos: Actualización.
 
 41
-00:03:24,402 --> 00:03:33,507
+00:02:16,198 --> 00:02:22,131
 Repita la tarea cambiando un dato: una
 unidad, una fecha, un rol o una moneda.
 
 42
-00:03:33,587 --> 00:03:42,928
+00:02:22,211 --> 00:02:28,299
 Compruebe que el sistema valida el cambio
 y que el historial refleja exactamente
 
 43
-00:03:43,008 --> 00:03:44,341
+00:02:28,379 --> 00:02:29,579
 lo que hizo.
 
 44
-00:03:45,121 --> 00:03:48,826
+00:02:30,004 --> 00:02:32,418
 Ejercicio tres: Otra PC o tablet.
 
 45
-00:03:48,906 --> 00:03:55,822
+00:02:32,498 --> 00:02:37,028
 Practique el flujo completo
 desde el inicio hasta el reporte.
 
 46
-00:03:55,902 --> 00:04:02,704
+00:02:37,108 --> 00:02:41,563
 Documente el resultado y compare
 con la teoría del capítulo.
 
 47
-00:04:02,784 --> 00:04:10,160
+00:02:41,643 --> 00:02:46,475
 Esta repetición es lo que convierte
 el conocimiento en habilidad.
 
 48
-00:04:10,940 --> 00:04:14,274
+00:02:47,255 --> 00:02:49,389
 Ejercicio final del capítulo.
 
 49
-00:04:14,354 --> 00:04:23,103
+00:02:49,469 --> 00:02:55,114
 Repita el flujo con un caso distinto,
 verifique los totales y documente qué
 
 50
-00:04:23,183 --> 00:04:24,515
+00:02:55,194 --> 00:02:56,394
 aprendió.
 
 51
-00:04:24,595 --> 00:04:33,933
+00:02:56,110 --> 00:03:02,138
 Si puede explicar cada paso a un compañero,
 ya domina esta función y puede pasar
 
 52
-00:04:34,013 --> 00:04:36,523
+00:03:02,218 --> 00:03:03,817
 al siguiente capítulo.
 
 53
-00:04:37,303 --> 00:04:45,893
+00:03:04,597 --> 00:03:10,080
 Antes de continuar, confirme que puede:
 Estados; Actualización; Otra PC o
 
 54
-00:04:45,973 --> 00:04:47,319
+00:03:10,160 --> 00:03:11,360
 tablet.
 
 55
-00:04:47,399 --> 00:04:56,108
+00:03:11,074 --> 00:03:16,634
 Si alguna tarea no le sale sin ayuda,
 repita el capítulo y los ejercicios.
 
 56
-00:04:56,188 --> 00:05:03,234
+00:03:16,714 --> 00:03:21,206
 No avance con dudas: cada
 capítulo es la base del siguiente.
 
 57
-00:05:04,014 --> 00:05:05,278
+00:03:21,986 --> 00:03:23,186
 Objetivos.
 
 58
-00:05:05,358 --> 00:05:14,128
+00:03:22,883 --> 00:03:28,709
 Al terminar este capítulo usted podrá
 Estados; Actualización; Otra PC o tablet.
 
 59
-00:05:14,208 --> 00:05:21,633
+00:03:28,789 --> 00:03:33,718
 Tome nota de cada objetivo y
 compruébelo al final con el checklist.
 
 60
-00:05:22,413 --> 00:05:24,277
+00:03:34,498 --> 00:03:35,698
 Conceptos clave.
 
 61
-00:05:24,357 --> 00:05:31,687
+00:03:35,756 --> 00:03:40,472
 Repase estas ideas: Estados;
 Actualización; Otra PC o tablet.
 
 62
-00:05:31,767 --> 00:05:40,919
+00:03:40,552 --> 00:03:46,448
 No memorice botones: entienda qué dato
 entra, qué se guarda y qué reporte se
 
 63
-00:05:40,999 --> 00:05:42,377
+00:03:46,528 --> 00:03:47,728
 afecta.
 
 64
-00:05:43,157 --> 00:05:45,209
+00:03:48,171 --> 00:03:49,487
 Flujo recomendado.
 
 65
-00:05:45,289 --> 00:05:54,091
+00:03:49,567 --> 00:03:55,304
 Primero prepare los datos; después
 ejecute la operación; luego verifique el
 
 66
-00:05:54,171 --> 00:05:57,881
+00:03:55,384 --> 00:03:57,785
 resultado; finalmente documente.
 
 67
-00:05:57,961 --> 00:06:05,106
+00:03:57,865 --> 00:04:02,516
 Este orden evita duplicados,
 faltantes y ventas mal cobradas.
 
 68
-00:06:05,886 --> 00:06:07,946
+00:04:03,296 --> 00:04:04,630
 Datos y auditoría.
 
 69
-00:06:08,026 --> 00:06:13,296
+00:04:04,710 --> 00:04:08,164
 Cada operación deja
 fecha, usuario y detalle.
 
 70
-00:06:13,376 --> 00:06:20,668
+00:04:08,244 --> 00:04:13,033
 Por eso es importante usar el
 rol correcto y no compartir PIN.
 
 71
-00:06:20,748 --> 00:06:29,823
+00:04:13,113 --> 00:04:19,080
 Si algo sale mal, el historial permite
 reconstruir lo ocurrido y corregir con
 
 72
-00:06:29,903 --> 00:06:31,250
+00:04:19,160 --> 00:04:20,360
 evidencia.
 
 73
-00:06:32,030 --> 00:06:33,371
+00:04:20,802 --> 00:04:22,002
 Integración.
 
 74
-00:06:33,451 --> 00:06:42,019
+00:04:21,735 --> 00:04:27,328
 Este módulo se relaciona con almacén,
 ventas, caja, reportes y auditoría.
 
 75
-00:06:42,099 --> 00:06:49,481
+00:04:27,408 --> 00:04:32,223
 Un dato mal puesto aquí aparece
 como diferencia en otro módulo.
 
 76
-00:06:49,561 --> 00:06:56,825
+00:04:32,303 --> 00:04:37,041
 Revise siempre el efecto completo,
 no solo la pantalla actual.
 
 77
-00:06:57,605 --> 00:06:59,655
+00:04:37,821 --> 00:04:39,149
 Control de calidad.
 
 78
-00:06:59,735 --> 00:07:08,061
+00:04:39,229 --> 00:04:44,708
 Antes de cerrar el día revise totales,
 movimientos, devoluciones y alertas.
 
 79
-00:07:08,141 --> 00:07:16,467
+00:04:44,788 --> 00:04:50,267
 Si encuentra una diferencia, investigue
 el origen y registre la corrección.
 
 80
-00:07:16,547 --> 00:07:21,623
+00:04:50,347 --> 00:04:53,677
 Nunca oculte un problema
 borrando información.
 
 81
-00:07:22,403 --> 00:07:24,903
+00:04:54,457 --> 00:04:56,077
 Preguntas de repaso.
 
 82
-00:07:24,983 --> 00:07:27,871
+00:04:56,157 --> 00:04:58,032
 ¿Cada cuánto actualiza?
 
 83
-00:07:27,951 --> 00:07:30,968
+00:04:58,112 --> 00:05:00,072
 ¿Qué necesita la tablet?
 
 84
-00:07:31,048 --> 00:07:33,162
+00:05:00,152 --> 00:05:01,517
 ¿Qué pasa sin PC?
 
 85
-00:07:33,242 --> 00:07:43,485
+00:05:01,597 --> 00:05:08,317
 Responda cada una en voz alta; si duda,
 vuelva al ejemplo y repita el ejercicio.
 
 86
-00:07:44,265 --> 00:07:45,979
+00:05:09,097 --> 00:05:10,297
 Práctica final.
 
 87
-00:07:46,059 --> 00:07:55,189
+00:05:10,265 --> 00:05:16,177
 Repita el flujo completo con datos
 distintos, revise el reporte y explique el
 
 88
-00:07:55,269 --> 00:07:58,179
+00:05:16,257 --> 00:05:18,123
 resultado a un compañero.
 
 89
-00:07:58,259 --> 00:08:01,767
+00:05:18,203 --> 00:05:20,458
 Si puede enseñarlo, lo domina.
 
 90
-00:08:02,547 --> 00:08:05,249
+00:05:21,238 --> 00:05:23,019
 Resumen del capítulo 22.
 
 91
-00:08:05,329 --> 00:08:11,160
+00:05:23,099 --> 00:05:26,973
 Recuerde: Estados,
 Actualización, Otra PC o tablet.
 
 92
-00:08:11,240 --> 00:08:20,317
+00:05:27,053 --> 00:05:33,098
 Aplique estos pasos en su negocio, revise
 los reportes y conserve la evidencia.
 
 93
-00:08:21,097 --> 00:08:23,617
+00:05:33,878 --> 00:05:35,532
 Fin del capítulo 22.
 
 94
-00:08:23,697 --> 00:08:31,678
+00:05:35,612 --> 00:05:40,907
 En el próximo capítulo: Centro
 Filtrado: encontrar y comparar.

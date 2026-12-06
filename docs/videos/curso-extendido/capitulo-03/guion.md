@@ -1,6 +1,6 @@
 # Capítulo 3 — Licencia, estados y renovación
 
-**Duración:** 8:58
+**Duración:** 5:57
 **Video:** `InventarioY-Curso-Extendido-03.mp4`
 **Miniatura:** `thumbnail.jpg`
 

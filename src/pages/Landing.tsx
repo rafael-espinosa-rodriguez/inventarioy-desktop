@@ -642,7 +642,7 @@ export default function Landing() {
                     </div>
                     <div className="flex justify-between text-[11px]">
                       <span className="text-text-secondary">Plan InventarioY:</span>
-                      <span className="font-bold text-primary">desde 5,000 CUP/mes</span>
+                      <span className="font-bold text-primary">desde $15 USD/mes</span>
                     </div>
                   </div>
                   <Link to="/register" className="w-full rounded bg-primary py-2.5 px-4 text-xs font-bold uppercase tracking-wider text-black transition-all hover:bg-primary-hover">
@@ -741,7 +741,7 @@ export default function Landing() {
                 Un solo plan con todo incluido
               </h2>
               <p className="mt-2 text-sm text-text-secondary">
-                Sin límites de productos ni tarifas por venta. Pago manual en CUP (mensual/anual) o USD (vitalicio).
+                Sin límites de productos ni tarifas por venta. Pago manual en USD (mensual/anual) o pago único (vitalicio).
               </p>
             </div>
             <div className="fade-up mb-10 flex items-center justify-center gap-2 sm:gap-3">
@@ -757,7 +757,7 @@ export default function Landing() {
               ))}
               {billing === 'anual' && (
                 <span className="rounded bg-success/20 px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-success">
-                  Ahorras 6,000 CUP
+                  Ahorra $30 al año
                 </span>
               )}
               {billing === 'vitalicio' && (
@@ -779,16 +779,16 @@ export default function Landing() {
                 <div className="text-left md:text-right">
                   <div className="flex items-baseline gap-1.5 md:justify-end">
                     <span className="text-4xl font-extrabold text-text sm:text-5xl">
-                      {billing === 'mensual' ? '5,000' : billing === 'anual' ? '54,000' : '250'}
+                      {billing === 'mensual' ? '15' : billing === 'anual' ? '150' : '299'}
                     </span>
-                    <span className="font-mono text-xl font-bold text-primary">{billing === 'vitalicio' ? 'USD' : 'CUP'}</span>
+                    <span className="font-mono text-xl font-bold text-primary">USD</span>
                   </div>
                   <span className="mt-0.5 block font-mono text-xs text-text-secondary">
                     {billing === 'mensual' ? 'por mes' : billing === 'anual' ? 'por año' : 'pago único'}
                   </span>
                   {billing === 'anual' && (
                     <span className="mt-1 block font-mono text-[11px] text-success">
-                      Equivale a 4,500 CUP/mes
+                      Equivale a 10 meses: paga 10 en lugar de 12
                     </span>
                   )}
                   {billing === 'vitalicio' && (

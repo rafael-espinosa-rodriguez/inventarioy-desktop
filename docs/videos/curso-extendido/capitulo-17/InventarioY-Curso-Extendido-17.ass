@@ -11,94 +11,94 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:06.54,Default,,0,0,0,,{\blur1.5}Capítulo 17: Caja: fondo,\Nretiros, ingresos y propinas.
-Dialogue: 0,0:00:06.62,0:00:15.50,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Fondo inicial, Movimientos, Arqueo.
-Dialogue: 0,0:00:15.58,0:00:24.94,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:25.02,0:00:29.48,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:30.26,0:00:37.48,Default,,0,0,0,,{\blur1.5}El botón Caja registra retiros,\Ningresos y propinas durante el turno.
-Dialogue: 0,0:00:37.56,0:00:42.57,Default,,0,0,0,,{\blur1.5}El fondo inicial es el\Nefectivo con el que abre.
-Dialogue: 0,0:00:42.65,0:00:50.72,Default,,0,0,0,,{\blur1.5}Los retiros sacan dinero, los ingresos\Nlo agregan y las propinas se registran
-Dialogue: 0,0:00:50.80,0:00:55.60,Default,,0,0,0,,{\blur1.5}aparte porque no cambian\Nel efectivo esperado.
-Dialogue: 0,0:00:55.68,0:00:59.41,Default,,0,0,0,,{\blur1.5}Cada movimiento queda con su motivo.
-Dialogue: 0,0:00:59.49,0:01:07.35,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:07.43,0:01:08.63,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:09.41,0:01:15.51,Default,,0,0,0,,{\blur1.5}En el cierre indique fondo,\Nretiros, ingresos y propinas.
-Dialogue: 0,0:01:15.59,0:01:23.33,Default,,0,0,0,,{\blur1.5}La app calcula el total esperado con\Nventas, devoluciones y movimientos.
-Dialogue: 0,0:01:23.41,0:01:31.68,Default,,0,0,0,,{\blur1.5}Si el efectivo contado no coincide,\Nmuestra la diferencia para que investigue
-Dialogue: 0,0:01:31.76,0:01:33.42,Default,,0,0,0,,{\blur1.5}antes de cerrar.
-Dialogue: 0,0:01:33.50,0:01:41.56,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:41.64,0:01:42.86,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:43.64,0:01:45.43,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:45.51,0:01:48.94,Default,,0,0,0,,{\blur1.5}Primero: No registrar retiros.
-Dialogue: 0,0:01:49.02,0:01:53.49,Default,,0,0,0,,{\blur1.5}Segundo: Mezclar propinas con efectivo.
-Dialogue: 0,0:01:53.57,0:01:56.65,Default,,0,0,0,,{\blur1.5}Tercero: Cerrar sin contar.
-Dialogue: 0,0:01:56.73,0:02:05.76,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:05.84,0:02:13.47,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:14.25,0:02:16.20,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:16.28,0:02:20.37,Default,,0,0,0,,{\blur1.5}Primero: Registrar cada movimiento.
-Dialogue: 0,0:02:20.45,0:02:24.19,Default,,0,0,0,,{\blur1.5}Segundo: Contar antes de cerrar.
-Dialogue: 0,0:02:24.27,0:02:28.01,Default,,0,0,0,,{\blur1.5}Tercero: Investigar diferencias.
-Dialogue: 0,0:02:28.09,0:02:36.72,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:36.80,0:02:39.23,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:40.01,0:02:41.44,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:41.52,0:02:49.77,Default,,0,0,0,,{\blur1.5}Se registran fondo, retiro y propina;\Nel cierre calcula el efectivo esperado.
-Dialogue: 0,0:02:49.85,0:02:57.66,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:02:57.74,0:03:04.26,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:05.04,0:03:08.25,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Fondo inicial.
-Dialogue: 0,0:03:08.33,0:03:17.33,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:17.41,0:03:22.33,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:22.41,0:03:28.91,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:29.69,0:03:32.85,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Movimientos.
-Dialogue: 0,0:03:32.93,0:03:42.18,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:42.26,0:03:51.75,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:51.83,0:03:53.19,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:53.97,0:03:56.49,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Arqueo.
-Dialogue: 0,0:03:56.57,0:04:03.41,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:03.49,0:04:10.21,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:10.29,0:04:17.58,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:18.36,0:04:21.71,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:21.79,0:04:30.60,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:30.68,0:04:32.02,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:32.10,0:04:41.50,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:41.58,0:04:44.10,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:44.88,0:04:53.66,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NFondo inicial; Movimientos; Arqueo.
-Dialogue: 0,0:04:53.74,0:05:02.40,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:05:02.48,0:05:09.49,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:10.27,0:05:11.56,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:11.64,0:05:19.85,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NFondo inicial; Movimientos; Arqueo.
-Dialogue: 0,0:05:19.93,0:05:27.46,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:28.24,0:05:30.12,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:30.20,0:05:36.87,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Fondo\Ninicial; Movimientos; Arqueo.
-Dialogue: 0,0:05:36.95,0:05:46.19,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:46.27,0:05:47.66,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:48.44,0:05:50.50,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:50.58,0:05:59.44,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:05:59.52,0:06:03.26,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:03.34,0:06:10.53,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:11.31,0:06:13.36,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:13.44,0:06:18.68,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:18.76,0:06:26.02,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:26.10,0:06:35.12,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:35.20,0:06:36.54,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:37.32,0:06:38.66,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:38.74,0:06:47.26,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:47.34,0:06:54.68,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:06:54.76,0:07:01.98,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:02.76,0:07:04.84,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:04.92,0:07:13.34,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:13.42,0:07:21.85,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:21.93,0:07:27.07,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:27.85,0:07:30.31,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:30.39,0:07:32.10,Default,,0,0,0,,{\blur1.5}¿Qué es fondo?
-Dialogue: 0,0:07:32.18,0:07:35.53,Default,,0,0,0,,{\blur1.5}¿Las propinas afectan caja?
-Dialogue: 0,0:07:35.61,0:07:38.97,Default,,0,0,0,,{\blur1.5}¿Qué hago con un descuadre?
-Dialogue: 0,0:07:39.05,0:07:49.15,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:49.93,0:07:51.69,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:51.77,0:08:01.13,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:08:01.21,0:08:04.20,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:04.28,0:08:07.87,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:08.65,0:08:11.47,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 17.
-Dialogue: 0,0:08:11.55,0:08:16.89,Default,,0,0,0,,{\blur1.5}Recuerde: Fondo inicial,\NMovimientos, Arqueo.
-Dialogue: 0,0:08:16.97,0:08:26.41,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:27.19,0:08:29.87,Default,,0,0,0,,{\blur1.5}Fin del capítulo 17.
-Dialogue: 0,0:08:29.95,0:08:37.33,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NCierres de caja y doble turno.
+Dialogue: 0,0:00:00.05,0:00:04.31,Default,,0,0,0,,{\blur1.5}Capítulo 17: Caja: fondo,\Nretiros, ingresos y propinas.
+Dialogue: 0,0:00:04.39,0:00:10.22,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Fondo inicial, Movimientos, Arqueo.
+Dialogue: 0,0:00:10.30,0:00:16.45,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:16.53,0:00:19.44,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:20.22,0:00:24.97,Default,,0,0,0,,{\blur1.5}El botón Caja registra retiros,\Ningresos y propinas durante el turno.
+Dialogue: 0,0:00:25.05,0:00:28.33,Default,,0,0,0,,{\blur1.5}El fondo inicial es el\Nefectivo con el que abre.
+Dialogue: 0,0:00:28.41,0:00:33.71,Default,,0,0,0,,{\blur1.5}Los retiros sacan dinero, los ingresos\Nlo agregan y las propinas se registran
+Dialogue: 0,0:00:33.79,0:00:36.93,Default,,0,0,0,,{\blur1.5}aparte porque no cambian\Nel efectivo esperado.
+Dialogue: 0,0:00:37.01,0:00:39.45,Default,,0,0,0,,{\blur1.5}Cada movimiento queda con su motivo.
+Dialogue: 0,0:00:39.53,0:00:44.69,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:44.77,0:00:45.97,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:46.31,0:00:50.28,Default,,0,0,0,,{\blur1.5}En el cierre indique fondo,\Nretiros, ingresos y propinas.
+Dialogue: 0,0:00:50.36,0:00:55.39,Default,,0,0,0,,{\blur1.5}La app calcula el total esperado con\Nventas, devoluciones y movimientos.
+Dialogue: 0,0:00:55.47,0:01:00.86,Default,,0,0,0,,{\blur1.5}Si el efectivo contado no coincide,\Nmuestra la diferencia para que investigue
+Dialogue: 0,0:01:00.94,0:01:02.14,Default,,0,0,0,,{\blur1.5}antes de cerrar.
+Dialogue: 0,0:01:02.07,0:01:07.32,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:07.40,0:01:08.60,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:08.95,0:01:10.15,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:10.17,0:01:12.39,Default,,0,0,0,,{\blur1.5}Primero: No registrar retiros.
+Dialogue: 0,0:01:12.47,0:01:15.37,Default,,0,0,0,,{\blur1.5}Segundo: Mezclar propinas con efectivo.
+Dialogue: 0,0:01:15.45,0:01:17.43,Default,,0,0,0,,{\blur1.5}Tercero: Cerrar sin contar.
+Dialogue: 0,0:01:17.51,0:01:23.39,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:23.47,0:01:28.43,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:29.21,0:01:30.47,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:30.55,0:01:33.22,Default,,0,0,0,,{\blur1.5}Primero: Registrar cada movimiento.
+Dialogue: 0,0:01:33.30,0:01:35.73,Default,,0,0,0,,{\blur1.5}Segundo: Contar antes de cerrar.
+Dialogue: 0,0:01:35.81,0:01:38.24,Default,,0,0,0,,{\blur1.5}Tercero: Investigar diferencias.
+Dialogue: 0,0:01:38.32,0:01:43.98,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:44.06,0:01:45.63,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:46.41,0:01:47.61,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:47.39,0:01:52.70,Default,,0,0,0,,{\blur1.5}Se registran fondo, retiro y propina;\Nel cierre calcula el efectivo esperado.
+Dialogue: 0,0:01:52.78,0:01:57.81,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:01:57.89,0:02:02.07,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:02.85,0:02:04.97,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Fondo inicial.
+Dialogue: 0,0:02:05.05,0:02:11.02,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:11.10,0:02:14.35,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:14.43,0:02:18.73,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:19.51,0:02:21.53,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Movimientos.
+Dialogue: 0,0:02:21.61,0:02:27.60,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:27.68,0:02:33.83,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:33.91,0:02:35.11,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:35.54,0:02:37.16,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Arqueo.
+Dialogue: 0,0:02:37.24,0:02:41.67,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:41.75,0:02:46.11,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:46.19,0:02:50.91,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:51.69,0:02:53.82,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:53.90,0:02:59.52,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:02:59.60,0:03:00.80,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:03:00.51,0:03:06.52,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:06.60,0:03:08.19,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:08.97,0:03:14.74,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NFondo inicial; Movimientos; Arqueo.
+Dialogue: 0,0:03:14.82,0:03:20.51,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:20.59,0:03:25.19,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:25.97,0:03:27.17,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:26.86,0:03:32.18,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NFondo inicial; Movimientos; Arqueo.
+Dialogue: 0,0:03:32.26,0:03:37.14,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:37.92,0:03:39.12,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:39.19,0:03:43.48,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Fondo\Ninicial; Movimientos; Arqueo.
+Dialogue: 0,0:03:43.56,0:03:49.52,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:49.60,0:03:50.80,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:51.25,0:03:52.57,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:52.65,0:03:58.39,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:03:58.47,0:04:00.87,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:04:00.95,0:04:05.60,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:06.38,0:04:07.71,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:07.79,0:04:11.22,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:11.30,0:04:16.07,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:16.15,0:04:22.08,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:22.16,0:04:23.36,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:23.80,0:04:24.100,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:24.72,0:04:30.24,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:30.32,0:04:35.07,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:35.15,0:04:39.83,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:40.61,0:04:41.95,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:42.03,0:04:47.57,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:47.65,0:04:53.18,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:04:53.26,0:04:56.63,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:04:57.41,0:04:59.01,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:04:59.09,0:05:00.29,Default,,0,0,0,,{\blur1.5}¿Qué es fondo?
+Dialogue: 0,0:05:00.27,0:05:02.47,Default,,0,0,0,,{\blur1.5}¿Las propinas afectan caja?
+Dialogue: 0,0:05:02.55,0:05:04.75,Default,,0,0,0,,{\blur1.5}¿Qué hago con un descuadre?
+Dialogue: 0,0:05:04.83,0:05:11.50,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:12.28,0:05:13.48,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:13.47,0:05:19.50,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:19.58,0:05:21.49,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:21.57,0:05:23.87,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:24.65,0:05:26.49,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 17.
+Dialogue: 0,0:05:26.57,0:05:30.08,Default,,0,0,0,,{\blur1.5}Recuerde: Fondo inicial,\NMovimientos, Arqueo.
+Dialogue: 0,0:05:30.16,0:05:36.38,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:37.16,0:05:38.89,Default,,0,0,0,,{\blur1.5}Fin del capítulo 17.
+Dialogue: 0,0:05:38.97,0:05:43.76,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NCierres de caja y doble turno.

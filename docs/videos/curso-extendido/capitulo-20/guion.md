@@ -1,6 +1,6 @@
 # Capítulo 20 — Cobro en USD y precio de referencia
 
-**Duración:** 8:39
+**Duración:** 5:45
 **Video:** `InventarioY-Curso-Extendido-20.mp4`
 **Miniatura:** `thumbnail.jpg`
 

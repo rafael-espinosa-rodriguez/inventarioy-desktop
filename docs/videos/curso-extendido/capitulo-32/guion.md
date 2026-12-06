@@ -1,6 +1,6 @@
 # Capítulo 32 — Roles, PIN, auditoría y cierre del curso
 
-**Duración:** 9:29
+**Duración:** 6:17
 **Video:** `InventarioY-Curso-Extendido-32.mp4`
 **Miniatura:** `thumbnail.jpg`
 

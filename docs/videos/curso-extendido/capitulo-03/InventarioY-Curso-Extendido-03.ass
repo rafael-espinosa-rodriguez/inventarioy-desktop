@@ -11,98 +11,98 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:05.14,Default,,0,0,0,,{\blur1.5}Capítulo 3: Licencia, estados y renovación.
-Dialogue: 0,0:00:05.22,0:00:13.44,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Prueba de 7 días, Activación,
-Dialogue: 0,0:00:13.52,0:00:14.89,Default,,0,0,0,,{\blur1.5}Vencimiento.
-Dialogue: 0,0:00:14.97,0:00:24.39,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:24.47,0:00:28.97,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:29.75,0:00:33.79,Default,,0,0,0,,{\blur1.5}La app incluye una prueba de siete días.
-Dialogue: 0,0:00:33.87,0:00:41.93,Default,,0,0,0,,{\blur1.5}El banner superior indica cuántos días\Nquedan y permite activar la licencia con
-Dialogue: 0,0:00:42.01,0:00:46.57,Default,,0,0,0,,{\blur1.5}el código de negocio y\Nla clave del vendedor.
-Dialogue: 0,0:00:46.65,0:00:54.82,Default,,0,0,0,,{\blur1.5}Guarde la clave y el comprobante de compra:\Nlos necesitará si reinstala o cambia
-Dialogue: 0,0:00:54.90,0:00:56.10,Default,,0,0,0,,{\blur1.5}de equipo.
-Dialogue: 0,0:00:56.14,0:01:03.79,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:03.87,0:01:05.07,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:05.80,0:01:14.09,Default,,0,0,0,,{\blur1.5}En Configuración puede consultar el rol,\Nel código del negocio, la licencia y la
-Dialogue: 0,0:01:14.17,0:01:15.86,Default,,0,0,0,,{\blur1.5}fecha de validez.
-Dialogue: 0,0:01:15.94,0:01:23.50,Default,,0,0,0,,{\blur1.5}Si la licencia vence, la app pasa a\Nmodo de solo lectura: puede consultar
-Dialogue: 0,0:01:23.58,0:01:29.87,Default,,0,0,0,,{\blur1.5}información, pero no guardar\Nventas ni cambios hasta renovar.
-Dialogue: 0,0:01:29.95,0:01:34.79,Default,,0,0,0,,{\blur1.5}Planifique la renovación\Nantes del vencimiento.
-Dialogue: 0,0:01:34.87,0:01:42.63,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:42.71,0:01:43.91,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:44.66,0:01:46.36,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:46.44,0:01:53.69,Default,,0,0,0,,{\blur1.5}Primero: Ignorar el aviso de\Nvencimiento y quedarse sin escritura.
-Dialogue: 0,0:01:53.77,0:01:57.36,Default,,0,0,0,,{\blur1.5}Segundo: Reinstalar sin la clave.
-Dialogue: 0,0:01:57.44,0:02:01.92,Default,,0,0,0,,{\blur1.5}Tercero: Confundir licencia con respaldo.
-Dialogue: 0,0:02:01.100,0:02:10.59,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:10.67,0:02:17.92,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:18.70,0:02:20.66,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:20.74,0:02:25.32,Default,,0,0,0,,{\blur1.5}Primero: Renovar antes del vencimiento.
-Dialogue: 0,0:02:25.40,0:02:29.75,Default,,0,0,0,,{\blur1.5}Segundo: Guardar comprobante y clave.
-Dialogue: 0,0:02:29.83,0:02:35.25,Default,,0,0,0,,{\blur1.5}Tercero: Verificar el\Nestado en Configuración.
-Dialogue: 0,0:02:35.33,0:02:43.98,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:44.06,0:02:46.50,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:47.28,0:02:48.71,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:48.79,0:02:57.18,Default,,0,0,0,,{\blur1.5}A 60 días del vencimiento, el dueño\Nrenueva, activa la nueva clave y comprueba
-Dialogue: 0,0:02:57.26,0:03:01.08,Default,,0,0,0,,{\blur1.5}que la app vuelve a guardar cambios.
-Dialogue: 0,0:03:01.16,0:03:09.00,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:03:09.08,0:03:15.62,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:16.40,0:03:19.93,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Prueba de 7 días.
-Dialogue: 0,0:03:20.01,0:03:28.96,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:29.04,0:03:33.93,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:34.01,0:03:40.48,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:41.26,0:03:44.29,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Activación.
-Dialogue: 0,0:03:44.37,0:03:53.63,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:53.71,0:04:03.21,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:04:03.29,0:04:04.64,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:04:05.42,0:04:08.49,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Vencimiento.
-Dialogue: 0,0:04:08.57,0:04:15.34,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:15.42,0:04:22.08,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:22.16,0:04:29.38,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:30.16,0:04:33.58,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:33.66,0:04:42.60,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:42.68,0:04:44.05,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:44.13,0:04:53.68,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:53.76,0:04:56.33,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:57.11,0:05:05.37,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: Prueba de 7 días; Activación;
-Dialogue: 0,0:05:05.45,0:05:06.82,Default,,0,0,0,,{\blur1.5}Vencimiento.
-Dialogue: 0,0:05:06.90,0:05:15.77,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:05:15.85,0:05:23.03,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:23.81,0:05:25.12,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:25.20,0:05:34.42,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NPrueba de 7 días; Activación; Vencimiento.
-Dialogue: 0,0:05:34.50,0:05:42.20,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:42.98,0:05:44.88,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:44.96,0:05:52.53,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Prueba de 7\Ndías; Activación; Vencimiento.
-Dialogue: 0,0:05:52.61,0:06:01.91,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:06:01.99,0:06:03.39,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:06:04.17,0:06:06.20,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:06:06.28,0:06:14.100,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:06:15.08,0:06:18.75,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:18.83,0:06:25.91,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:26.69,0:06:28.75,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:28.83,0:06:34.10,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:34.18,0:06:41.48,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:41.56,0:06:50.64,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:50.72,0:06:52.07,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:52.85,0:06:54.20,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:54.28,0:07:02.95,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:07:03.03,0:07:10.50,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:07:10.58,0:07:17.93,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:18.71,0:07:20.80,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:20.88,0:07:29.36,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:29.44,0:07:37.92,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:37.100,0:07:43.17,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:43.95,0:07:46.21,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:46.29,0:07:50.53,Default,,0,0,0,,{\blur1.5}¿Qué puedo hacer en modo restringido?
-Dialogue: 0,0:07:50.61,0:07:54.73,Default,,0,0,0,,{\blur1.5}¿La licencia vence si no uso la app?
-Dialogue: 0,0:07:54.81,0:07:58.94,Default,,0,0,0,,{\blur1.5}¿Cómo recupero mi código de negocio?
-Dialogue: 0,0:07:59.02,0:08:08.28,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:08:09.06,0:08:10.83,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:08:10.91,0:08:20.29,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:08:20.37,0:08:23.36,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:23.44,0:08:27.05,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:27.83,0:08:30.54,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 3.
-Dialogue: 0,0:08:30.62,0:08:36.84,Default,,0,0,0,,{\blur1.5}Recuerde: Prueba de 7 días,\NActivación, Vencimiento.
-Dialogue: 0,0:08:36.92,0:08:46.40,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:47.18,0:08:49.57,Default,,0,0,0,,{\blur1.5}Fin del capítulo 3.
-Dialogue: 0,0:08:49.65,0:08:57.62,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Respaldo,\Nrestauración y modo offline.
+Dialogue: 0,0:00:00.05,0:00:03.28,Default,,0,0,0,,{\blur1.5}Capítulo 3: Licencia, estados y renovación.
+Dialogue: 0,0:00:03.36,0:00:08.59,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Prueba de 7 días, Activación,
+Dialogue: 0,0:00:08.67,0:00:09.87,Default,,0,0,0,,{\blur1.5}Vencimiento.
+Dialogue: 0,0:00:09.59,0:00:15.59,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:15.67,0:00:18.52,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:19.30,0:00:21.94,Default,,0,0,0,,{\blur1.5}La app incluye una prueba de siete días.
+Dialogue: 0,0:00:22.02,0:00:27.31,Default,,0,0,0,,{\blur1.5}El banner superior indica cuántos días\Nquedan y permite activar la licencia con
+Dialogue: 0,0:00:27.39,0:00:30.37,Default,,0,0,0,,{\blur1.5}el código de negocio y\Nla clave del vendedor.
+Dialogue: 0,0:00:30.45,0:00:35.81,Default,,0,0,0,,{\blur1.5}Guarde la clave y el comprobante de compra:\Nlos necesitará si reinstala o cambia
+Dialogue: 0,0:00:35.89,0:00:37.09,Default,,0,0,0,,{\blur1.5}de equipo.
+Dialogue: 0,0:00:36.71,0:00:41.73,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:41.81,0:00:43.01,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:43.33,0:00:48.74,Default,,0,0,0,,{\blur1.5}En Configuración puede consultar el rol,\Nel código del negocio, la licencia y la
+Dialogue: 0,0:00:48.82,0:00:50.02,Default,,0,0,0,,{\blur1.5}fecha de validez.
+Dialogue: 0,0:00:49.98,0:00:54.91,Default,,0,0,0,,{\blur1.5}Si la licencia vence, la app pasa a\Nmodo de solo lectura: puede consultar
+Dialogue: 0,0:00:54.99,0:00:59.10,Default,,0,0,0,,{\blur1.5}información, pero no guardar\Nventas ni cambios hasta renovar.
+Dialogue: 0,0:00:59.18,0:01:02.33,Default,,0,0,0,,{\blur1.5}Planifique la renovación\Nantes del vencimiento.
+Dialogue: 0,0:01:02.41,0:01:07.47,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:07.55,0:01:08.75,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:09.08,0:01:10.28,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:10.25,0:01:15.01,Default,,0,0,0,,{\blur1.5}Primero: Ignorar el aviso de\Nvencimiento y quedarse sin escritura.
+Dialogue: 0,0:01:15.09,0:01:17.43,Default,,0,0,0,,{\blur1.5}Segundo: Reinstalar sin la clave.
+Dialogue: 0,0:01:17.51,0:01:20.43,Default,,0,0,0,,{\blur1.5}Tercero: Confundir licencia con respaldo.
+Dialogue: 0,0:01:20.51,0:01:26.15,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:26.23,0:01:30.98,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:31.76,0:01:33.02,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:33.10,0:01:36.07,Default,,0,0,0,,{\blur1.5}Primero: Renovar antes del vencimiento.
+Dialogue: 0,0:01:36.15,0:01:38.96,Default,,0,0,0,,{\blur1.5}Segundo: Guardar comprobante y clave.
+Dialogue: 0,0:01:39.04,0:01:42.56,Default,,0,0,0,,{\blur1.5}Tercero: Verificar el\Nestado en Configuración.
+Dialogue: 0,0:01:42.64,0:01:48.28,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:48.36,0:01:49.92,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:50.70,0:01:51.90,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:51.69,0:01:57.13,Default,,0,0,0,,{\blur1.5}A 60 días del vencimiento, el dueño\Nrenueva, activa la nueva clave y comprueba
+Dialogue: 0,0:01:57.21,0:01:59.68,Default,,0,0,0,,{\blur1.5}que la app vuelve a guardar cambios.
+Dialogue: 0,0:01:59.76,0:02:04.84,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:02:04.92,0:02:09.16,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:09.94,0:02:12.26,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Prueba de 7 días.
+Dialogue: 0,0:02:12.34,0:02:18.26,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:18.34,0:02:21.56,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:21.64,0:02:25.92,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:26.70,0:02:28.62,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Activación.
+Dialogue: 0,0:02:28.70,0:02:34.65,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:34.73,0:02:40.82,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:40.90,0:02:42.10,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:42.53,0:02:44.48,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Vencimiento.
+Dialogue: 0,0:02:44.56,0:02:48.91,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:48.99,0:02:53.27,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:53.35,0:02:57.99,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:58.77,0:03:00.91,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:03:00.99,0:03:06.64,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:03:06.72,0:03:07.92,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:03:07.64,0:03:13.67,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:13.75,0:03:15.36,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:16.14,0:03:21.48,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: Prueba de 7 días; Activación;
+Dialogue: 0,0:03:21.56,0:03:22.76,Default,,0,0,0,,{\blur1.5}Vencimiento.
+Dialogue: 0,0:03:22.50,0:03:28.24,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:28.32,0:03:32.95,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:33.73,0:03:34.93,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:34.66,0:03:40.77,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NPrueba de 7 días; Activación; Vencimiento.
+Dialogue: 0,0:03:40.85,0:03:45.95,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:46.73,0:03:47.94,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:48.02,0:03:52.95,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Prueba de 7\Ndías; Activación; Vencimiento.
+Dialogue: 0,0:03:53.03,0:03:59.08,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:59.16,0:04:00.36,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:04:00.82,0:04:02.14,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:04:02.22,0:04:07.96,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:04:08.04,0:04:10.45,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:04:10.53,0:04:15.18,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:15.96,0:04:17.30,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:17.38,0:04:20.86,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:20.94,0:04:25.76,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:25.84,0:04:31.84,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:31.92,0:04:33.12,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:33.57,0:04:34.77,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:34.51,0:04:40.11,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:40.19,0:04:45.02,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:45.10,0:04:49.85,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:50.63,0:04:51.96,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:52.04,0:04:57.57,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:57.65,0:05:03.17,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:05:03.25,0:05:06.61,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:05:07.39,0:05:08.86,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:05:08.94,0:05:11.73,Default,,0,0,0,,{\blur1.5}¿Qué puedo hacer en modo restringido?
+Dialogue: 0,0:05:11.81,0:05:14.52,Default,,0,0,0,,{\blur1.5}¿La licencia vence si no uso la app?
+Dialogue: 0,0:05:14.60,0:05:17.31,Default,,0,0,0,,{\blur1.5}¿Cómo recupero mi código de negocio?
+Dialogue: 0,0:05:17.39,0:05:23.51,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:24.29,0:05:25.49,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:25.49,0:05:31.56,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:31.64,0:05:33.56,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:33.64,0:05:35.96,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:36.74,0:05:38.44,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 3.
+Dialogue: 0,0:05:38.52,0:05:42.49,Default,,0,0,0,,{\blur1.5}Recuerde: Prueba de 7 días,\NActivación, Vencimiento.
+Dialogue: 0,0:05:42.57,0:05:48.63,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:49.41,0:05:50.98,Default,,0,0,0,,{\blur1.5}Fin del capítulo 3.
+Dialogue: 0,0:05:51.06,0:05:56.36,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Respaldo,\Nrestauración y modo offline.

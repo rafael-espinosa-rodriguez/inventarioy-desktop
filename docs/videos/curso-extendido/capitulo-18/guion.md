@@ -1,6 +1,6 @@
 # Capítulo 18 — Cierres de caja y doble turno
 
-**Duración:** 8:35
+**Duración:** 5:42
 **Video:** `InventarioY-Curso-Extendido-18.mp4`
 **Miniatura:** `thumbnail.jpg`
 

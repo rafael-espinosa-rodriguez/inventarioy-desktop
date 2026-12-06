@@ -11,100 +11,100 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:05.14,Default,,0,0,0,,{\blur1.5}Capítulo 5: Almacén: control del stock real.
-Dialogue: 0,0:00:05.22,0:00:13.49,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Disponible y tránsito, Alertas,
-Dialogue: 0,0:00:13.57,0:00:14.90,Default,,0,0,0,,{\blur1.5}Parámetros.
-Dialogue: 0,0:00:14.98,0:00:24.18,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:24.26,0:00:28.65,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:29.43,0:00:36.30,Default,,0,0,0,,{\blur1.5}El Almacén muestra el disponible\Ny el tránsito de cada producto.
-Dialogue: 0,0:00:36.38,0:00:44.88,Default,,0,0,0,,{\blur1.5}El disponible es lo que nunca salió del\Nalmacén; el tránsito es lo que ya salió
-Dialogue: 0,0:00:44.96,0:00:46.29,Default,,0,0,0,,{\blur1.5}a producción.
-Dialogue: 0,0:00:46.37,0:00:54.87,Default,,0,0,0,,{\blur1.5}Revise las alertas de stock bajo, use\Nlos filtros por categoría, estado y tipo,
-Dialogue: 0,0:00:54.95,0:00:58.24,Default,,0,0,0,,{\blur1.5}y ordene por cualquier columna.
-Dialogue: 0,0:00:58.32,0:01:06.38,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:06.46,0:01:07.68,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:08.46,0:01:16.48,Default,,0,0,0,,{\blur1.5}Cada producto guarda costo, precio base,\Nprecio por lista, precio USD, ROP y
-Dialogue: 0,0:01:16.56,0:01:17.76,Default,,0,0,0,,{\blur1.5}EOQ.
-Dialogue: 0,0:01:17.84,0:01:24.69,Default,,0,0,0,,{\blur1.5}El ROP avisa cuándo reponer; el\NEOQ ayuda a planificar la compra.
-Dialogue: 0,0:01:24.77,0:01:33.11,Default,,0,0,0,,{\blur1.5}Mantenga el costo actualizado porque las\Nrecetas, la ganancia y los reportes lo
-Dialogue: 0,0:01:33.19,0:01:34.39,Default,,0,0,0,,{\blur1.5}usan.
-Dialogue: 0,0:01:34.46,0:01:42.48,Default,,0,0,0,,{\blur1.5}Exporte a Excel o PDF cuando necesite\Nrevisar el inventario fuera de la app.
-Dialogue: 0,0:01:42.56,0:01:50.48,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:50.56,0:01:51.76,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:52.53,0:01:54.25,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:54.33,0:01:59.98,Default,,0,0,0,,{\blur1.5}Primero: Mirar solo el\Ndisponible y no el tránsito.
-Dialogue: 0,0:02:00.06,0:02:04.36,Default,,0,0,0,,{\blur1.5}Segundo: Ignorar alertas de stock bajo.
-Dialogue: 0,0:02:04.44,0:02:07.95,Default,,0,0,0,,{\blur1.5}Tercero: No actualizar el costo.
-Dialogue: 0,0:02:08.03,0:02:16.71,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:16.79,0:02:24.13,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:24.91,0:02:26.86,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:26.94,0:02:31.76,Default,,0,0,0,,{\blur1.5}Primero: Revisar alertas al abrir el día.
-Dialogue: 0,0:02:31.84,0:02:35.82,Default,,0,0,0,,{\blur1.5}Segundo: Ajustar ROP según ventas.
-Dialogue: 0,0:02:35.90,0:02:41.92,Default,,0,0,0,,{\blur1.5}Tercero: Exportar inventario\Npara revisión semanal.
-Dialogue: 0,0:02:42.00,0:02:50.65,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:50.73,0:02:53.16,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:53.94,0:02:55.39,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:55.47,0:03:03.88,Default,,0,0,0,,{\blur1.5}El almacén detecta aceite bajo, revisa\Ntránsito y programa una compra antes de
-Dialogue: 0,0:03:03.96,0:03:06.28,Default,,0,0,0,,{\blur1.5}quedarse sin producto.
-Dialogue: 0,0:03:06.36,0:03:14.23,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:03:14.31,0:03:20.87,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:21.65,0:03:25.90,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Disponible y tránsito.
-Dialogue: 0,0:03:25.98,0:03:35.25,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:35.33,0:03:40.40,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:40.48,0:03:47.18,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:47.96,0:03:50.65,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Alertas.
-Dialogue: 0,0:03:50.73,0:04:00.04,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:04:00.12,0:04:09.67,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:04:09.75,0:04:11.11,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:04:11.89,0:04:14.90,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Parámetros.
-Dialogue: 0,0:04:14.98,0:04:21.88,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:21.96,0:04:28.75,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:28.83,0:04:36.19,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:36.97,0:04:40.32,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:40.40,0:04:49.19,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:49.27,0:04:50.61,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:50.69,0:05:00.07,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:05:00.15,0:05:02.67,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:05:03.45,0:05:12.07,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: Disponible y tránsito; Alertas;
-Dialogue: 0,0:05:12.15,0:05:13.54,Default,,0,0,0,,{\blur1.5}Parámetros.
-Dialogue: 0,0:05:13.62,0:05:22.60,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:05:22.68,0:05:29.95,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:30.73,0:05:32.03,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:32.11,0:05:39.98,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted\Npodrá Disponible y tránsito; Alertas;
-Dialogue: 0,0:05:40.06,0:05:41.37,Default,,0,0,0,,{\blur1.5}Parámetros.
-Dialogue: 0,0:05:41.45,0:05:49.09,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:49.87,0:05:51.79,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:51.87,0:05:59.68,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Disponible\Ny tránsito; Alertas; Parámetros.
-Dialogue: 0,0:05:59.76,0:06:09.20,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:06:09.28,0:06:10.71,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:06:11.49,0:06:13.55,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:06:13.63,0:06:22.48,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:06:22.56,0:06:26.29,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:26.37,0:06:33.55,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:34.33,0:06:36.40,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:36.48,0:06:41.77,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:41.85,0:06:49.17,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:49.25,0:06:58.37,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:58.45,0:06:59.80,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:07:00.58,0:07:01.93,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:07:02.01,0:07:10.66,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:07:10.74,0:07:18.19,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:07:18.27,0:07:25.61,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:26.39,0:07:28.45,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:28.53,0:07:36.89,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:36.97,0:07:45.33,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:45.41,0:07:50.51,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:51.29,0:07:53.72,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:53.80,0:07:59.74,Default,,0,0,0,,{\blur1.5}¿Qué diferencia hay entre\Ndisponible y tránsito?
-Dialogue: 0,0:07:59.82,0:08:01.24,Default,,0,0,0,,{\blur1.5}¿Qué es ROP?
-Dialogue: 0,0:08:01.32,0:08:04.63,Default,,0,0,0,,{\blur1.5}¿Cuándo baja el disponible?
-Dialogue: 0,0:08:04.71,0:08:14.67,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:08:15.45,0:08:17.20,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:08:17.28,0:08:26.60,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:08:26.68,0:08:29.65,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:29.73,0:08:33.31,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:34.09,0:08:36.88,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 5.
-Dialogue: 0,0:08:36.96,0:08:43.50,Default,,0,0,0,,{\blur1.5}Recuerde: Disponible y\Ntránsito, Alertas, Parámetros.
-Dialogue: 0,0:08:43.58,0:08:53.36,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:54.14,0:08:56.62,Default,,0,0,0,,{\blur1.5}Fin del capítulo 5.
-Dialogue: 0,0:08:56.70,0:09:05.27,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Inventario:\Nproductos y materias primas.
+Dialogue: 0,0:00:00.05,0:00:03.31,Default,,0,0,0,,{\blur1.5}Capítulo 5: Almacén: control del stock real.
+Dialogue: 0,0:00:03.39,0:00:08.71,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Disponible y tránsito, Alertas,
+Dialogue: 0,0:00:08.79,0:00:09.99,Default,,0,0,0,,{\blur1.5}Parámetros.
+Dialogue: 0,0:00:09.70,0:00:15.63,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:15.71,0:00:18.52,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:19.30,0:00:23.78,Default,,0,0,0,,{\blur1.5}El Almacén muestra el disponible\Ny el tránsito de cada producto.
+Dialogue: 0,0:00:23.86,0:00:29.42,Default,,0,0,0,,{\blur1.5}El disponible es lo que nunca salió del\Nalmacén; el tránsito es lo que ya salió
+Dialogue: 0,0:00:29.50,0:00:30.70,Default,,0,0,0,,{\blur1.5}a producción.
+Dialogue: 0,0:00:30.42,0:00:35.98,Default,,0,0,0,,{\blur1.5}Revise las alertas de stock bajo, use\Nlos filtros por categoría, estado y tipo,
+Dialogue: 0,0:00:36.06,0:00:38.19,Default,,0,0,0,,{\blur1.5}y ordene por cualquier columna.
+Dialogue: 0,0:00:38.27,0:00:43.54,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:43.62,0:00:44.82,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:45.17,0:00:50.38,Default,,0,0,0,,{\blur1.5}Cada producto guarda costo, precio base,\Nprecio por lista, precio USD, ROP y
+Dialogue: 0,0:00:50.46,0:00:51.66,Default,,0,0,0,,{\blur1.5}EOQ.
+Dialogue: 0,0:00:51.29,0:00:55.73,Default,,0,0,0,,{\blur1.5}El ROP avisa cuándo reponer; el\NEOQ ayuda a planificar la compra.
+Dialogue: 0,0:00:55.81,0:01:01.23,Default,,0,0,0,,{\blur1.5}Mantenga el costo actualizado porque las\Nrecetas, la ganancia y los reportes lo
+Dialogue: 0,0:01:01.31,0:01:02.51,Default,,0,0,0,,{\blur1.5}usan.
+Dialogue: 0,0:01:02.14,0:01:07.35,Default,,0,0,0,,{\blur1.5}Exporte a Excel o PDF cuando necesite\Nrevisar el inventario fuera de la app.
+Dialogue: 0,0:01:07.43,0:01:12.56,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:12.64,0:01:13.84,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:14.18,0:01:15.38,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:15.37,0:01:19.12,Default,,0,0,0,,{\blur1.5}Primero: Mirar solo el\Ndisponible y no el tránsito.
+Dialogue: 0,0:01:19.20,0:01:22.04,Default,,0,0,0,,{\blur1.5}Segundo: Ignorar alertas de stock bajo.
+Dialogue: 0,0:01:22.12,0:01:24.43,Default,,0,0,0,,{\blur1.5}Tercero: No actualizar el costo.
+Dialogue: 0,0:01:24.51,0:01:30.28,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:30.36,0:01:35.22,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:36.00,0:01:37.26,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:37.34,0:01:40.47,Default,,0,0,0,,{\blur1.5}Primero: Revisar alertas al abrir el día.
+Dialogue: 0,0:01:40.55,0:01:43.13,Default,,0,0,0,,{\blur1.5}Segundo: Ajustar ROP según ventas.
+Dialogue: 0,0:01:43.21,0:01:47.13,Default,,0,0,0,,{\blur1.5}Tercero: Exportar inventario\Npara revisión semanal.
+Dialogue: 0,0:01:47.21,0:01:52.85,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:52.93,0:01:54.50,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:55.28,0:01:56.48,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:56.27,0:02:01.74,Default,,0,0,0,,{\blur1.5}El almacén detecta aceite bajo, revisa\Ntránsito y programa una compra antes de
+Dialogue: 0,0:02:01.82,0:02:03.31,Default,,0,0,0,,{\blur1.5}quedarse sin producto.
+Dialogue: 0,0:02:03.39,0:02:08.50,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:02:08.58,0:02:12.84,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:13.62,0:02:16.30,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Disponible y tránsito.
+Dialogue: 0,0:02:16.38,0:02:22.29,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:22.37,0:02:25.58,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:25.66,0:02:29.91,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:30.69,0:02:32.43,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Alertas.
+Dialogue: 0,0:02:32.51,0:02:38.58,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:38.66,0:02:44.89,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:44.97,0:02:46.17,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:46.62,0:02:48.55,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Parámetros.
+Dialogue: 0,0:02:48.63,0:02:53.09,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:53.17,0:02:57.55,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:57.63,0:03:02.39,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:03:03.17,0:03:05.29,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:03:05.37,0:03:10.98,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:03:11.06,0:03:12.26,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:03:11.97,0:03:17.96,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:18.04,0:03:19.63,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:20.41,0:03:25.86,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que\Npuede: Disponible y tránsito; Alertas;
+Dialogue: 0,0:03:25.94,0:03:27.14,Default,,0,0,0,,{\blur1.5}Parámetros.
+Dialogue: 0,0:03:26.88,0:03:32.56,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:32.64,0:03:37.24,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:38.02,0:03:39.22,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:38.94,0:03:44.12,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted\Npodrá Disponible y tránsito; Alertas;
+Dialogue: 0,0:03:44.20,0:03:45.40,Default,,0,0,0,,{\blur1.5}Parámetros.
+Dialogue: 0,0:03:45.12,0:03:50.16,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:50.94,0:03:52.16,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:52.24,0:03:57.28,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Disponible\Ny tránsito; Alertas; Parámetros.
+Dialogue: 0,0:03:57.36,0:04:03.45,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:04:03.53,0:04:04.73,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:04:05.20,0:04:06.51,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:04:06.59,0:04:12.29,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:04:12.37,0:04:14.75,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:04:14.83,0:04:19.46,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:20.24,0:04:21.55,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:21.63,0:04:25.05,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:25.13,0:04:29.87,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:29.95,0:04:35.85,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:35.93,0:04:37.13,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:37.57,0:04:38.77,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:38.49,0:04:43.99,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:44.07,0:04:48.82,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:48.90,0:04:53.56,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:54.34,0:04:55.67,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:55.75,0:05:01.24,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:05:01.32,0:05:06.82,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:05:06.90,0:05:10.23,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:05:11.01,0:05:12.60,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:05:12.68,0:05:16.59,Default,,0,0,0,,{\blur1.5}¿Qué diferencia hay entre\Ndisponible y tránsito?
+Dialogue: 0,0:05:16.67,0:05:17.87,Default,,0,0,0,,{\blur1.5}¿Qué es ROP?
+Dialogue: 0,0:05:17.67,0:05:19.83,Default,,0,0,0,,{\blur1.5}¿Cuándo baja el disponible?
+Dialogue: 0,0:05:19.91,0:05:26.49,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:27.27,0:05:28.47,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:28.45,0:05:34.47,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:34.55,0:05:36.45,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:36.53,0:05:38.83,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:39.61,0:05:41.38,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 5.
+Dialogue: 0,0:05:41.46,0:05:45.64,Default,,0,0,0,,{\blur1.5}Recuerde: Disponible y\Ntránsito, Alertas, Parámetros.
+Dialogue: 0,0:05:45.72,0:05:51.100,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:52.78,0:05:54.35,Default,,0,0,0,,{\blur1.5}Fin del capítulo 5.
+Dialogue: 0,0:05:54.43,0:05:59.90,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Inventario:\Nproductos y materias primas.

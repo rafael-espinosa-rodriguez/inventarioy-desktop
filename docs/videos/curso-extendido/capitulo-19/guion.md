@@ -1,6 +1,6 @@
 # Capítulo 19 — Listas de precios por rol
 
-**Duración:** 8:30
+**Duración:** 5:40
 **Video:** `InventarioY-Curso-Extendido-19.mp4`
 **Miniatura:** `thumbnail.jpg`
 

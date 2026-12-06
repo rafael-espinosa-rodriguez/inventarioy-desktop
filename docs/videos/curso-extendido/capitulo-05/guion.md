@@ -1,6 +1,6 @@
 # Capítulo 5 — Almacén: control del stock real
 
-**Duración:** 9:06
+**Duración:** 6:01
 **Video:** `InventarioY-Curso-Extendido-05.mp4`
 **Miniatura:** `thumbnail.jpg`
 

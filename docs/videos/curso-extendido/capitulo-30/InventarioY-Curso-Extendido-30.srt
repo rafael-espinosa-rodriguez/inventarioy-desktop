@@ -1,439 +1,439 @@
 1
-00:00:00,050 --> 00:00:04,145
+00:00:00,050 --> 00:00:02,651
 Capítulo 30: Configuración avanzada.
 
 2
-00:00:04,225 --> 00:00:12,843
+00:00:02,731 --> 00:00:08,236
 En este capítulo vamos a profundizar
 en Negocio, Monedas y ticket, Alertas.
 
 3
-00:00:12,923 --> 00:00:22,004
+00:00:08,316 --> 00:00:14,119
 No veremos solo dónde están los botones:
 entenderemos cuándo usar cada función,
 
 4
-00:00:22,084 --> 00:00:26,411
+00:00:14,199 --> 00:00:16,949
 qué datos mueve y cómo evitar errores.
 
 5
-00:00:27,191 --> 00:00:34,838
+00:00:17,729 --> 00:00:22,767
 En Configuración complete datos del
 negocio, código de acceso, licencia y
 
 6
-00:00:34,918 --> 00:00:36,118
+00:00:22,847 --> 00:00:24,047
 perfil.
 
 7
-00:00:36,188 --> 00:00:40,659
+00:00:23,688 --> 00:00:26,622
 Estos datos aparecen en tickets y reportes.
 
 8
-00:00:40,739 --> 00:00:47,645
+00:00:26,702 --> 00:00:31,249
 Revise el rol y la licencia antes
 de configurar módulos sensibles.
 
 9
-00:00:47,725 --> 00:00:52,938
+00:00:31,329 --> 00:00:34,755
 Solo el dueño debería
 cambiar datos estructurales.
 
 10
-00:00:53,018 --> 00:01:00,876
+00:00:34,835 --> 00:00:40,013
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 11
-00:01:00,956 --> 00:01:02,156
+00:00:40,093 --> 00:00:41,293
 continuar.
 
 12
-00:01:02,927 --> 00:01:10,796
+00:00:41,634 --> 00:00:46,789
 Configure generación de ticket,
 mensaje, tasas USD/EUR y transferencia.
 
 13
-00:01:10,876 --> 00:01:18,521
+00:00:46,869 --> 00:00:51,877
 Si cambia una tasa, hágalo antes de
 vender y comuníquelo al personal.
 
 14
-00:01:18,601 --> 00:01:27,366
+00:00:51,957 --> 00:00:57,702
 Las ventas guardan la tasa usada, pero
 una tasa mal configurada afecta el cobro
 
 15
-00:01:27,446 --> 00:01:28,709
+00:00:57,782 --> 00:00:58,982
 del día.
 
 16
-00:01:28,789 --> 00:01:37,106
+00:00:58,666 --> 00:01:04,116
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 17
-00:01:37,186 --> 00:01:38,450
+00:01:04,196 --> 00:01:05,396
 continuar.
 
 18
-00:01:39,230 --> 00:01:45,967
+00:01:05,781 --> 00:01:10,151
 Las alertas avisan sobre stock
 bajo, vencimientos y licencia.
 
 19
-00:01:46,047 --> 00:01:54,572
+00:01:10,231 --> 00:01:15,769
 Ajuste los días de aviso y actívelas si
 desea ver el resumen al abrir la app.
 
 20
-00:01:54,652 --> 00:02:03,401
+00:01:15,849 --> 00:01:21,532
 Una alerta ignorada es una venta perdida
 o un producto vencido: revise el panel
 
 21
-00:02:03,481 --> 00:02:06,307
+00:01:21,612 --> 00:01:23,429
 de Almacén con frecuencia.
 
 22
-00:02:06,387 --> 00:02:14,688
+00:01:23,509 --> 00:01:28,900
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 23
-00:02:14,768 --> 00:02:16,030
+00:01:28,980 --> 00:01:30,180
 continuar.
 
 24
-00:02:16,810 --> 00:02:18,630
+00:01:30,555 --> 00:01:31,755
 Errores comunes.
 
 25
-00:02:18,710 --> 00:02:22,667
+00:01:31,808 --> 00:01:34,389
 Primero: Cambiar datos sin avisar.
 
 26
-00:02:22,747 --> 00:02:26,230
+00:01:34,469 --> 00:01:36,738
 Segundo: Tasa mal configurada.
 
 27
-00:02:26,310 --> 00:02:29,198
+00:01:36,818 --> 00:01:38,695
 Tercero: Ignorar alertas.
 
 28
-00:02:29,278 --> 00:02:38,461
+00:01:38,775 --> 00:01:44,801
 Cualquiera de estos errores afecta el
 inventario, el dinero o la trazabilidad.
 
 29
-00:02:38,541 --> 00:02:46,299
+00:01:44,881 --> 00:01:49,967
 Revise siempre dos veces antes de
 confirmar una operación crítica.
 
 30
-00:02:47,079 --> 00:02:49,081
+00:01:50,747 --> 00:01:52,073
 Buenas prácticas.
 
 31
-00:02:49,161 --> 00:02:52,878
+00:01:52,153 --> 00:01:54,636
 Primero: Revisar configuración.
 
 32
-00:02:52,958 --> 00:02:56,185
+00:01:54,716 --> 00:01:56,869
 Segundo: Comunicar cambios.
 
 33
-00:02:56,265 --> 00:02:59,247
+00:01:56,949 --> 00:01:58,936
 Tercero: Revisar alertas.
 
 34
-00:02:59,327 --> 00:03:08,189
+00:01:59,016 --> 00:02:04,972
 Aplique estas rutinas en cada turno:
 la constancia vale más que cualquier
 
 35
-00:03:08,269 --> 00:03:10,761
+00:02:05,052 --> 00:02:06,709
 corrección posterior.
 
 36
-00:03:11,541 --> 00:03:12,964
+00:02:07,489 --> 00:02:08,689
 Caso práctico.
 
 37
-00:03:13,044 --> 00:03:19,189
+00:02:08,486 --> 00:02:12,540
 Se ajusta la tasa EUR y se
 avisa al turno antes de vender.
 
 38
-00:03:19,269 --> 00:03:27,024
+00:02:12,620 --> 00:02:17,742
 Observe cómo la decisión correcta deja
 evidencia, protege el inventario y
 
 39
-00:03:27,104 --> 00:03:33,571
+00:02:17,822 --> 00:02:22,089
 permite explicar el resultado
 a cualquier persona del equipo.
 
 40
-00:03:34,351 --> 00:03:36,895
+00:02:22,869 --> 00:02:24,514
 Ejercicio uno: Negocio.
 
 41
-00:03:36,975 --> 00:03:46,022
+00:02:24,594 --> 00:02:30,515
 Abra el módulo correspondiente, realice
 la tarea con datos de prueba y verifique
 
 42
-00:03:46,102 --> 00:03:51,042
+00:02:30,595 --> 00:02:33,815
 el resultado en la pantalla y en el reporte.
 
 43
-00:03:51,122 --> 00:03:57,659
+00:02:33,895 --> 00:02:38,165
 Si algo no coincide, no continúe:
 revise el paso anterior.
 
 44
-00:03:58,439 --> 00:04:02,209
+00:02:38,945 --> 00:02:41,353
 Ejercicio dos: Monedas y ticket.
 
 45
-00:04:02,289 --> 00:04:11,594
+00:02:41,433 --> 00:02:47,416
 Repita la tarea cambiando un dato: una
 unidad, una fecha, un rol o una moneda.
 
 46
-00:04:11,674 --> 00:04:21,220
+00:02:47,496 --> 00:02:53,634
 Compruebe que el sistema valida el cambio
 y que el historial refleja exactamente
 
 47
-00:04:21,300 --> 00:04:22,664
+00:02:53,714 --> 00:02:54,914
 lo que hizo.
 
 48
-00:04:23,444 --> 00:04:26,131
+00:02:55,347 --> 00:02:57,074
 Ejercicio tres: Alertas.
 
 49
-00:04:26,211 --> 00:04:33,164
+00:02:57,154 --> 00:03:01,666
 Practique el flujo completo
 desde el inicio hasta el reporte.
 
 50
-00:04:33,244 --> 00:04:40,083
+00:03:01,746 --> 00:03:06,182
 Documente el resultado y compare
 con la teoría del capítulo.
 
 51
-00:04:40,163 --> 00:04:47,577
+00:03:06,262 --> 00:03:11,075
 Esta repetición es lo que convierte
 el conocimiento en habilidad.
 
 52
-00:04:48,357 --> 00:04:51,759
+00:03:11,855 --> 00:03:14,009
 Ejercicio final del capítulo.
 
 53
-00:04:51,839 --> 00:05:00,764
+00:03:14,089 --> 00:03:19,786
 Repita el flujo con un caso distinto,
 verifique los totales y documente qué
 
 54
-00:05:00,844 --> 00:05:02,205
+00:03:19,866 --> 00:03:21,066
 aprendió.
 
 55
-00:05:02,285 --> 00:05:11,810
+00:03:20,791 --> 00:03:26,873
 Si puede explicar cada paso a un compañero,
 ya domina esta función y puede pasar
 
 56
-00:05:11,890 --> 00:05:14,451
+00:03:26,953 --> 00:03:28,568
 al siguiente capítulo.
 
 57
-00:05:15,231 --> 00:05:24,319
+00:03:29,348 --> 00:03:35,169
 Antes de continuar, confirme que puede:
 Negocio; Monedas y ticket; Alertas.
 
 58
-00:05:24,399 --> 00:05:33,364
+00:03:35,249 --> 00:03:40,992
 Si alguna tarea no le sale sin ayuda,
 repita el capítulo y los ejercicios.
 
 59
-00:05:33,444 --> 00:05:40,698
+00:03:41,072 --> 00:03:45,713
 No avance con dudas: cada
 capítulo es la base del siguiente.
 
 60
-00:05:41,478 --> 00:05:42,761
+00:03:46,493 --> 00:03:47,693
 Objetivos.
 
 61
-00:05:42,841 --> 00:05:51,055
+00:03:47,399 --> 00:03:52,830
 Al terminar este capítulo usted podrá
 Negocio; Monedas y ticket; Alertas.
 
 62
-00:05:51,135 --> 00:05:58,667
+00:03:52,910 --> 00:03:57,889
 Tome nota de cada objetivo y
 compruébelo al final con el checklist.
 
 63
-00:05:59,447 --> 00:06:01,402
+00:03:58,669 --> 00:03:59,869
 Conceptos clave.
 
 64
-00:06:01,482 --> 00:06:08,395
+00:03:59,948 --> 00:04:04,268
 Repase estas ideas: Negocio;
 Monedas y ticket; Alertas.
 
 65
-00:06:08,475 --> 00:06:18,059
+00:04:04,348 --> 00:04:10,347
 No memorice botones: entienda qué dato
 entra, qué se guarda y qué reporte se
 
 66
-00:06:18,139 --> 00:06:19,585
+00:04:10,427 --> 00:04:11,627
 afecta.
 
 67
-00:06:20,365 --> 00:06:22,417
+00:04:12,087 --> 00:04:13,385
 Flujo recomendado.
 
 68
-00:06:22,497 --> 00:06:31,300
+00:04:13,465 --> 00:04:19,126
 Primero prepare los datos; después
 ejecute la operación; luego verifique el
 
 69
-00:06:31,380 --> 00:06:35,090
+00:04:19,206 --> 00:04:21,576
 resultado; finalmente documente.
 
 70
-00:06:35,170 --> 00:06:42,314
+00:04:21,656 --> 00:04:26,245
 Este orden evita duplicados,
 faltantes y ventas mal cobradas.
 
 71
-00:06:43,094 --> 00:06:45,178
+00:04:27,025 --> 00:04:28,362
 Datos y auditoría.
 
 72
-00:06:45,258 --> 00:06:50,587
+00:04:28,442 --> 00:04:31,903
 Cada operación deja
 fecha, usuario y detalle.
 
 73
-00:06:50,667 --> 00:06:58,039
+00:04:31,983 --> 00:04:36,783
 Por eso es importante usar el
 rol correcto y no compartir PIN.
 
 74
-00:06:58,119 --> 00:07:07,295
+00:04:36,863 --> 00:04:42,842
 Si algo sale mal, el historial permite
 reconstruir lo ocurrido y corregir con
 
 75
-00:07:07,375 --> 00:07:08,737
+00:04:42,922 --> 00:04:44,122
 evidencia.
 
 76
-00:07:09,517 --> 00:07:10,857
+00:04:44,567 --> 00:04:45,767
 Integración.
 
 77
-00:07:10,937 --> 00:07:19,492
+00:04:45,504 --> 00:04:51,129
 Este módulo se relaciona con almacén,
 ventas, caja, reportes y auditoría.
 
 78
-00:07:19,572 --> 00:07:26,944
+00:04:51,209 --> 00:04:56,053
 Un dato mal puesto aquí aparece
 como diferencia en otro módulo.
 
 79
-00:07:27,024 --> 00:07:34,278
+00:04:56,133 --> 00:05:00,898
 Revise siempre el efecto completo,
 no solo la pantalla actual.
 
 80
-00:07:35,058 --> 00:07:37,112
+00:05:01,678 --> 00:05:03,005
 Control de calidad.
 
 81
-00:07:37,192 --> 00:07:45,539
+00:05:03,085 --> 00:05:08,560
 Antes de cerrar el día revise totales,
 movimientos, devoluciones y alertas.
 
 82
-00:07:45,619 --> 00:07:53,965
+00:05:08,640 --> 00:05:14,115
 Si encuentra una diferencia, investigue
 el origen y registre la corrección.
 
 83
-00:07:54,045 --> 00:07:59,133
+00:05:14,195 --> 00:05:17,522
 Nunca oculte un problema
 borrando información.
 
 84
-00:07:59,913 --> 00:08:02,489
+00:05:18,302 --> 00:05:19,976
 Preguntas de repaso.
 
 85
-00:08:02,569 --> 00:08:04,480
+00:05:20,056 --> 00:05:21,291
 ¿Qué configuro?
 
 86
-00:08:04,560 --> 00:08:06,737
+00:05:21,371 --> 00:05:22,782
 ¿Qué alertas hay?
 
 87
-00:08:06,817 --> 00:08:08,596
+00:05:22,862 --> 00:05:24,062
 ¿Quién cambia?
 
 88
-00:08:08,676 --> 00:08:19,219
+00:05:24,090 --> 00:05:31,025
 Responda cada una en voz alta; si duda,
 vuelva al ejemplo y repita el ejercicio.
 
 89
-00:08:19,999 --> 00:08:21,716
+00:05:31,805 --> 00:05:33,005
 Práctica final.
 
 90
-00:08:21,796 --> 00:08:30,944
+00:05:32,989 --> 00:05:38,987
 Repita el flujo completo con datos
 distintos, revise el reporte y explique el
 
 91
-00:08:31,024 --> 00:08:33,941
+00:05:39,067 --> 00:05:40,960
 resultado a un compañero.
 
 92
-00:08:34,021 --> 00:08:37,536
+00:05:41,040 --> 00:05:43,328
 Si puede enseñarlo, lo domina.
 
 93
-00:08:38,316 --> 00:08:41,145
+00:05:44,108 --> 00:05:45,919
 Resumen del capítulo 30.
 
 94
-00:08:41,225 --> 00:08:46,601
+00:05:45,999 --> 00:05:49,465
 Recuerde: Negocio,
 Monedas y ticket, Alertas.
 
 95
-00:08:46,681 --> 00:08:56,178
+00:05:49,545 --> 00:05:55,690
 Aplique estos pasos en su negocio, revise
 los reportes y conserve la evidencia.
 
 96
-00:08:56,958 --> 00:08:59,601
+00:05:56,470 --> 00:05:58,177
 Fin del capítulo 30.
 
 97
-00:08:59,681 --> 00:09:06,681
+00:05:58,257 --> 00:06:02,825
 En el próximo capítulo:
 Cajas, multi-caja y tablets.

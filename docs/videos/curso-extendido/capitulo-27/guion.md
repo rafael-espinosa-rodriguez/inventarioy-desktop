@@ -1,6 +1,6 @@
 # Capítulo 27 — RRHH I: personal y departamentos
 
-**Duración:** 8:45
+**Duración:** 5:47
 **Video:** `InventarioY-Curso-Extendido-27.mp4`
 **Miniatura:** `thumbnail.jpg`
 

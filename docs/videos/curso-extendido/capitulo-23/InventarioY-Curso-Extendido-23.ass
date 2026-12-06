@@ -11,93 +11,93 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:05.79,Default,,0,0,0,,{\blur1.5}Capítulo 23: Centro Filtrado:\Nencontrar y comparar.
-Dialogue: 0,0:00:05.87,0:00:14.57,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NTipo de producto, Stock, Exportación.
-Dialogue: 0,0:00:14.65,0:00:23.58,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:23.66,0:00:27.91,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:28.69,0:00:35.59,Default,,0,0,0,,{\blur1.5}El Centro Filtrado permite combinar\Ncategoría, tipo, estado y stock.
-Dialogue: 0,0:00:35.67,0:00:43.18,Default,,0,0,0,,{\blur1.5}Encuentre materias primas, productos\Nindividuales, consumo directo o gasto
-Dialogue: 0,0:00:43.26,0:00:44.46,Default,,0,0,0,,{\blur1.5}variable.
-Dialogue: 0,0:00:44.49,0:00:51.90,Default,,0,0,0,,{\blur1.5}Use los totales para decidir compras\Ny detectar productos sin movimiento.
-Dialogue: 0,0:00:51.98,0:00:59.60,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:00:59.68,0:01:00.88,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:01.61,0:01:09.11,Default,,0,0,0,,{\blur1.5}Combine el Centro Filtrado con Consumo:\Nprimero identifique el grupo de
-Dialogue: 0,0:01:09.19,0:01:15.51,Default,,0,0,0,,{\blur1.5}productos y después revise\Ncuánto se consumió en el período.
-Dialogue: 0,0:01:15.59,0:01:23.94,Default,,0,0,0,,{\blur1.5}Esa combinación revela fugas, recetas\Ncostosas y productos que necesitan ajuste
-Dialogue: 0,0:01:24.02,0:01:25.23,Default,,0,0,0,,{\blur1.5}de precio.
-Dialogue: 0,0:01:25.31,0:01:33.23,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:33.31,0:01:34.51,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:35.29,0:01:37.08,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:37.16,0:01:40.94,Default,,0,0,0,,{\blur1.5}Primero: Filtrar solo por nombre.
-Dialogue: 0,0:01:41.02,0:01:44.10,Default,,0,0,0,,{\blur1.5}Segundo: No revisar estado.
-Dialogue: 0,0:01:44.18,0:01:46.56,Default,,0,0,0,,{\blur1.5}Tercero: No exportar.
-Dialogue: 0,0:01:46.64,0:01:55.69,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:01:55.77,0:02:03.41,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:04.19,0:02:06.22,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:06.30,0:02:09.45,Default,,0,0,0,,{\blur1.5}Primero: Combinar filtros.
-Dialogue: 0,0:02:09.53,0:02:12.56,Default,,0,0,0,,{\blur1.5}Segundo: Revisar totales.
-Dialogue: 0,0:02:12.64,0:02:14.79,Default,,0,0,0,,{\blur1.5}Tercero: Exportar.
-Dialogue: 0,0:02:14.87,0:02:23.86,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:23.94,0:02:26.47,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:27.25,0:02:28.64,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:28.72,0:02:34.94,Default,,0,0,0,,{\blur1.5}Se filtran materias primas sin\Nstock para planificar compra.
-Dialogue: 0,0:02:35.02,0:02:42.61,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:02:42.69,0:02:49.02,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:02:49.80,0:02:53.37,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Tipo de producto.
-Dialogue: 0,0:02:53.45,0:03:02.48,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:02.56,0:03:07.49,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:07.57,0:03:14.10,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:14.88,0:03:17.30,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Stock.
-Dialogue: 0,0:03:17.38,0:03:26.61,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:26.69,0:03:36.16,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:36.24,0:03:37.59,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:38.37,0:03:41.45,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Exportación.
-Dialogue: 0,0:03:41.53,0:03:48.32,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:03:48.40,0:03:55.08,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:03:55.16,0:04:02.40,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:03.18,0:04:06.54,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:06.62,0:04:15.44,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:15.52,0:04:16.87,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:16.95,0:04:26.36,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:26.44,0:04:28.97,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:29.75,0:04:38.72,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NTipo de producto; Stock; Exportación.
-Dialogue: 0,0:04:38.80,0:04:47.42,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:04:47.50,0:04:54.48,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:04:55.26,0:04:56.55,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:04:56.63,0:05:05.11,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NTipo de producto; Stock; Exportación.
-Dialogue: 0,0:05:05.19,0:05:12.76,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:13.54,0:05:15.38,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:15.46,0:05:22.23,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Tipo de\Nproducto; Stock; Exportación.
-Dialogue: 0,0:05:22.31,0:05:31.36,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:31.44,0:05:32.81,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:33.59,0:05:35.62,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:35.70,0:05:44.41,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:05:44.49,0:05:48.16,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:05:48.24,0:05:55.32,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:05:56.10,0:05:58.16,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:05:58.24,0:06:03.53,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:03.61,0:06:10.93,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:11.01,0:06:20.12,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:20.20,0:06:21.55,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:22.33,0:06:23.70,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:23.78,0:06:32.50,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:32.58,0:06:40.10,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:06:40.18,0:06:47.58,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:06:48.36,0:06:50.41,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:06:50.49,0:06:58.80,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:06:58.88,0:07:07.19,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:07.27,0:07:12.34,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:13.12,0:07:15.66,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:15.74,0:07:17.88,Default,,0,0,0,,{\blur1.5}¿Qué filtros hay?
-Dialogue: 0,0:07:17.96,0:07:19.97,Default,,0,0,0,,{\blur1.5}¿Puedo exportar?
-Dialogue: 0,0:07:20.05,0:07:22.72,Default,,0,0,0,,{\blur1.5}¿Cómo limpio filtros?
-Dialogue: 0,0:07:22.80,0:07:33.18,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:33.96,0:07:35.71,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:35.79,0:07:45.09,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:07:45.17,0:07:48.14,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:07:48.22,0:07:51.79,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:07:52.57,0:07:55.20,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 23.
-Dialogue: 0,0:07:55.28,0:08:00.50,Default,,0,0,0,,{\blur1.5}Recuerde: Tipo de producto,\NStock, Exportación.
-Dialogue: 0,0:08:00.58,0:08:09.41,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:10.19,0:08:12.57,Default,,0,0,0,,{\blur1.5}Fin del capítulo 23.
-Dialogue: 0,0:08:12.65,0:08:19.83,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Análisis\Ny auditoría de inventario.
+Dialogue: 0,0:00:00.05,0:00:03.77,Default,,0,0,0,,{\blur1.5}Capítulo 23: Centro Filtrado:\Nencontrar y comparar.
+Dialogue: 0,0:00:03.85,0:00:09.50,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NTipo de producto, Stock, Exportación.
+Dialogue: 0,0:00:09.58,0:00:15.37,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:15.45,0:00:18.20,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:18.98,0:00:23.60,Default,,0,0,0,,{\blur1.5}El Centro Filtrado permite combinar\Ncategoría, tipo, estado y stock.
+Dialogue: 0,0:00:23.68,0:00:28.72,Default,,0,0,0,,{\blur1.5}Encuentre materias primas, productos\Nindividuales, consumo directo o gasto
+Dialogue: 0,0:00:28.80,0:00:29.100,Default,,0,0,0,,{\blur1.5}variable.
+Dialogue: 0,0:00:29.63,0:00:34.59,Default,,0,0,0,,{\blur1.5}Use los totales para decidir compras\Ny detectar productos sin movimiento.
+Dialogue: 0,0:00:34.67,0:00:39.78,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:39.86,0:00:41.06,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:41.39,0:00:46.21,Default,,0,0,0,,{\blur1.5}Combine el Centro Filtrado con Consumo:\Nprimero identifique el grupo de
+Dialogue: 0,0:00:46.29,0:00:50.35,Default,,0,0,0,,{\blur1.5}productos y después revise\Ncuánto se consumió en el período.
+Dialogue: 0,0:00:50.43,0:00:55.81,Default,,0,0,0,,{\blur1.5}Esa combinación revela fugas, recetas\Ncostosas y productos que necesitan ajuste
+Dialogue: 0,0:00:55.89,0:00:57.09,Default,,0,0,0,,{\blur1.5}de precio.
+Dialogue: 0,0:00:56.71,0:01:01.81,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:01.89,0:01:03.09,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:03.42,0:01:04.62,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:04.66,0:01:07.15,Default,,0,0,0,,{\blur1.5}Primero: Filtrar solo por nombre.
+Dialogue: 0,0:01:07.23,0:01:09.25,Default,,0,0,0,,{\blur1.5}Segundo: No revisar estado.
+Dialogue: 0,0:01:09.33,0:01:10.88,Default,,0,0,0,,{\blur1.5}Tercero: No exportar.
+Dialogue: 0,0:01:10.96,0:01:16.94,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:17.02,0:01:22.07,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:22.85,0:01:24.16,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:24.24,0:01:26.28,Default,,0,0,0,,{\blur1.5}Primero: Combinar filtros.
+Dialogue: 0,0:01:26.36,0:01:28.33,Default,,0,0,0,,{\blur1.5}Segundo: Revisar totales.
+Dialogue: 0,0:01:28.41,0:01:29.80,Default,,0,0,0,,{\blur1.5}Tercero: Exportar.
+Dialogue: 0,0:01:29.88,0:01:35.77,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:35.85,0:01:37.48,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:38.26,0:01:39.46,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:39.21,0:01:43.18,Default,,0,0,0,,{\blur1.5}Se filtran materias primas sin\Nstock para planificar compra.
+Dialogue: 0,0:01:43.26,0:01:48.11,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:01:48.19,0:01:52.23,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:01:53.01,0:01:55.31,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Tipo de producto.
+Dialogue: 0,0:01:55.39,0:02:01.28,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:01.36,0:02:04.57,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:04.65,0:02:08.89,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:09.67,0:02:11.22,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Stock.
+Dialogue: 0,0:02:11.30,0:02:17.26,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:17.34,0:02:23.45,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:23.53,0:02:24.73,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:25.16,0:02:27.19,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Exportación.
+Dialogue: 0,0:02:27.27,0:02:31.77,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:31.85,0:02:36.29,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:36.37,0:02:41.18,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:41.96,0:02:44.09,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:44.17,0:02:49.82,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:02:49.90,0:02:51.10,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:02:50.81,0:02:56.84,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:02:56.92,0:02:58.52,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:02:59.30,0:03:05.11,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NTipo de producto; Stock; Exportación.
+Dialogue: 0,0:03:05.19,0:03:10.77,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:10.85,0:03:15.36,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:16.14,0:03:17.34,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:17.04,0:03:22.59,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NTipo de producto; Stock; Exportación.
+Dialogue: 0,0:03:22.67,0:03:27.62,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:28.40,0:03:29.60,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:29.63,0:03:33.94,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Tipo de\Nproducto; Stock; Exportación.
+Dialogue: 0,0:03:34.02,0:03:39.80,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:39.88,0:03:41.08,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:41.50,0:03:42.83,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:42.91,0:03:48.69,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:03:48.77,0:03:51.19,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:03:51.27,0:03:55.95,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:03:56.73,0:03:58.06,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:03:58.14,0:04:01.59,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:01.67,0:04:06.44,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:06.52,0:04:12.47,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:12.55,0:04:13.75,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:14.19,0:04:15.39,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:15.12,0:04:20.65,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:20.73,0:04:25.49,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:25.57,0:04:30.26,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:31.04,0:04:32.38,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:32.46,0:04:37.100,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:38.08,0:04:43.61,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:04:43.69,0:04:47.06,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:04:47.84,0:04:49.48,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:04:49.56,0:04:50.95,Default,,0,0,0,,{\blur1.5}¿Qué filtros hay?
+Dialogue: 0,0:04:51.03,0:04:52.33,Default,,0,0,0,,{\blur1.5}¿Puedo exportar?
+Dialogue: 0,0:04:52.41,0:04:54.14,Default,,0,0,0,,{\blur1.5}¿Cómo limpio filtros?
+Dialogue: 0,0:04:54.22,0:05:01.03,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:01.81,0:05:03.01,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:03.00,0:05:09.02,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:09.10,0:05:10.100,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:11.08,0:05:13.37,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:14.15,0:05:15.86,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 23.
+Dialogue: 0,0:05:15.94,0:05:19.37,Default,,0,0,0,,{\blur1.5}Recuerde: Tipo de producto,\NStock, Exportación.
+Dialogue: 0,0:05:19.45,0:05:25.26,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:26.04,0:05:27.63,Default,,0,0,0,,{\blur1.5}Fin del capítulo 23.
+Dialogue: 0,0:05:27.71,0:05:32.57,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Análisis\Ny auditoría de inventario.

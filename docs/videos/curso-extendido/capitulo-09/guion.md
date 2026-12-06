@@ -1,6 +1,6 @@
 # Capítulo 9 — Tránsito y abastecimiento interno
 
-**Duración:** 8:49
+**Duración:** 5:51
 **Video:** `InventarioY-Curso-Extendido-09.mp4`
 **Miniatura:** `thumbnail.jpg`
 

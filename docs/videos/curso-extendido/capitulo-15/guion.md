@@ -1,6 +1,6 @@
 # Capítulo 15 — Cuentas pendientes y Cuenta Casa
 
-**Duración:** 8:40
+**Duración:** 5:45
 **Video:** `InventarioY-Curso-Extendido-15.mp4`
 **Miniatura:** `thumbnail.jpg`
 

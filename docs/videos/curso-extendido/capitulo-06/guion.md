@@ -1,6 +1,6 @@
 # Capítulo 6 — Inventario: productos y materias primas
 
-**Duración:** 9:15
+**Duración:** 6:06
 **Video:** `InventarioY-Curso-Extendido-06.mp4`
 **Miniatura:** `thumbnail.jpg`
 

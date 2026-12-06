@@ -1,6 +1,6 @@
 # Capítulo 13 — Pagos: efectivo, transferencia, USD y EUR
 
-**Duración:** 8:45
+**Duración:** 5:48
 **Video:** `InventarioY-Curso-Extendido-13.mp4`
 **Miniatura:** `thumbnail.jpg`
 

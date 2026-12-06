@@ -11,94 +11,94 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:03.63,Default,,0,0,0,,{\blur1.5}Capítulo 21: Mesas y comandas.
-Dialogue: 0,0:00:03.71,0:00:13.03,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NMesas, Enviar comanda, Agregar ítems.
-Dialogue: 0,0:00:13.11,0:00:22.68,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:22.76,0:00:27.32,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:28.10,0:00:33.50,Default,,0,0,0,,{\blur1.5}Cree mesas con nombre y\Nzona desde Configuración.
-Dialogue: 0,0:00:33.58,0:00:40.100,Default,,0,0,0,,{\blur1.5}En Ventas seleccione la mesa,\Nagregue productos y envíe la comanda.
-Dialogue: 0,0:00:41.08,0:00:45.92,Default,,0,0,0,,{\blur1.5}Cada mesa mantiene una sola comanda abierta.
-Dialogue: 0,0:00:46.00,0:00:54.65,Default,,0,0,0,,{\blur1.5}Si agrega productos después, solo se\Nenvían los nuevos, sin duplicar lo que ya
-Dialogue: 0,0:00:54.73,0:00:56.33,Default,,0,0,0,,{\blur1.5}está en cocina.
-Dialogue: 0,0:00:56.41,0:01:04.73,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:04.81,0:01:06.07,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:06.85,0:01:14.33,Default,,0,0,0,,{\blur1.5}Puede cargar una comanda existente\Npara cobrarla o seguir agregando ítems.
-Dialogue: 0,0:01:14.41,0:01:22.49,Default,,0,0,0,,{\blur1.5}Al cobrar la mesa se registra la venta,\Nse descuenta el tránsito y la comanda se
-Dialogue: 0,0:01:22.57,0:01:23.77,Default,,0,0,0,,{\blur1.5}cierra.
-Dialogue: 0,0:01:23.80,0:01:29.74,Default,,0,0,0,,{\blur1.5}Si cancela la comanda, la mesa\Nqueda libre para abrir otra.
-Dialogue: 0,0:01:29.82,0:01:37.40,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:37.48,0:01:38.68,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:39.40,0:01:41.21,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:41.29,0:01:44.28,Default,,0,0,0,,{\blur1.5}Primero: Duplicar comanda.
-Dialogue: 0,0:01:44.36,0:01:48.06,Default,,0,0,0,,{\blur1.5}Segundo: Cobrar mesa sin cargar.
-Dialogue: 0,0:01:48.14,0:01:51.84,Default,,0,0,0,,{\blur1.5}Tercero: No cancelar mesa libre.
-Dialogue: 0,0:01:51.92,0:02:01.04,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:01.12,0:02:08.83,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:09.61,0:02:11.60,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:11.68,0:02:14.100,Default,,0,0,0,,{\blur1.5}Primero: Enviar solo nuevos.
-Dialogue: 0,0:02:15.08,0:02:18.88,Default,,0,0,0,,{\blur1.5}Segundo: Cargar antes de cobrar.
-Dialogue: 0,0:02:18.96,0:02:22.77,Default,,0,0,0,,{\blur1.5}Tercero: Revisar mesas ocupadas.
-Dialogue: 0,0:02:22.85,0:02:31.63,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:31.71,0:02:34.18,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:34.96,0:02:36.48,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:36.56,0:02:44.92,Default,,0,0,0,,{\blur1.5}Mesa 1 envía comanda, agrega cerveza\Ny luego se cobra cerrando la comanda.
-Dialogue: 0,0:02:44.100,0:02:53.25,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:02:53.33,0:03:00.21,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:00.99,0:03:03.34,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Mesas.
-Dialogue: 0,0:03:03.42,0:03:12.63,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:12.71,0:03:17.74,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:17.82,0:03:24.48,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:25.26,0:03:28.76,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Enviar comanda.
-Dialogue: 0,0:03:28.84,0:03:38.07,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:38.15,0:03:47.62,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:47.70,0:03:49.05,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:49.83,0:03:53.12,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Agregar ítems.
-Dialogue: 0,0:03:53.20,0:03:59.96,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:00.04,0:04:06.69,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:06.77,0:04:13.98,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:14.76,0:04:18.06,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:18.14,0:04:26.79,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:26.87,0:04:28.19,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:28.27,0:04:37.51,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:37.59,0:04:40.08,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:40.86,0:04:50.10,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NMesas; Enviar comanda; Agregar ítems.
-Dialogue: 0,0:04:50.18,0:04:59.07,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:04:59.15,0:05:06.33,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:07.11,0:05:08.48,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:08.56,0:05:17.52,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NMesas; Enviar comanda; Agregar ítems.
-Dialogue: 0,0:05:17.60,0:05:25.60,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:26.38,0:05:28.31,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:28.39,0:05:35.44,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Mesas;\NEnviar comanda; Agregar ítems.
-Dialogue: 0,0:05:35.52,0:05:44.95,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:45.03,0:05:46.45,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:47.23,0:05:49.28,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:49.36,0:05:58.13,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:05:58.21,0:06:01.90,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:01.98,0:06:09.10,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:09.88,0:06:11.93,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:12.01,0:06:17.24,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:17.32,0:06:24.56,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:24.64,0:06:33.65,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:33.73,0:06:35.07,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:35.85,0:06:37.21,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:37.29,0:06:45.96,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:46.04,0:06:53.51,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:06:53.59,0:07:00.94,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:01.72,0:07:03.78,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:03.86,0:07:12.23,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:12.31,0:07:20.68,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:20.76,0:07:25.86,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:26.64,0:07:29.21,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:29.29,0:07:32.13,Default,,0,0,0,,{\blur1.5}¿Una comanda por mesa?
-Dialogue: 0,0:07:32.21,0:07:34.65,Default,,0,0,0,,{\blur1.5}¿Cómo agrego ítems?
-Dialogue: 0,0:07:34.73,0:07:37.31,Default,,0,0,0,,{\blur1.5}¿Qué pasa al cobrar?
-Dialogue: 0,0:07:37.39,0:07:47.92,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:48.70,0:07:50.44,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:50.52,0:07:59.80,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:07:59.88,0:08:02.84,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:02.92,0:08:06.48,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:07.26,0:08:10.16,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 21.
-Dialogue: 0,0:08:10.24,0:08:16.00,Default,,0,0,0,,{\blur1.5}Recuerde: Mesas, Enviar\Ncomanda, Agregar ítems.
-Dialogue: 0,0:08:16.08,0:08:25.82,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:26.60,0:08:29.27,Default,,0,0,0,,{\blur1.5}Fin del capítulo 21.
-Dialogue: 0,0:08:29.35,0:08:37.11,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Pantalla\NCocina y trabajo en red.
+Dialogue: 0,0:00:00.05,0:00:02.31,Default,,0,0,0,,{\blur1.5}Capítulo 21: Mesas y comandas.
+Dialogue: 0,0:00:02.39,0:00:08.33,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NMesas, Enviar comanda, Agregar ítems.
+Dialogue: 0,0:00:08.41,0:00:14.50,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:14.58,0:00:17.47,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:18.25,0:00:21.75,Default,,0,0,0,,{\blur1.5}Cree mesas con nombre y\Nzona desde Configuración.
+Dialogue: 0,0:00:21.83,0:00:26.64,Default,,0,0,0,,{\blur1.5}En Ventas seleccione la mesa,\Nagregue productos y envíe la comanda.
+Dialogue: 0,0:00:26.72,0:00:29.85,Default,,0,0,0,,{\blur1.5}Cada mesa mantiene una sola comanda abierta.
+Dialogue: 0,0:00:29.93,0:00:35.54,Default,,0,0,0,,{\blur1.5}Si agrega productos después, solo se\Nenvían los nuevos, sin duplicar lo que ya
+Dialogue: 0,0:00:35.62,0:00:36.82,Default,,0,0,0,,{\blur1.5}está en cocina.
+Dialogue: 0,0:00:36.72,0:00:42.11,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:42.19,0:00:43.39,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:43.77,0:00:48.69,Default,,0,0,0,,{\blur1.5}Puede cargar una comanda existente\Npara cobrarla o seguir agregando ítems.
+Dialogue: 0,0:00:48.77,0:00:54.09,Default,,0,0,0,,{\blur1.5}Al cobrar la mesa se registra la venta,\Nse descuenta el tránsito y la comanda se
+Dialogue: 0,0:00:54.17,0:00:55.37,Default,,0,0,0,,{\blur1.5}cierra.
+Dialogue: 0,0:00:54.99,0:00:58.89,Default,,0,0,0,,{\blur1.5}Si cancela la comanda, la mesa\Nqueda libre para abrir otra.
+Dialogue: 0,0:00:58.97,0:01:03.96,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:04.04,0:01:05.24,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:05.55,0:01:06.75,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:06.79,0:01:08.72,Default,,0,0,0,,{\blur1.5}Primero: Duplicar comanda.
+Dialogue: 0,0:01:08.80,0:01:11.20,Default,,0,0,0,,{\blur1.5}Segundo: Cobrar mesa sin cargar.
+Dialogue: 0,0:01:11.28,0:01:13.67,Default,,0,0,0,,{\blur1.5}Tercero: No cancelar mesa libre.
+Dialogue: 0,0:01:13.75,0:01:19.71,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:19.79,0:01:24.82,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:25.60,0:01:26.88,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:26.96,0:01:29.13,Default,,0,0,0,,{\blur1.5}Primero: Enviar solo nuevos.
+Dialogue: 0,0:01:29.21,0:01:31.69,Default,,0,0,0,,{\blur1.5}Segundo: Cargar antes de cobrar.
+Dialogue: 0,0:01:31.77,0:01:34.26,Default,,0,0,0,,{\blur1.5}Tercero: Revisar mesas ocupadas.
+Dialogue: 0,0:01:34.34,0:01:40.11,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:40.19,0:01:41.80,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:42.58,0:01:43.78,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:43.62,0:01:49.09,Default,,0,0,0,,{\blur1.5}Mesa 1 envía comanda, agrega cerveza\Ny luego se cobra cerrando la comanda.
+Dialogue: 0,0:01:49.17,0:01:54.56,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:01:54.64,0:01:59.14,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:01:59.92,0:02:01.42,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Mesas.
+Dialogue: 0,0:02:01.50,0:02:07.47,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:07.55,0:02:10.80,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:10.88,0:02:15.18,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:15.96,0:02:18.20,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Enviar comanda.
+Dialogue: 0,0:02:18.28,0:02:24.23,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:24.31,0:02:30.41,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:30.49,0:02:31.69,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:32.12,0:02:34.29,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Agregar ítems.
+Dialogue: 0,0:02:34.37,0:02:38.86,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:38.94,0:02:43.36,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:43.44,0:02:48.23,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:49.01,0:02:51.11,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:51.19,0:02:56.75,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:02:56.83,0:02:58.03,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:02:57.73,0:03:03.66,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:03.74,0:03:05.31,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:06.09,0:03:12.04,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NMesas; Enviar comanda; Agregar ítems.
+Dialogue: 0,0:03:12.12,0:03:17.83,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:17.91,0:03:22.53,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:23.31,0:03:24.51,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:24.26,0:03:30.11,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NMesas; Enviar comanda; Agregar ítems.
+Dialogue: 0,0:03:30.19,0:03:35.40,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:36.18,0:03:37.42,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:37.50,0:03:42.13,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Mesas;\NEnviar comanda; Agregar ítems.
+Dialogue: 0,0:03:42.21,0:03:48.41,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:48.49,0:03:49.69,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:50.18,0:03:51.48,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:51.56,0:03:57.23,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:03:57.31,0:03:59.68,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:03:59.76,0:04:04.36,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:05.14,0:04:06.48,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:06.56,0:04:10.02,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:10.10,0:04:14.91,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:14.99,0:04:20.97,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:21.05,0:04:22.25,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:22.69,0:04:23.89,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:23.62,0:04:29.18,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:29.26,0:04:34.04,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:34.12,0:04:38.83,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:39.61,0:04:40.95,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:41.03,0:04:46.55,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:46.63,0:04:52.16,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:04:52.24,0:04:55.59,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:04:56.37,0:04:58.04,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:04:58.12,0:04:59.96,Default,,0,0,0,,{\blur1.5}¿Una comanda por mesa?
+Dialogue: 0,0:05:00.04,0:05:01.62,Default,,0,0,0,,{\blur1.5}¿Cómo agrego ítems?
+Dialogue: 0,0:05:01.70,0:05:03.36,Default,,0,0,0,,{\blur1.5}¿Qué pasa al cobrar?
+Dialogue: 0,0:05:03.44,0:05:10.35,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:11.13,0:05:12.33,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:12.30,0:05:18.25,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:18.33,0:05:20.21,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:20.29,0:05:22.56,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:23.34,0:05:25.22,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 21.
+Dialogue: 0,0:05:25.30,0:05:29.05,Default,,0,0,0,,{\blur1.5}Recuerde: Mesas, Enviar\Ncomanda, Agregar ítems.
+Dialogue: 0,0:05:29.13,0:05:35.50,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:36.28,0:05:38.01,Default,,0,0,0,,{\blur1.5}Fin del capítulo 21.
+Dialogue: 0,0:05:38.09,0:05:43.18,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Pantalla\NCocina y trabajo en red.

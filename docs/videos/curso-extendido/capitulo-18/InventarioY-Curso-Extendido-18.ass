@@ -11,93 +11,93 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:05.04,Default,,0,0,0,,{\blur1.5}Capítulo 18: Cierres de caja y doble turno.
-Dialogue: 0,0:00:05.12,0:00:14.34,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NCierre por turno, Doble turno, Bloqueo.
-Dialogue: 0,0:00:14.42,0:00:23.65,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:23.73,0:00:28.13,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:28.91,0:00:36.97,Default,,0,0,0,,{\blur1.5}El cierre resume ventas, descuentos,\Ndevoluciones, fondo y movimientos.
-Dialogue: 0,0:00:37.05,0:00:43.39,Default,,0,0,0,,{\blur1.5}Revise el desglose por moneda,\Nagregue notas y confirme.
-Dialogue: 0,0:00:43.47,0:00:51.42,Default,,0,0,0,,{\blur1.5}Al cerrar, el turno queda bloqueado:\Nno admite ventas, devoluciones ni
-Dialogue: 0,0:00:51.50,0:00:55.43,Default,,0,0,0,,{\blur1.5}movimientos de caja de ese período.
-Dialogue: 0,0:00:55.51,0:01:04.03,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:04.11,0:01:05.41,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:06.19,0:01:14.64,Default,,0,0,0,,{\blur1.5}Si el negocio trabaja mañana y tarde,\Nactive el doble turno y defina la hora de
-Dialogue: 0,0:01:14.72,0:01:15.94,Default,,0,0,0,,{\blur1.5}corte.
-Dialogue: 0,0:01:16.02,0:01:24.58,Default,,0,0,0,,{\blur1.5}Las ventas se clasifican automáticamente\Ny puede cerrar cada turno por separado.
-Dialogue: 0,0:01:24.66,0:01:31.60,Default,,0,0,0,,{\blur1.5}Los reportes muestran ambos turnos\Nsin mezclar responsabilidades.
-Dialogue: 0,0:01:31.68,0:01:39.71,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:39.79,0:01:41.00,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:41.78,0:01:43.53,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:43.61,0:01:47.88,Default,,0,0,0,,{\blur1.5}Primero: Cerrar con ventas pendientes.
-Dialogue: 0,0:01:47.96,0:01:51.65,Default,,0,0,0,,{\blur1.5}Segundo: No revisar devoluciones.
-Dialogue: 0,0:01:51.73,0:01:55.31,Default,,0,0,0,,{\blur1.5}Tercero: Olvidar el doble turno.
-Dialogue: 0,0:01:55.39,0:02:04.23,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:04.31,0:02:11.78,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:12.56,0:02:14.51,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:14.59,0:02:18.68,Default,,0,0,0,,{\blur1.5}Primero: Cerrar al final del turno.
-Dialogue: 0,0:02:18.76,0:02:21.66,Default,,0,0,0,,{\blur1.5}Segundo: Revisar totales.
-Dialogue: 0,0:02:21.74,0:02:26.31,Default,,0,0,0,,{\blur1.5}Tercero: Activar doble turno si aplica.
-Dialogue: 0,0:02:26.39,0:02:35.02,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:35.10,0:02:37.52,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:38.30,0:02:39.69,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:39.77,0:02:46.32,Default,,0,0,0,,{\blur1.5}El turno de la mañana se cierra\Npor separado y queda bloqueado.
-Dialogue: 0,0:02:46.40,0:02:53.100,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:02:54.08,0:03:00.41,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:01.19,0:03:04.79,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Cierre por turno.
-Dialogue: 0,0:03:04.87,0:03:13.98,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:14.06,0:03:19.03,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:19.11,0:03:25.70,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:26.48,0:03:29.65,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Doble turno.
-Dialogue: 0,0:03:29.73,0:03:39.04,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:39.12,0:03:48.66,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:48.74,0:03:50.11,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:50.89,0:03:53.47,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Bloqueo.
-Dialogue: 0,0:03:53.55,0:04:00.23,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:00.31,0:04:06.89,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:06.97,0:04:14.09,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:14.87,0:04:18.18,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:18.26,0:04:26.95,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:27.03,0:04:28.36,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:28.44,0:04:37.71,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:37.79,0:04:40.28,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:41.06,0:04:50.52,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NCierre por turno; Doble turno; Bloqueo.
-Dialogue: 0,0:04:50.60,0:04:59.45,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:04:59.53,0:05:06.69,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:07.47,0:05:08.78,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:08.86,0:05:17.66,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NCierre por turno; Doble turno; Bloqueo.
-Dialogue: 0,0:05:17.74,0:05:25.38,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:26.16,0:05:28.05,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:28.13,0:05:35.31,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Cierre por\Nturno; Doble turno; Bloqueo.
-Dialogue: 0,0:05:35.39,0:05:44.66,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:44.74,0:05:46.14,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:46.92,0:05:48.96,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:49.04,0:05:57.82,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:05:57.90,0:06:01.60,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:01.68,0:06:08.81,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:09.59,0:06:11.66,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:11.74,0:06:17.04,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:17.12,0:06:24.45,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:24.53,0:06:33.66,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:33.74,0:06:35.09,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:35.87,0:06:37.21,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:37.29,0:06:45.86,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:45.94,0:06:53.33,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:06:53.41,0:07:00.68,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:01.46,0:07:03.51,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:03.59,0:07:11.92,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:11.100,0:07:20.33,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:20.41,0:07:25.49,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:26.27,0:07:28.81,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:28.89,0:07:31.56,Default,,0,0,0,,{\blur1.5}¿Qué queda bloqueado?
-Dialogue: 0,0:07:31.64,0:07:34.84,Default,,0,0,0,,{\blur1.5}¿Cómo activo doble turno?
-Dialogue: 0,0:07:34.92,0:07:36.80,Default,,0,0,0,,{\blur1.5}¿Puedo reabrir?
-Dialogue: 0,0:07:36.88,0:07:47.29,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:48.07,0:07:49.82,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:49.90,0:07:59.18,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:07:59.26,0:08:02.23,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:02.31,0:08:05.88,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:06.66,0:08:09.49,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 18.
-Dialogue: 0,0:08:09.57,0:08:15.45,Default,,0,0,0,,{\blur1.5}Recuerde: Cierre por turno,\NDoble turno, Bloqueo.
-Dialogue: 0,0:08:15.53,0:08:25.06,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:25.84,0:08:28.23,Default,,0,0,0,,{\blur1.5}Fin del capítulo 18.
-Dialogue: 0,0:08:28.31,0:08:34.39,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NListas de precios por rol.
+Dialogue: 0,0:00:00.05,0:00:03.23,Default,,0,0,0,,{\blur1.5}Capítulo 18: Cierres de caja y doble turno.
+Dialogue: 0,0:00:03.31,0:00:09.22,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NCierre por turno, Doble turno, Bloqueo.
+Dialogue: 0,0:00:09.30,0:00:15.21,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:15.29,0:00:18.09,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:18.87,0:00:24.11,Default,,0,0,0,,{\blur1.5}El cierre resume ventas, descuentos,\Ndevoluciones, fondo y movimientos.
+Dialogue: 0,0:00:24.19,0:00:28.32,Default,,0,0,0,,{\blur1.5}Revise el desglose por moneda,\Nagregue notas y confirme.
+Dialogue: 0,0:00:28.40,0:00:33.57,Default,,0,0,0,,{\blur1.5}Al cerrar, el turno queda bloqueado:\Nno admite ventas, devoluciones ni
+Dialogue: 0,0:00:33.65,0:00:36.19,Default,,0,0,0,,{\blur1.5}movimientos de caja de ese período.
+Dialogue: 0,0:00:36.27,0:00:41.82,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:41.90,0:00:43.10,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:43.50,0:00:49.05,Default,,0,0,0,,{\blur1.5}Si el negocio trabaja mañana y tarde,\Nactive el doble turno y defina la hora de
+Dialogue: 0,0:00:49.13,0:00:50.33,Default,,0,0,0,,{\blur1.5}corte.
+Dialogue: 0,0:00:49.98,0:00:55.60,Default,,0,0,0,,{\blur1.5}Las ventas se clasifican automáticamente\Ny puede cerrar cada turno por separado.
+Dialogue: 0,0:00:55.68,0:01:00.22,Default,,0,0,0,,{\blur1.5}Los reportes muestran ambos turnos\Nsin mezclar responsabilidades.
+Dialogue: 0,0:01:00.30,0:01:05.56,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:05.64,0:01:06.84,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:07.20,0:01:08.40,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:08.42,0:01:11.25,Default,,0,0,0,,{\blur1.5}Primero: Cerrar con ventas pendientes.
+Dialogue: 0,0:01:11.33,0:01:13.78,Default,,0,0,0,,{\blur1.5}Segundo: No revisar devoluciones.
+Dialogue: 0,0:01:13.86,0:01:16.23,Default,,0,0,0,,{\blur1.5}Tercero: Olvidar el doble turno.
+Dialogue: 0,0:01:16.31,0:01:22.21,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:22.29,0:01:27.27,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:28.05,0:01:29.29,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:29.37,0:01:32.02,Default,,0,0,0,,{\blur1.5}Primero: Cerrar al final del turno.
+Dialogue: 0,0:01:32.10,0:01:33.97,Default,,0,0,0,,{\blur1.5}Segundo: Revisar totales.
+Dialogue: 0,0:01:34.05,0:01:37.00,Default,,0,0,0,,{\blur1.5}Tercero: Activar doble turno si aplica.
+Dialogue: 0,0:01:37.08,0:01:42.69,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:42.77,0:01:44.32,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:45.10,0:01:46.30,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:46.07,0:01:50.33,Default,,0,0,0,,{\blur1.5}El turno de la mañana se cierra\Npor separado y queda bloqueado.
+Dialogue: 0,0:01:50.41,0:01:55.35,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:01:55.43,0:01:59.55,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:00.33,0:02:02.65,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Cierre por turno.
+Dialogue: 0,0:02:02.73,0:02:08.65,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:08.73,0:02:11.95,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:12.03,0:02:16.29,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:17.07,0:02:19.11,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Doble turno.
+Dialogue: 0,0:02:19.19,0:02:25.22,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:25.30,0:02:31.50,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:31.58,0:02:32.78,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:33.22,0:02:34.92,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Bloqueo.
+Dialogue: 0,0:02:34.100,0:02:39.44,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:39.52,0:02:43.89,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:43.97,0:02:48.70,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:49.48,0:02:51.61,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:51.69,0:02:57.34,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:02:57.42,0:02:58.62,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:02:58.33,0:03:04.35,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:04.43,0:03:06.03,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:06.81,0:03:12.85,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NCierre por turno; Doble turno; Bloqueo.
+Dialogue: 0,0:03:12.93,0:03:18.58,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:18.66,0:03:23.22,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:24.00,0:03:25.20,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:24.91,0:03:30.63,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NCierre por turno; Doble turno; Bloqueo.
+Dialogue: 0,0:03:30.71,0:03:35.68,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:36.46,0:03:37.66,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:37.69,0:03:42.16,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Cierre por\Nturno; Doble turno; Bloqueo.
+Dialogue: 0,0:03:42.24,0:03:48.02,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:48.10,0:03:49.30,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:49.73,0:03:51.02,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:51.10,0:03:56.73,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:03:56.81,0:03:59.17,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:03:59.25,0:04:03.81,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:04.59,0:04:05.93,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:06.01,0:04:09.45,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:09.53,0:04:14.31,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:14.39,0:04:20.35,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:20.43,0:04:21.63,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:22.07,0:04:23.27,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:22.100,0:04:28.57,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:28.65,0:04:33.45,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:33.53,0:04:38.25,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:39.03,0:04:40.36,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:40.44,0:04:45.93,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:46.01,0:04:51.50,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:04:51.58,0:04:54.92,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:04:55.70,0:04:57.33,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:04:57.41,0:04:59.12,Default,,0,0,0,,{\blur1.5}¿Qué queda bloqueado?
+Dialogue: 0,0:04:59.20,0:05:01.26,Default,,0,0,0,,{\blur1.5}¿Cómo activo doble turno?
+Dialogue: 0,0:05:01.34,0:05:02.54,Default,,0,0,0,,{\blur1.5}¿Puedo reabrir?
+Dialogue: 0,0:05:02.62,0:05:09.37,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:10.15,0:05:11.35,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:11.35,0:05:17.39,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:17.47,0:05:19.38,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:19.46,0:05:21.77,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:22.55,0:05:24.38,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 18.
+Dialogue: 0,0:05:24.46,0:05:28.28,Default,,0,0,0,,{\blur1.5}Recuerde: Cierre por turno,\NDoble turno, Bloqueo.
+Dialogue: 0,0:05:28.36,0:05:34.56,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:35.34,0:05:36.92,Default,,0,0,0,,{\blur1.5}Fin del capítulo 18.
+Dialogue: 0,0:05:36.100,0:05:41.07,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NListas de precios por rol.

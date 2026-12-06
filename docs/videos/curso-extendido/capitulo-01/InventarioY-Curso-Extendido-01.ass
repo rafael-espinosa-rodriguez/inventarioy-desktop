@@ -11,100 +11,100 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:05.13,Default,,0,0,0,,{\blur1.5}Capítulo 1: Instalación,\Nentrega y primer arranque.
-Dialogue: 0,0:00:05.21,0:00:12.63,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Requisitos y entrega, Instalación,
-Dialogue: 0,0:00:12.71,0:00:14.04,Default,,0,0,0,,{\blur1.5}Primer inicio.
-Dialogue: 0,0:00:14.12,0:00:22.04,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:22.12,0:00:25.89,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:26.67,0:00:34.31,Default,,0,0,0,,{\blur1.5}Antes de instalar revise la carpeta de\Nentrega: instalador, manual y plantilla
-Dialogue: 0,0:00:34.39,0:00:35.59,Default,,0,0,0,,{\blur1.5}de licencia.
-Dialogue: 0,0:00:35.58,0:00:42.82,Default,,0,0,0,,{\blur1.5}InventarioY funciona en Windows 10 u\N11 de 64 bits y no necesita internet.
-Dialogue: 0,0:00:42.90,0:00:50.44,Default,,0,0,0,,{\blur1.5}Abra el instalador, acepte el aviso de\NWindows si aparece y elija la carpeta.
-Dialogue: 0,0:00:50.52,0:00:55.99,Default,,0,0,0,,{\blur1.5}Al terminar, abra la aplicación\Ndesde el acceso directo.
-Dialogue: 0,0:00:56.07,0:01:03.41,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:03.49,0:01:04.69,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:05.38,0:01:10.56,Default,,0,0,0,,{\blur1.5}En el primer arranque verá\Nla pantalla de configuración.
-Dialogue: 0,0:01:10.64,0:01:17.52,Default,,0,0,0,,{\blur1.5}Escriba el nombre del negocio, cree\Nun PIN de cuatro dígitos y confírmelo.
-Dialogue: 0,0:01:17.60,0:01:20.53,Default,,0,0,0,,{\blur1.5}Ese PIN será la llave del dueño.
-Dialogue: 0,0:01:20.61,0:01:27.96,Default,,0,0,0,,{\blur1.5}Después active la licencia con la clave\Ndel vendedor: si es válida, el aviso de
-Dialogue: 0,0:01:28.04,0:01:34.08,Default,,0,0,0,,{\blur1.5}prueba desaparece y la app queda\Nhabilitada para guardar cambios.
-Dialogue: 0,0:01:34.16,0:01:41.13,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:41.21,0:01:42.41,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:43.04,0:01:44.54,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:44.62,0:01:52.02,Default,,0,0,0,,{\blur1.5}Primero: Instalar sin revisar la carpeta\Nde entrega y perder la plantilla de
-Dialogue: 0,0:01:52.10,0:01:53.30,Default,,0,0,0,,{\blur1.5}licencia.
-Dialogue: 0,0:01:53.29,0:01:57.15,Default,,0,0,0,,{\blur1.5}Segundo: Usar un PIN fácil o compartido.
-Dialogue: 0,0:01:57.23,0:02:03.16,Default,,0,0,0,,{\blur1.5}Tercero: No activar la licencia\Nantes de cargar datos reales.
-Dialogue: 0,0:02:03.24,0:02:10.84,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:10.92,0:02:17.35,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:18.13,0:02:19.84,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:19.92,0:02:26.06,Default,,0,0,0,,{\blur1.5}Primero: Guardar instalador,\Nmanual y clave en dos lugares.
-Dialogue: 0,0:02:26.14,0:02:30.90,Default,,0,0,0,,{\blur1.5}Segundo: Anotar el PIN\Ny el código de negocio.
-Dialogue: 0,0:02:30.98,0:02:36.17,Default,,0,0,0,,{\blur1.5}Tercero: Hacer el primer\Nrespaldo antes de vender.
-Dialogue: 0,0:02:36.25,0:02:43.87,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:43.95,0:02:46.08,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:46.86,0:02:48.14,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:48.22,0:02:55.79,Default,,0,0,0,,{\blur1.5}Paladar La Cubana instala la app en la\NPC de caja, activa la licencia y crea un
-Dialogue: 0,0:02:55.87,0:03:00.93,Default,,0,0,0,,{\blur1.5}respaldo inicial antes de\Nimportar sus 300 productos.
-Dialogue: 0,0:03:01.01,0:03:08.01,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:03:08.09,0:03:13.92,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:14.70,0:03:18.28,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Requisitos y entrega.
-Dialogue: 0,0:03:18.36,0:03:26.43,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:26.51,0:03:30.91,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:30.99,0:03:36.81,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:37.59,0:03:40.35,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Instalación.
-Dialogue: 0,0:03:40.43,0:03:48.54,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:48.62,0:03:56.94,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:57.02,0:03:58.22,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:03:58.98,0:04:01.92,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Primer inicio.
-Dialogue: 0,0:04:01.100,0:04:08.04,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:08.12,0:04:14.06,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:14.14,0:04:20.59,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:21.37,0:04:24.25,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:24.33,0:04:31.93,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:32.01,0:04:33.21,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:33.24,0:04:41.34,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:41.42,0:04:43.59,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:44.37,0:04:51.93,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NRequisitos y entrega; Instalación;
-Dialogue: 0,0:04:52.01,0:04:53.37,Default,,0,0,0,,{\blur1.5}Primer inicio.
-Dialogue: 0,0:04:53.45,0:05:01.01,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:05:01.09,0:05:07.19,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:07.97,0:05:09.17,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:09.11,0:05:16.52,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NRequisitos y entrega; Instalación; Primer
-Dialogue: 0,0:05:16.60,0:05:17.80,Default,,0,0,0,,{\blur1.5}inicio.
-Dialogue: 0,0:05:17.74,0:05:24.01,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:24.79,0:05:26.39,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:26.47,0:05:33.60,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Requisitos y\Nentrega; Instalación; Primer inicio.
-Dialogue: 0,0:05:33.68,0:05:41.54,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:41.62,0:05:42.82,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:05:43.58,0:05:45.40,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:05:45.48,0:05:53.31,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:05:53.39,0:05:56.69,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:05:56.77,0:06:03.12,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:03.90,0:06:05.71,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:05.79,0:06:10.41,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:10.49,0:06:16.90,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:16.98,0:06:24.96,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:25.04,0:06:26.24,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:26.99,0:06:28.19,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:28.25,0:06:35.85,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:06:35.93,0:06:42.47,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:06:42.55,0:06:48.99,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:06:49.77,0:06:51.59,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:06:51.67,0:06:59.09,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:06:59.17,0:07:06.59,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:06.67,0:07:11.19,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:11.97,0:07:14.09,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:14.17,0:07:17.95,Default,,0,0,0,,{\blur1.5}¿Qué pasa si no activo la licencia?
-Dialogue: 0,0:07:18.03,0:07:21.15,Default,,0,0,0,,{\blur1.5}¿Puedo instalar sin internet?
-Dialogue: 0,0:07:21.23,0:07:23.69,Default,,0,0,0,,{\blur1.5}¿Dónde guardo la clave?
-Dialogue: 0,0:07:23.77,0:07:32.51,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:07:33.29,0:07:34.81,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:07:34.89,0:07:42.98,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:07:43.06,0:07:45.63,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:07:45.71,0:07:48.81,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:07:49.59,0:07:51.83,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 1.
-Dialogue: 0,0:07:51.91,0:07:57.77,Default,,0,0,0,,{\blur1.5}Recuerde: Requisitos y entrega,\NInstalación, Primer inicio.
-Dialogue: 0,0:07:57.85,0:08:05.72,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:06.50,0:08:08.43,Default,,0,0,0,,{\blur1.5}Fin del capítulo 1.
-Dialogue: 0,0:08:08.51,0:08:14.55,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NConfiguración inicial del negocio.
+Dialogue: 0,0:00:00.05,0:00:03.73,Default,,0,0,0,,{\blur1.5}Capítulo 1: Instalación,\Nentrega y primer arranque.
+Dialogue: 0,0:00:03.81,0:00:09.19,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Requisitos y entrega, Instalación,
+Dialogue: 0,0:00:09.27,0:00:10.47,Default,,0,0,0,,{\blur1.5}Primer inicio.
+Dialogue: 0,0:00:10.30,0:00:16.05,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:16.13,0:00:18.85,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:19.63,0:00:25.42,Default,,0,0,0,,{\blur1.5}Antes de instalar revise la carpeta de\Nentrega: instalador, manual y plantilla
+Dialogue: 0,0:00:25.50,0:00:26.70,Default,,0,0,0,,{\blur1.5}de licencia.
+Dialogue: 0,0:00:26.40,0:00:31.88,Default,,0,0,0,,{\blur1.5}InventarioY funciona en Windows 10 u\N11 de 64 bits y no necesita internet.
+Dialogue: 0,0:00:31.96,0:00:37.67,Default,,0,0,0,,{\blur1.5}Abra el instalador, acepte el aviso de\NWindows si aparece y elija la carpeta.
+Dialogue: 0,0:00:37.75,0:00:41.88,Default,,0,0,0,,{\blur1.5}Al terminar, abra la aplicación\Ndesde el acceso directo.
+Dialogue: 0,0:00:41.96,0:00:47.52,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:47.60,0:00:48.80,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:49.20,0:00:52.98,Default,,0,0,0,,{\blur1.5}En el primer arranque verá\Nla pantalla de configuración.
+Dialogue: 0,0:00:53.06,0:00:58.09,Default,,0,0,0,,{\blur1.5}Escriba el nombre del negocio, cree\Nun PIN de cuatro dígitos y confírmelo.
+Dialogue: 0,0:00:58.17,0:01:00.29,Default,,0,0,0,,{\blur1.5}Ese PIN será la llave del dueño.
+Dialogue: 0,0:01:00.37,0:01:05.74,Default,,0,0,0,,{\blur1.5}Después active la licencia con la clave\Ndel vendedor: si es válida, el aviso de
+Dialogue: 0,0:01:05.82,0:01:10.22,Default,,0,0,0,,{\blur1.5}prueba desaparece y la app queda\Nhabilitada para guardar cambios.
+Dialogue: 0,0:01:10.30,0:01:15.39,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:15.47,0:01:16.67,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:16.100,0:01:18.20,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:18.17,0:01:23.63,Default,,0,0,0,,{\blur1.5}Primero: Instalar sin revisar la carpeta\Nde entrega y perder la plantilla de
+Dialogue: 0,0:01:23.71,0:01:24.91,Default,,0,0,0,,{\blur1.5}licencia.
+Dialogue: 0,0:01:24.59,0:01:27.43,Default,,0,0,0,,{\blur1.5}Segundo: Usar un PIN fácil o compartido.
+Dialogue: 0,0:01:27.51,0:01:31.88,Default,,0,0,0,,{\blur1.5}Tercero: No activar la licencia\Nantes de cargar datos reales.
+Dialogue: 0,0:01:31.96,0:01:37.57,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:37.65,0:01:42.39,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:43.17,0:01:44.42,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:44.50,0:01:49.02,Default,,0,0,0,,{\blur1.5}Primero: Guardar instalador,\Nmanual y clave en dos lugares.
+Dialogue: 0,0:01:49.10,0:01:52.61,Default,,0,0,0,,{\blur1.5}Segundo: Anotar el PIN\Ny el código de negocio.
+Dialogue: 0,0:01:52.69,0:01:56.52,Default,,0,0,0,,{\blur1.5}Tercero: Hacer el primer\Nrespaldo antes de vender.
+Dialogue: 0,0:01:56.60,0:02:02.22,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:02:02.30,0:02:03.86,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:02:04.64,0:02:05.84,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:02:05.64,0:02:11.24,Default,,0,0,0,,{\blur1.5}Paladar La Cubana instala la app en la\NPC de caja, activa la licencia y crea un
+Dialogue: 0,0:02:11.32,0:02:15.06,Default,,0,0,0,,{\blur1.5}respaldo inicial antes de\Nimportar sus 300 productos.
+Dialogue: 0,0:02:15.14,0:02:20.31,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:02:20.39,0:02:24.69,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:25.47,0:02:28.04,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Requisitos y entrega.
+Dialogue: 0,0:02:28.12,0:02:33.93,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:34.01,0:02:37.16,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:37.24,0:02:41.43,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:42.21,0:02:44.22,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Instalación.
+Dialogue: 0,0:02:44.30,0:02:50.27,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:50.35,0:02:56.47,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:56.55,0:02:57.75,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:58.18,0:03:00.33,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Primer inicio.
+Dialogue: 0,0:03:00.41,0:03:04.87,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:03:04.95,0:03:09.32,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:03:09.40,0:03:14.15,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:03:14.93,0:03:17.08,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:03:17.16,0:03:22.83,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:03:22.91,0:03:24.11,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:03:23.83,0:03:29.88,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:29.96,0:03:31.57,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:32.35,0:03:37.82,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NRequisitos y entrega; Instalación;
+Dialogue: 0,0:03:37.90,0:03:39.10,Default,,0,0,0,,{\blur1.5}Primer inicio.
+Dialogue: 0,0:03:38.95,0:03:44.43,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:44.51,0:03:48.93,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:49.71,0:03:50.91,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:50.55,0:03:55.97,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NRequisitos y entrega; Instalación; Primer
+Dialogue: 0,0:03:56.05,0:03:57.25,Default,,0,0,0,,{\blur1.5}inicio.
+Dialogue: 0,0:03:56.88,0:04:01.47,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:04:02.25,0:04:03.45,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:04:03.48,0:04:08.71,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Requisitos y\Nentrega; Instalación; Primer inicio.
+Dialogue: 0,0:04:08.79,0:04:14.57,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:04:14.65,0:04:15.85,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:04:16.27,0:04:17.59,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:04:17.67,0:04:23.41,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:04:23.49,0:04:25.90,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:04:25.98,0:04:30.64,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:31.42,0:04:32.74,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:32.82,0:04:36.25,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:36.33,0:04:41.09,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:41.17,0:04:47.10,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:47.18,0:04:48.38,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:48.82,0:04:50.02,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:49.77,0:04:55.47,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:55.55,0:05:00.45,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:05:00.53,0:05:05.36,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:05:06.14,0:05:07.45,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:05:07.53,0:05:12.95,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:05:13.03,0:05:18.44,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:05:18.52,0:05:21.81,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:05:22.59,0:05:24.16,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:05:24.24,0:05:27.05,Default,,0,0,0,,{\blur1.5}¿Qué pasa si no activo la licencia?
+Dialogue: 0,0:05:27.13,0:05:29.44,Default,,0,0,0,,{\blur1.5}¿Puedo instalar sin internet?
+Dialogue: 0,0:05:29.52,0:05:31.34,Default,,0,0,0,,{\blur1.5}¿Dónde guardo la clave?
+Dialogue: 0,0:05:31.42,0:05:37.94,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:38.72,0:05:39.92,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:39.91,0:05:45.95,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:46.03,0:05:47.94,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:48.02,0:05:50.32,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:51.10,0:05:52.72,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 1.
+Dialogue: 0,0:05:52.80,0:05:57.09,Default,,0,0,0,,{\blur1.5}Recuerde: Requisitos y entrega,\NInstalación, Primer inicio.
+Dialogue: 0,0:05:57.17,0:06:02.94,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:06:03.72,0:06:05.18,Default,,0,0,0,,{\blur1.5}Fin del capítulo 1.
+Dialogue: 0,0:06:05.26,0:06:09.90,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NConfiguración inicial del negocio.

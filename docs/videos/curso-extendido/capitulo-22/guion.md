@@ -1,6 +1,6 @@
 # Capítulo 22 — Pantalla Cocina y trabajo en red
 
-**Duración:** 8:32
+**Duración:** 5:42
 **Video:** `InventarioY-Curso-Extendido-22.mp4`
 **Miniatura:** `thumbnail.jpg`
 

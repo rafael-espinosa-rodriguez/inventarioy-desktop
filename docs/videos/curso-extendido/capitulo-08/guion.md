@@ -1,6 +1,6 @@
 # Capítulo 8 — Movimientos: entradas, salidas y ajustes
 
-**Duración:** 8:53
+**Duración:** 5:52
 **Video:** `InventarioY-Curso-Extendido-08.mp4`
 **Miniatura:** `thumbnail.jpg`
 

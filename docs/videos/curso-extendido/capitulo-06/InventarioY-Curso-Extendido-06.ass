@@ -11,100 +11,100 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:06.10,Default,,0,0,0,,{\blur1.5}Capítulo 6: Inventario:\Nproductos y materias primas.
-Dialogue: 0,0:00:06.18,0:00:14.95,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Producto individual, Materia prima,
-Dialogue: 0,0:00:15.03,0:00:17.07,Default,,0,0,0,,{\blur1.5}Unidades y costos.
-Dialogue: 0,0:00:17.15,0:00:26.39,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:26.47,0:00:30.87,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:31.65,0:00:38.02,Default,,0,0,0,,{\blur1.5}En Inventario cree productos\Nindividuales o materias primas.
-Dialogue: 0,0:00:38.10,0:00:45.98,Default,,0,0,0,,{\blur1.5}Complete nombre, categoría, unidad,\Ncosto, precio, stock mínimo y cantidad
-Dialogue: 0,0:00:46.06,0:00:47.27,Default,,0,0,0,,{\blur1.5}inicial.
-Dialogue: 0,0:00:47.35,0:00:55.55,Default,,0,0,0,,{\blur1.5}Marque individual si se vende directo,\No déjelo como ingrediente si se usa en
-Dialogue: 0,0:00:55.63,0:00:56.84,Default,,0,0,0,,{\blur1.5}recetas.
-Dialogue: 0,0:00:56.92,0:01:04.05,Default,,0,0,0,,{\blur1.5}El SKU, código de barras y foto\Nfacilitan la búsqueda y el escaneo.
-Dialogue: 0,0:01:04.13,0:01:12.12,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:12.20,0:01:13.41,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:14.19,0:01:22.25,Default,,0,0,0,,{\blur1.5}Revise las unidades: no es lo mismo\Nvender unidades que kilogramos, litros o
-Dialogue: 0,0:01:22.33,0:01:23.53,Default,,0,0,0,,{\blur1.5}libras.
-Dialogue: 0,0:01:23.61,0:01:28.67,Default,,0,0,0,,{\blur1.5}Use coma para decimales\Ny no separador de miles.
-Dialogue: 0,0:01:28.75,0:01:36.70,Default,,0,0,0,,{\blur1.5}Clasifique correctamente consumo directo\Ny gasto variable: esos indicadores
-Dialogue: 0,0:01:36.78,0:01:42.38,Default,,0,0,0,,{\blur1.5}alimentan Consumo, Análisis\Ny los reportes de costos.
-Dialogue: 0,0:01:42.46,0:01:50.41,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:50.49,0:01:51.70,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:52.48,0:01:54.21,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:54.29,0:01:59.76,Default,,0,0,0,,{\blur1.5}Primero: Crear un producto\Ncon unidad incorrecta.
-Dialogue: 0,0:01:59.84,0:02:05.99,Default,,0,0,0,,{\blur1.5}Segundo: Mezclar materia\Nprima con producto individual.
-Dialogue: 0,0:02:06.07,0:02:10.64,Default,,0,0,0,,{\blur1.5}Tercero: Poner precio menor que el costo.
-Dialogue: 0,0:02:10.72,0:02:19.48,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:19.56,0:02:26.96,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:27.74,0:02:29.68,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:29.76,0:02:35.14,Default,,0,0,0,,{\blur1.5}Primero: Definir unidad\Nantes de cargar stock.
-Dialogue: 0,0:02:35.22,0:02:40.95,Default,,0,0,0,,{\blur1.5}Segundo: Marcar consumo\Ndirecto y gasto variable.
-Dialogue: 0,0:02:41.03,0:02:44.87,Default,,0,0,0,,{\blur1.5}Tercero: Revisar margen al crear.
-Dialogue: 0,0:02:44.95,0:02:53.54,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:53.62,0:02:56.03,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:56.81,0:02:58.37,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:58.45,0:03:07.50,Default,,0,0,0,,{\blur1.5}Se crea el arroz como materia prima en\Nunidades, con costo, ROP y precio, y se
-Dialogue: 0,0:03:07.58,0:03:10.07,Default,,0,0,0,,{\blur1.5}usa luego en el combo.
-Dialogue: 0,0:03:10.15,0:03:18.62,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:03:18.70,0:03:25.76,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:26.54,0:03:30.59,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Producto individual.
-Dialogue: 0,0:03:30.67,0:03:40.05,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:40.13,0:03:45.25,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:45.33,0:03:52.10,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:52.88,0:03:56.28,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Materia prima.
-Dialogue: 0,0:03:56.36,0:04:05.62,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:04:05.70,0:04:15.21,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:04:15.29,0:04:16.65,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:04:17.43,0:04:21.31,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Unidades y costos.
-Dialogue: 0,0:04:21.39,0:04:28.40,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:28.48,0:04:35.38,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:35.46,0:04:42.93,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:43.71,0:04:47.06,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:47.14,0:04:55.91,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:55.99,0:04:57.33,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:57.41,0:05:06.77,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:05:06.85,0:05:09.37,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:05:10.15,0:05:19.20,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NProducto individual; Materia prima;
-Dialogue: 0,0:05:19.28,0:05:21.39,Default,,0,0,0,,{\blur1.5}Unidades y costos.
-Dialogue: 0,0:05:21.47,0:05:30.41,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:05:30.49,0:05:37.72,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:38.50,0:05:39.84,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:39.92,0:05:48.48,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NProducto individual; Materia prima;
-Dialogue: 0,0:05:48.56,0:05:50.62,Default,,0,0,0,,{\blur1.5}Unidades y costos.
-Dialogue: 0,0:05:50.70,0:05:58.55,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:59.33,0:06:01.26,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:06:01.34,0:06:10.53,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Producto individual;\NMateria prima; Unidades y costos.
-Dialogue: 0,0:06:10.61,0:06:20.05,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:06:20.13,0:06:21.55,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:06:22.33,0:06:24.43,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:06:24.51,0:06:33.50,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:06:33.58,0:06:37.37,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:37.45,0:06:44.75,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:45.53,0:06:47.62,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:47.70,0:06:53.04,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:53.12,0:07:00.50,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:07:00.58,0:07:09.77,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:07:09.85,0:07:11.21,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:07:11.99,0:07:13.32,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:07:13.40,0:07:21.91,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:07:21.99,0:07:29.33,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:07:29.41,0:07:36.62,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:37.40,0:07:39.43,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:39.51,0:07:47.72,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:47.80,0:07:56.01,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:56.09,0:08:01.10,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:08:01.88,0:08:04.27,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:08:04.35,0:08:06.100,Default,,0,0,0,,{\blur1.5}¿Cuándo es individual?
-Dialogue: 0,0:08:07.08,0:08:10.71,Default,,0,0,0,,{\blur1.5}¿Qué unidad uso para líquidos?
-Dialogue: 0,0:08:10.79,0:08:14.80,Default,,0,0,0,,{\blur1.5}¿Puedo cambiar la unidad después?
-Dialogue: 0,0:08:14.88,0:08:24.70,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:08:25.48,0:08:27.22,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:08:27.30,0:08:36.59,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:08:36.67,0:08:39.63,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:39.71,0:08:43.28,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:44.06,0:08:46.83,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 6.
-Dialogue: 0,0:08:46.91,0:08:54.76,Default,,0,0,0,,{\blur1.5}Recuerde: Producto individual,\NMateria prima, Unidades y costos.
-Dialogue: 0,0:08:54.84,0:09:04.55,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:09:05.33,0:09:07.52,Default,,0,0,0,,{\blur1.5}Fin del capítulo 6.
-Dialogue: 0,0:09:07.60,0:09:14.21,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NImportar inventario desde Excel.
+Dialogue: 0,0:00:00.05,0:00:03.93,Default,,0,0,0,,{\blur1.5}Capítulo 6: Inventario:\Nproductos y materias primas.
+Dialogue: 0,0:00:04.01,0:00:09.65,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar\Nen Producto individual, Materia prima,
+Dialogue: 0,0:00:09.73,0:00:11.02,Default,,0,0,0,,{\blur1.5}Unidades y costos.
+Dialogue: 0,0:00:11.10,0:00:17.04,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:17.12,0:00:19.93,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:20.71,0:00:24.85,Default,,0,0,0,,{\blur1.5}En Inventario cree productos\Nindividuales o materias primas.
+Dialogue: 0,0:00:24.93,0:00:30.06,Default,,0,0,0,,{\blur1.5}Complete nombre, categoría, unidad,\Ncosto, precio, stock mínimo y cantidad
+Dialogue: 0,0:00:30.14,0:00:31.34,Default,,0,0,0,,{\blur1.5}inicial.
+Dialogue: 0,0:00:30.98,0:00:36.32,Default,,0,0,0,,{\blur1.5}Marque individual si se vende directo,\No déjelo como ingrediente si se usa en
+Dialogue: 0,0:00:36.40,0:00:37.60,Default,,0,0,0,,{\blur1.5}recetas.
+Dialogue: 0,0:00:37.24,0:00:41.87,Default,,0,0,0,,{\blur1.5}El SKU, código de barras y foto\Nfacilitan la búsqueda y el escaneo.
+Dialogue: 0,0:00:41.95,0:00:47.15,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:47.23,0:00:48.43,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:48.77,0:00:54.02,Default,,0,0,0,,{\blur1.5}Revise las unidades: no es lo mismo\Nvender unidades que kilogramos, litros o
+Dialogue: 0,0:00:54.10,0:00:55.30,Default,,0,0,0,,{\blur1.5}libras.
+Dialogue: 0,0:00:54.94,0:00:58.23,Default,,0,0,0,,{\blur1.5}Use coma para decimales\Ny no separador de miles.
+Dialogue: 0,0:00:58.31,0:01:03.49,Default,,0,0,0,,{\blur1.5}Clasifique correctamente consumo directo\Ny gasto variable: esos indicadores
+Dialogue: 0,0:01:03.57,0:01:07.20,Default,,0,0,0,,{\blur1.5}alimentan Consumo, Análisis\Ny los reportes de costos.
+Dialogue: 0,0:01:07.28,0:01:12.46,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:12.54,0:01:13.74,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:14.08,0:01:15.28,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:15.26,0:01:18.78,Default,,0,0,0,,{\blur1.5}Primero: Crear un producto\Ncon unidad incorrecta.
+Dialogue: 0,0:01:18.86,0:01:22.82,Default,,0,0,0,,{\blur1.5}Segundo: Mezclar materia\Nprima con producto individual.
+Dialogue: 0,0:01:22.90,0:01:25.83,Default,,0,0,0,,{\blur1.5}Tercero: Poner precio menor que el costo.
+Dialogue: 0,0:01:25.91,0:01:31.56,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:31.64,0:01:36.41,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:37.19,0:01:38.42,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:38.50,0:01:41.98,Default,,0,0,0,,{\blur1.5}Primero: Definir unidad\Nantes de cargar stock.
+Dialogue: 0,0:01:42.06,0:01:45.77,Default,,0,0,0,,{\blur1.5}Segundo: Marcar consumo\Ndirecto y gasto variable.
+Dialogue: 0,0:01:45.85,0:01:48.33,Default,,0,0,0,,{\blur1.5}Tercero: Revisar margen al crear.
+Dialogue: 0,0:01:48.41,0:01:53.97,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:54.05,0:01:55.60,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:56.38,0:01:57.58,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:57.44,0:02:03.27,Default,,0,0,0,,{\blur1.5}Se crea el arroz como materia prima en\Nunidades, con costo, ROP y precio, y se
+Dialogue: 0,0:02:03.35,0:02:04.94,Default,,0,0,0,,{\blur1.5}usa luego en el combo.
+Dialogue: 0,0:02:05.02,0:02:10.48,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:02:10.56,0:02:15.10,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:15.88,0:02:18.45,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Producto individual.
+Dialogue: 0,0:02:18.53,0:02:24.49,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:24.57,0:02:27.82,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:27.90,0:02:32.20,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:32.98,0:02:35.15,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Materia prima.
+Dialogue: 0,0:02:35.23,0:02:41.19,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:41.27,0:02:47.39,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:47.47,0:02:48.67,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:49.10,0:02:51.61,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Unidades y costos.
+Dialogue: 0,0:02:51.69,0:02:56.26,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:56.34,0:03:00.84,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:03:00.92,0:03:05.79,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:03:06.57,0:03:08.68,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:03:08.76,0:03:14.33,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:03:14.41,0:03:15.61,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:03:15.31,0:03:21.26,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:21.34,0:03:22.92,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:23.70,0:03:29.48,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NProducto individual; Materia prima;
+Dialogue: 0,0:03:29.56,0:03:30.89,Default,,0,0,0,,{\blur1.5}Unidades y costos.
+Dialogue: 0,0:03:30.97,0:03:36.68,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:36.76,0:03:41.37,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:42.15,0:03:43.35,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:43.08,0:03:48.62,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NProducto individual; Materia prima;
+Dialogue: 0,0:03:48.70,0:03:50.00,Default,,0,0,0,,{\blur1.5}Unidades y costos.
+Dialogue: 0,0:03:50.08,0:03:55.16,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:55.94,0:03:57.19,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:57.27,0:04:03.31,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Producto individual;\NMateria prima; Unidades y costos.
+Dialogue: 0,0:04:03.39,0:04:09.61,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:04:09.69,0:04:10.89,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:04:11.38,0:04:12.70,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:04:12.78,0:04:18.56,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:04:18.64,0:04:21.06,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:04:21.14,0:04:25.82,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:26.60,0:04:27.93,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:28.01,0:04:31.45,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:31.53,0:04:36.31,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:36.39,0:04:42.35,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:42.43,0:04:43.63,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:44.07,0:04:45.27,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:44.100,0:04:50.58,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:50.66,0:04:55.47,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:55.55,0:05:00.27,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:05:01.05,0:05:02.38,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:05:02.46,0:05:07.96,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:05:08.04,0:05:13.53,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:05:13.61,0:05:16.94,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:05:17.72,0:05:19.26,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:05:19.34,0:05:21.04,Default,,0,0,0,,{\blur1.5}¿Cuándo es individual?
+Dialogue: 0,0:05:21.12,0:05:23.47,Default,,0,0,0,,{\blur1.5}¿Qué unidad uso para líquidos?
+Dialogue: 0,0:05:23.55,0:05:26.14,Default,,0,0,0,,{\blur1.5}¿Puedo cambiar la unidad después?
+Dialogue: 0,0:05:26.22,0:05:32.62,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:33.40,0:05:34.60,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:34.59,0:05:40.64,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:40.72,0:05:42.63,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:42.71,0:05:45.01,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:45.79,0:05:47.54,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 6.
+Dialogue: 0,0:05:47.62,0:05:52.62,Default,,0,0,0,,{\blur1.5}Recuerde: Producto individual,\NMateria prima, Unidades y costos.
+Dialogue: 0,0:05:52.70,0:05:58.88,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:59.66,0:06:01.11,Default,,0,0,0,,{\blur1.5}Fin del capítulo 6.
+Dialogue: 0,0:06:01.19,0:06:05.62,Default,,0,0,0,,{\blur1.5}En el próximo capítulo:\NImportar inventario desde Excel.

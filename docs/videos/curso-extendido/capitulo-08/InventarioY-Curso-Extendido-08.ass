@@ -11,99 +11,99 @@ Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.05,0:00:06.22,Default,,0,0,0,,{\blur1.5}Capítulo 8: Movimientos:\Nentradas, salidas y ajustes.
-Dialogue: 0,0:00:06.30,0:00:15.43,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NTipos de movimiento, Mermas y ajustes,
-Dialogue: 0,0:00:15.51,0:00:16.84,Default,,0,0,0,,{\blur1.5}Balance.
-Dialogue: 0,0:00:16.92,0:00:26.16,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
-Dialogue: 0,0:00:26.24,0:00:30.65,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
-Dialogue: 0,0:00:31.43,0:00:39.68,Default,,0,0,0,,{\blur1.5}Cada entrada, salida, merma o ajuste\Nqueda registrado con fecha, usuario y
-Dialogue: 0,0:00:39.76,0:00:41.03,Default,,0,0,0,,{\blur1.5}motivo.
-Dialogue: 0,0:00:41.11,0:00:48.68,Default,,0,0,0,,{\blur1.5}La columna Balance muestra el stock\Njusto después de ese movimiento.
-Dialogue: 0,0:00:48.76,0:00:57.45,Default,,0,0,0,,{\blur1.5}Use los filtros por producto, tipo y\Nfecha para auditar; exporte a Excel o PDF
-Dialogue: 0,0:00:57.53,0:01:00.04,Default,,0,0,0,,{\blur1.5}para revisar con calma.
-Dialogue: 0,0:01:00.12,0:01:08.48,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:08.56,0:01:09.83,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:10.61,0:01:16.80,Default,,0,0,0,,{\blur1.5}Una salida a tránsito baja el\Ndisponible y sube el tránsito.
-Dialogue: 0,0:01:16.88,0:01:21.08,Default,,0,0,0,,{\blur1.5}Una merma descuenta sin pasar a tránsito.
-Dialogue: 0,0:01:21.16,0:01:25.15,Default,,0,0,0,,{\blur1.5}Un ajuste corrige diferencias contadas.
-Dialogue: 0,0:01:25.23,0:01:33.29,Default,,0,0,0,,{\blur1.5}No borre movimientos para corregir:\Nregistre el movimiento contrario y deje el
-Dialogue: 0,0:01:33.37,0:01:37.16,Default,,0,0,0,,{\blur1.5}historial completo para la auditoría.
-Dialogue: 0,0:01:37.24,0:01:44.99,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
-Dialogue: 0,0:01:45.07,0:01:46.27,Default,,0,0,0,,{\blur1.5}continuar.
-Dialogue: 0,0:01:47.02,0:01:48.78,Default,,0,0,0,,{\blur1.5}Errores comunes.
-Dialogue: 0,0:01:48.86,0:01:53.60,Default,,0,0,0,,{\blur1.5}Primero: Borrar movimientos para corregir.
-Dialogue: 0,0:01:53.68,0:01:56.59,Default,,0,0,0,,{\blur1.5}Segundo: Merma sin motivo.
-Dialogue: 0,0:01:56.67,0:01:59.69,Default,,0,0,0,,{\blur1.5}Tercero: Ajuste sin contar.
-Dialogue: 0,0:01:59.77,0:02:08.66,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
-Dialogue: 0,0:02:08.74,0:02:16.24,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
-Dialogue: 0,0:02:17.02,0:02:18.99,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
-Dialogue: 0,0:02:19.07,0:02:23.10,Default,,0,0,0,,{\blur1.5}Primero: Registrar motivo siempre.
-Dialogue: 0,0:02:23.18,0:02:26.35,Default,,0,0,0,,{\blur1.5}Segundo: Conciliar balance.
-Dialogue: 0,0:02:26.43,0:02:31.30,Default,,0,0,0,,{\blur1.5}Tercero: Corregir con movimiento inverso.
-Dialogue: 0,0:02:31.38,0:02:40.11,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
-Dialogue: 0,0:02:40.19,0:02:42.64,Default,,0,0,0,,{\blur1.5}corrección posterior.
-Dialogue: 0,0:02:43.42,0:02:44.85,Default,,0,0,0,,{\blur1.5}Caso práctico.
-Dialogue: 0,0:02:44.93,0:02:52.80,Default,,0,0,0,,{\blur1.5}Se detecta faltante de pollo, se cuenta,\Nse registra merma con motivo y se
-Dialogue: 0,0:02:52.88,0:02:54.74,Default,,0,0,0,,{\blur1.5}revisa el balance.
-Dialogue: 0,0:02:54.82,0:03:02.59,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
-Dialogue: 0,0:03:02.67,0:03:09.15,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
-Dialogue: 0,0:03:09.93,0:03:13.91,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Tipos de movimiento.
-Dialogue: 0,0:03:13.99,0:03:23.20,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
-Dialogue: 0,0:03:23.28,0:03:28.31,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
-Dialogue: 0,0:03:28.39,0:03:35.04,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
-Dialogue: 0,0:03:35.82,0:03:39.65,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Mermas y ajustes.
-Dialogue: 0,0:03:39.73,0:03:49.18,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
-Dialogue: 0,0:03:49.26,0:03:58.95,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
-Dialogue: 0,0:03:59.03,0:04:00.42,Default,,0,0,0,,{\blur1.5}lo que hizo.
-Dialogue: 0,0:04:01.20,0:04:03.86,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Balance.
-Dialogue: 0,0:04:03.94,0:04:10.84,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
-Dialogue: 0,0:04:10.92,0:04:17.70,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
-Dialogue: 0,0:04:17.78,0:04:25.13,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
-Dialogue: 0,0:04:25.91,0:04:29.22,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
-Dialogue: 0,0:04:29.30,0:04:38.01,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
-Dialogue: 0,0:04:38.09,0:04:39.41,Default,,0,0,0,,{\blur1.5}aprendió.
-Dialogue: 0,0:04:39.49,0:04:48.78,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
-Dialogue: 0,0:04:48.86,0:04:51.36,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
-Dialogue: 0,0:04:52.14,0:05:01.42,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NTipos de movimiento; Mermas y ajustes;
-Dialogue: 0,0:05:01.50,0:05:02.86,Default,,0,0,0,,{\blur1.5}Balance.
-Dialogue: 0,0:05:02.94,0:05:11.74,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
-Dialogue: 0,0:05:11.82,0:05:18.94,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
-Dialogue: 0,0:05:19.72,0:05:21.03,Default,,0,0,0,,{\blur1.5}Objetivos.
-Dialogue: 0,0:05:21.11,0:05:29.84,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NTipos de movimiento; Mermas y ajustes;
-Dialogue: 0,0:05:29.92,0:05:31.23,Default,,0,0,0,,{\blur1.5}Balance.
-Dialogue: 0,0:05:31.31,0:05:38.99,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
-Dialogue: 0,0:05:39.77,0:05:41.71,Default,,0,0,0,,{\blur1.5}Conceptos clave.
-Dialogue: 0,0:05:41.79,0:05:50.16,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Tipos de\Nmovimiento; Mermas y ajustes; Balance.
-Dialogue: 0,0:05:50.24,0:05:59.74,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
-Dialogue: 0,0:05:59.82,0:06:01.25,Default,,0,0,0,,{\blur1.5}afecta.
-Dialogue: 0,0:06:02.03,0:06:04.09,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
-Dialogue: 0,0:06:04.17,0:06:12.96,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
-Dialogue: 0,0:06:13.04,0:06:16.75,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
-Dialogue: 0,0:06:16.83,0:06:23.97,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
-Dialogue: 0,0:06:24.75,0:06:26.80,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
-Dialogue: 0,0:06:26.88,0:06:32.14,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
-Dialogue: 0,0:06:32.22,0:06:39.48,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
-Dialogue: 0,0:06:39.56,0:06:48.60,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
-Dialogue: 0,0:06:48.68,0:06:50.02,Default,,0,0,0,,{\blur1.5}evidencia.
-Dialogue: 0,0:06:50.80,0:06:52.16,Default,,0,0,0,,{\blur1.5}Integración.
-Dialogue: 0,0:06:52.24,0:07:00.87,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
-Dialogue: 0,0:07:00.95,0:07:08.39,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
-Dialogue: 0,0:07:08.47,0:07:15.80,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
-Dialogue: 0,0:07:16.58,0:07:18.64,Default,,0,0,0,,{\blur1.5}Control de calidad.
-Dialogue: 0,0:07:18.72,0:07:27.08,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
-Dialogue: 0,0:07:27.16,0:07:35.53,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
-Dialogue: 0,0:07:35.61,0:07:40.71,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
-Dialogue: 0,0:07:41.49,0:07:44.03,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
-Dialogue: 0,0:07:44.11,0:07:47.03,Default,,0,0,0,,{\blur1.5}¿Cómo corrijo un error?
-Dialogue: 0,0:07:47.11,0:07:49.13,Default,,0,0,0,,{\blur1.5}¿Qué es balance?
-Dialogue: 0,0:07:49.21,0:07:52.53,Default,,0,0,0,,{\blur1.5}¿La merma pasa a tránsito?
-Dialogue: 0,0:07:52.61,0:08:02.99,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
-Dialogue: 0,0:08:03.77,0:08:05.50,Default,,0,0,0,,{\blur1.5}Práctica final.
-Dialogue: 0,0:08:05.58,0:08:14.80,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
-Dialogue: 0,0:08:14.88,0:08:17.81,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
-Dialogue: 0,0:08:17.89,0:08:21.43,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
-Dialogue: 0,0:08:22.21,0:08:24.96,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 8.
-Dialogue: 0,0:08:25.04,0:08:31.95,Default,,0,0,0,,{\blur1.5}Recuerde: Tipos de movimiento,\NMermas y ajustes, Balance.
-Dialogue: 0,0:08:32.03,0:08:41.64,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
-Dialogue: 0,0:08:42.42,0:08:44.68,Default,,0,0,0,,{\blur1.5}Fin del capítulo 8.
-Dialogue: 0,0:08:44.76,0:08:51.80,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Tránsito\Ny abastecimiento interno.
+Dialogue: 0,0:00:00.05,0:00:03.97,Default,,0,0,0,,{\blur1.5}Capítulo 8: Movimientos:\Nentradas, salidas y ajustes.
+Dialogue: 0,0:00:04.05,0:00:09.85,Default,,0,0,0,,{\blur1.5}En este capítulo vamos a profundizar en\NTipos de movimiento, Mermas y ajustes,
+Dialogue: 0,0:00:09.93,0:00:11.13,Default,,0,0,0,,{\blur1.5}Balance.
+Dialogue: 0,0:00:10.84,0:00:16.72,Default,,0,0,0,,{\blur1.5}No veremos solo dónde están los botones:\Nentenderemos cuándo usar cada función,
+Dialogue: 0,0:00:16.80,0:00:19.58,Default,,0,0,0,,{\blur1.5}qué datos mueve y cómo evitar errores.
+Dialogue: 0,0:00:20.36,0:00:25.66,Default,,0,0,0,,{\blur1.5}Cada entrada, salida, merma o ajuste\Nqueda registrado con fecha, usuario y
+Dialogue: 0,0:00:25.74,0:00:26.94,Default,,0,0,0,,{\blur1.5}motivo.
+Dialogue: 0,0:00:26.61,0:00:31.47,Default,,0,0,0,,{\blur1.5}La columna Balance muestra el stock\Njusto después de ese movimiento.
+Dialogue: 0,0:00:31.55,0:00:37.14,Default,,0,0,0,,{\blur1.5}Use los filtros por producto, tipo y\Nfecha para auditar; exporte a Excel o PDF
+Dialogue: 0,0:00:37.22,0:00:38.81,Default,,0,0,0,,{\blur1.5}para revisar con calma.
+Dialogue: 0,0:00:38.89,0:00:44.26,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:00:44.34,0:00:45.54,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:00:45.92,0:00:49.91,Default,,0,0,0,,{\blur1.5}Una salida a tránsito baja el\Ndisponible y sube el tránsito.
+Dialogue: 0,0:00:49.99,0:00:52.69,Default,,0,0,0,,{\blur1.5}Una merma descuenta sin pasar a tránsito.
+Dialogue: 0,0:00:52.77,0:00:55.34,Default,,0,0,0,,{\blur1.5}Un ajuste corrige diferencias contadas.
+Dialogue: 0,0:00:55.42,0:01:00.63,Default,,0,0,0,,{\blur1.5}No borre movimientos para corregir:\Nregistre el movimiento contrario y deje el
+Dialogue: 0,0:01:00.71,0:01:03.14,Default,,0,0,0,,{\blur1.5}historial completo para la auditoría.
+Dialogue: 0,0:01:03.22,0:01:08.23,Default,,0,0,0,,{\blur1.5}Tómese el tiempo de revisar cada campo\Ny de comprobar el resultado antes de
+Dialogue: 0,0:01:08.31,0:01:09.51,Default,,0,0,0,,{\blur1.5}continuar.
+Dialogue: 0,0:01:09.82,0:01:11.02,Default,,0,0,0,,{\blur1.5}Errores comunes.
+Dialogue: 0,0:01:11.03,0:01:14.12,Default,,0,0,0,,{\blur1.5}Primero: Borrar movimientos para corregir.
+Dialogue: 0,0:01:14.20,0:01:16.09,Default,,0,0,0,,{\blur1.5}Segundo: Merma sin motivo.
+Dialogue: 0,0:01:16.17,0:01:18.13,Default,,0,0,0,,{\blur1.5}Tercero: Ajuste sin contar.
+Dialogue: 0,0:01:18.21,0:01:24.02,Default,,0,0,0,,{\blur1.5}Cualquiera de estos errores afecta el\Ninventario, el dinero o la trazabilidad.
+Dialogue: 0,0:01:24.10,0:01:29.01,Default,,0,0,0,,{\blur1.5}Revise siempre dos veces antes de\Nconfirmar una operación crítica.
+Dialogue: 0,0:01:29.79,0:01:31.08,Default,,0,0,0,,{\blur1.5}Buenas prácticas.
+Dialogue: 0,0:01:31.16,0:01:33.80,Default,,0,0,0,,{\blur1.5}Primero: Registrar motivo siempre.
+Dialogue: 0,0:01:33.88,0:01:35.97,Default,,0,0,0,,{\blur1.5}Segundo: Conciliar balance.
+Dialogue: 0,0:01:36.05,0:01:39.25,Default,,0,0,0,,{\blur1.5}Tercero: Corregir con movimiento inverso.
+Dialogue: 0,0:01:39.33,0:01:45.10,Default,,0,0,0,,{\blur1.5}Aplique estas rutinas en cada turno:\Nla constancia vale más que cualquier
+Dialogue: 0,0:01:45.18,0:01:46.79,Default,,0,0,0,,{\blur1.5}corrección posterior.
+Dialogue: 0,0:01:47.57,0:01:48.77,Default,,0,0,0,,{\blur1.5}Caso práctico.
+Dialogue: 0,0:01:48.55,0:01:53.65,Default,,0,0,0,,{\blur1.5}Se detecta faltante de pollo, se cuenta,\Nse registra merma con motivo y se
+Dialogue: 0,0:01:53.73,0:01:54.93,Default,,0,0,0,,{\blur1.5}revisa el balance.
+Dialogue: 0,0:01:54.99,0:02:00.03,Default,,0,0,0,,{\blur1.5}Observe cómo la decisión correcta deja\Nevidencia, protege el inventario y
+Dialogue: 0,0:02:00.11,0:02:04.30,Default,,0,0,0,,{\blur1.5}permite explicar el resultado\Na cualquier persona del equipo.
+Dialogue: 0,0:02:05.08,0:02:07.59,Default,,0,0,0,,{\blur1.5}Ejercicio uno: Tipos de movimiento.
+Dialogue: 0,0:02:07.67,0:02:13.49,Default,,0,0,0,,{\blur1.5}Abra el módulo correspondiente, realice\Nla tarea con datos de prueba y verifique
+Dialogue: 0,0:02:13.57,0:02:16.74,Default,,0,0,0,,{\blur1.5}el resultado en la pantalla y en el reporte.
+Dialogue: 0,0:02:16.82,0:02:21.02,Default,,0,0,0,,{\blur1.5}Si algo no coincide, no continúe:\Nrevise el paso anterior.
+Dialogue: 0,0:02:21.80,0:02:24.23,Default,,0,0,0,,{\blur1.5}Ejercicio dos: Mermas y ajustes.
+Dialogue: 0,0:02:24.31,0:02:30.36,Default,,0,0,0,,{\blur1.5}Repita la tarea cambiando un dato: una\Nunidad, una fecha, un rol o una moneda.
+Dialogue: 0,0:02:30.44,0:02:36.64,Default,,0,0,0,,{\blur1.5}Compruebe que el sistema valida el cambio\Ny que el historial refleja exactamente
+Dialogue: 0,0:02:36.72,0:02:37.92,Default,,0,0,0,,{\blur1.5}lo que hizo.
+Dialogue: 0,0:02:38.36,0:02:40.08,Default,,0,0,0,,{\blur1.5}Ejercicio tres: Balance.
+Dialogue: 0,0:02:40.16,0:02:44.63,Default,,0,0,0,,{\blur1.5}Practique el flujo completo\Ndesde el inicio hasta el reporte.
+Dialogue: 0,0:02:44.71,0:02:49.11,Default,,0,0,0,,{\blur1.5}Documente el resultado y compare\Ncon la teoría del capítulo.
+Dialogue: 0,0:02:49.19,0:02:53.96,Default,,0,0,0,,{\blur1.5}Esta repetición es lo que convierte\Nel conocimiento en habilidad.
+Dialogue: 0,0:02:54.74,0:02:56.90,Default,,0,0,0,,{\blur1.5}Ejercicio final del capítulo.
+Dialogue: 0,0:02:56.98,0:03:02.67,Default,,0,0,0,,{\blur1.5}Repita el flujo con un caso distinto,\Nverifique los totales y documente qué
+Dialogue: 0,0:03:02.75,0:03:03.95,Default,,0,0,0,,{\blur1.5}aprendió.
+Dialogue: 0,0:03:03.67,0:03:09.75,Default,,0,0,0,,{\blur1.5}Si puede explicar cada paso a un compañero,\Nya domina esta función y puede pasar
+Dialogue: 0,0:03:09.83,0:03:11.44,Default,,0,0,0,,{\blur1.5}al siguiente capítulo.
+Dialogue: 0,0:03:12.22,0:03:18.19,Default,,0,0,0,,{\blur1.5}Antes de continuar, confirme que puede:\NTipos de movimiento; Mermas y ajustes;
+Dialogue: 0,0:03:18.27,0:03:19.47,Default,,0,0,0,,{\blur1.5}Balance.
+Dialogue: 0,0:03:19.20,0:03:24.86,Default,,0,0,0,,{\blur1.5}Si alguna tarea no le sale sin ayuda,\Nrepita el capítulo y los ejercicios.
+Dialogue: 0,0:03:24.94,0:03:29.51,Default,,0,0,0,,{\blur1.5}No avance con dudas: cada\Ncapítulo es la base del siguiente.
+Dialogue: 0,0:03:30.29,0:03:31.49,Default,,0,0,0,,{\blur1.5}Objetivos.
+Dialogue: 0,0:03:31.18,0:03:36.77,Default,,0,0,0,,{\blur1.5}Al terminar este capítulo usted podrá\NTipos de movimiento; Mermas y ajustes;
+Dialogue: 0,0:03:36.85,0:03:38.05,Default,,0,0,0,,{\blur1.5}Balance.
+Dialogue: 0,0:03:37.75,0:03:42.67,Default,,0,0,0,,{\blur1.5}Tome nota de cada objetivo y\Ncompruébelo al final con el checklist.
+Dialogue: 0,0:03:43.45,0:03:44.66,Default,,0,0,0,,{\blur1.5}Conceptos clave.
+Dialogue: 0,0:03:44.74,0:03:50.07,Default,,0,0,0,,{\blur1.5}Repase estas ideas: Tipos de\Nmovimiento; Mermas y ajustes; Balance.
+Dialogue: 0,0:03:50.15,0:03:56.21,Default,,0,0,0,,{\blur1.5}No memorice botones: entienda qué dato\Nentra, qué se guarda y qué reporte se
+Dialogue: 0,0:03:56.29,0:03:57.49,Default,,0,0,0,,{\blur1.5}afecta.
+Dialogue: 0,0:03:57.96,0:03:59.28,Default,,0,0,0,,{\blur1.5}Flujo recomendado.
+Dialogue: 0,0:03:59.36,0:04:05.13,Default,,0,0,0,,{\blur1.5}Primero prepare los datos; después\Nejecute la operación; luego verifique el
+Dialogue: 0,0:04:05.21,0:04:07.63,Default,,0,0,0,,{\blur1.5}resultado; finalmente documente.
+Dialogue: 0,0:04:07.71,0:04:12.38,Default,,0,0,0,,{\blur1.5}Este orden evita duplicados,\Nfaltantes y ventas mal cobradas.
+Dialogue: 0,0:04:13.16,0:04:14.51,Default,,0,0,0,,{\blur1.5}Datos y auditoría.
+Dialogue: 0,0:04:14.59,0:04:18.06,Default,,0,0,0,,{\blur1.5}Cada operación deja\Nfecha, usuario y detalle.
+Dialogue: 0,0:04:18.14,0:04:22.96,Default,,0,0,0,,{\blur1.5}Por eso es importante usar el\Nrol correcto y no compartir PIN.
+Dialogue: 0,0:04:23.04,0:04:29.04,Default,,0,0,0,,{\blur1.5}Si algo sale mal, el historial permite\Nreconstruir lo ocurrido y corregir con
+Dialogue: 0,0:04:29.12,0:04:30.32,Default,,0,0,0,,{\blur1.5}evidencia.
+Dialogue: 0,0:04:30.76,0:04:31.96,Default,,0,0,0,,{\blur1.5}Integración.
+Dialogue: 0,0:04:31.70,0:04:37.33,Default,,0,0,0,,{\blur1.5}Este módulo se relaciona con almacén,\Nventas, caja, reportes y auditoría.
+Dialogue: 0,0:04:37.41,0:04:42.25,Default,,0,0,0,,{\blur1.5}Un dato mal puesto aquí aparece\Ncomo diferencia en otro módulo.
+Dialogue: 0,0:04:42.33,0:04:47.10,Default,,0,0,0,,{\blur1.5}Revise siempre el efecto completo,\Nno solo la pantalla actual.
+Dialogue: 0,0:04:47.88,0:04:49.20,Default,,0,0,0,,{\blur1.5}Control de calidad.
+Dialogue: 0,0:04:49.28,0:04:54.77,Default,,0,0,0,,{\blur1.5}Antes de cerrar el día revise totales,\Nmovimientos, devoluciones y alertas.
+Dialogue: 0,0:04:54.85,0:05:00.33,Default,,0,0,0,,{\blur1.5}Si encuentra una diferencia, investigue\Nel origen y registre la corrección.
+Dialogue: 0,0:05:00.41,0:05:03.74,Default,,0,0,0,,{\blur1.5}Nunca oculte un problema\Nborrando información.
+Dialogue: 0,0:05:04.52,0:05:06.20,Default,,0,0,0,,{\blur1.5}Preguntas de repaso.
+Dialogue: 0,0:05:06.28,0:05:08.21,Default,,0,0,0,,{\blur1.5}¿Cómo corrijo un error?
+Dialogue: 0,0:05:08.29,0:05:09.61,Default,,0,0,0,,{\blur1.5}¿Qué es balance?
+Dialogue: 0,0:05:09.69,0:05:11.89,Default,,0,0,0,,{\blur1.5}¿La merma pasa a tránsito?
+Dialogue: 0,0:05:11.97,0:05:18.91,Default,,0,0,0,,{\blur1.5}Responda cada una en voz alta; si duda,\Nvuelva al ejemplo y repita el ejercicio.
+Dialogue: 0,0:05:19.69,0:05:20.89,Default,,0,0,0,,{\blur1.5}Práctica final.
+Dialogue: 0,0:05:20.87,0:05:26.88,Default,,0,0,0,,{\blur1.5}Repita el flujo completo con datos\Ndistintos, revise el reporte y explique el
+Dialogue: 0,0:05:26.96,0:05:28.86,Default,,0,0,0,,{\blur1.5}resultado a un compañero.
+Dialogue: 0,0:05:28.94,0:05:31.23,Default,,0,0,0,,{\blur1.5}Si puede enseñarlo, lo domina.
+Dialogue: 0,0:05:32.01,0:05:33.79,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 8.
+Dialogue: 0,0:05:33.87,0:05:38.39,Default,,0,0,0,,{\blur1.5}Recuerde: Tipos de movimiento,\NMermas y ajustes, Balance.
+Dialogue: 0,0:05:38.47,0:05:44.77,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio, revise\Nlos reportes y conserve la evidencia.
+Dialogue: 0,0:05:45.55,0:05:46.100,Default,,0,0,0,,{\blur1.5}Fin del capítulo 8.
+Dialogue: 0,0:05:47.08,0:05:51.68,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Tránsito\Ny abastecimiento interno.

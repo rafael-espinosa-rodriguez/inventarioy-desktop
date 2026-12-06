@@ -1,6 +1,6 @@
 # Capítulo 17 — Caja: fondo, retiros, ingresos y propinas
 
-**Duración:** 8:38
+**Duración:** 5:44
 **Video:** `InventarioY-Curso-Extendido-17.mp4`
 **Miniatura:** `thumbnail.jpg`
 

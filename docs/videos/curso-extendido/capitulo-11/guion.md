@@ -1,6 +1,6 @@
 # Capítulo 11 — Consumo y Centro Filtrado
 
-**Duración:** 8:45
+**Duración:** 5:48
 **Video:** `InventarioY-Curso-Extendido-11.mp4`
 **Miniatura:** `thumbnail.jpg`
 

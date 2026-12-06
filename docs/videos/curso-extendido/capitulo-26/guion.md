@@ -1,6 +1,6 @@
 # Capítulo 26 — Reportes PDF y Excel
 
-**Duración:** 8:37
+**Duración:** 5:43
 **Video:** `InventarioY-Curso-Extendido-26.mp4`
 **Miniatura:** `thumbnail.jpg`
 

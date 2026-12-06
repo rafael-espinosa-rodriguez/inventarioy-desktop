@@ -1,6 +1,6 @@
 # Capítulo 7 — Importar inventario desde Excel
 
-**Duración:** 8:46
+**Duración:** 5:50
 **Video:** `InventarioY-Curso-Extendido-07.mp4`
 **Miniatura:** `thumbnail.jpg`
 

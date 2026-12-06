@@ -1,6 +1,6 @@
 # Capítulo 29 — RRHH III: préstamos, liquidaciones y exportes
 
-**Duración:** 8:39
+**Duración:** 5:45
 **Video:** `InventarioY-Curso-Extendido-29.mp4`
 **Miniatura:** `thumbnail.jpg`
 

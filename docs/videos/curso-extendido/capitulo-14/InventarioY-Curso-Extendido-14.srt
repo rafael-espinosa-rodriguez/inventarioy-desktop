@@ -1,425 +1,425 @@
 1
-00:00:00,050 --> 00:00:05,608
+00:00:00,050 --> 00:00:03,596
 Capítulo 14: Tipos de
 venta, delivery y notas.
 
 2
-00:00:05,688 --> 00:00:15,291
+00:00:03,676 --> 00:00:09,823
 En este capítulo vamos a profundizar en
 Salón, domicilio y bar, Delivery, Notas
 
 3
-00:00:15,371 --> 00:00:16,761
+00:00:09,903 --> 00:00:11,103
 y vendedor.
 
 4
-00:00:16,841 --> 00:00:26,444
+00:00:10,849 --> 00:00:16,995
 No veremos solo dónde están los botones:
 entenderemos cuándo usar cada función,
 
 5
-00:00:26,524 --> 00:00:31,101
+00:00:17,075 --> 00:00:19,991
 qué datos mueve y cómo evitar errores.
 
 6
-00:00:31,881 --> 00:00:40,544
+00:00:20,771 --> 00:00:26,353
 El tipo de venta clasifica la operación:
 salón, domicilio, bar o venta rápida.
 
 7
-00:00:40,624 --> 00:00:45,923
+00:00:26,433 --> 00:00:29,838
 Esa clasificación aparece
 en cierres y reportes.
 
 8
-00:00:46,003 --> 00:00:53,881
+00:00:29,918 --> 00:00:34,993
 Seleccione también el vendedor y
 agregue notas cuando la venta necesite
 
 9
-00:00:53,961 --> 00:01:00,382
+00:00:35,073 --> 00:00:39,203
 contexto, como una dirección
 o una indicación del cliente.
 
 10
-00:01:00,462 --> 00:01:08,788
+00:00:39,283 --> 00:00:44,648
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 11
-00:01:08,868 --> 00:01:10,133
+00:00:44,728 --> 00:00:45,928
 continuar.
 
 12
-00:01:10,913 --> 00:01:17,959
+00:00:46,299 --> 00:00:50,969
 Si la venta es en mesa, seleccione
 la mesa antes de agregar productos.
 
 13
-00:01:18,039 --> 00:01:23,661
+00:00:51,049 --> 00:00:54,769
 Para domicilio, registre el
 costo de delivery si aplica.
 
 14
-00:01:23,741 --> 00:01:31,704
+00:00:54,849 --> 00:01:00,130
 Mantener el tipo correcto evita mezclar
 ingresos de salón con delivery o bar en
 
 15
-00:01:31,784 --> 00:01:33,027
+00:01:00,210 --> 00:01:01,410
 los análisis.
 
 16
-00:01:33,107 --> 00:01:40,663
+00:01:01,092 --> 00:01:06,101
 Tómese el tiempo de revisar cada campo
 y de comprobar el resultado antes de
 
 17
-00:01:40,743 --> 00:01:41,943
+00:01:06,181 --> 00:01:07,381
 continuar.
 
 18
-00:01:42,664 --> 00:01:44,437
+00:01:07,695 --> 00:01:08,895
 Errores comunes.
 
 19
-00:01:44,517 --> 00:01:48,605
+00:01:08,931 --> 00:01:11,631
 Primero: Mezclar delivery con salón.
 
 20
-00:01:48,685 --> 00:01:51,846
+00:01:11,711 --> 00:01:13,793
 Segundo: No registrar notas.
 
 21
-00:01:51,926 --> 00:01:55,204
+00:01:13,873 --> 00:01:16,033
 Tercero: No asignar vendedor.
 
 22
-00:01:55,284 --> 00:02:04,234
+00:01:16,113 --> 00:01:22,056
 Cualquiera de estos errores afecta el
 inventario, el dinero o la trazabilidad.
 
 23
-00:02:04,314 --> 00:02:11,875
+00:01:22,136 --> 00:01:27,153
 Revise siempre dos veces antes de
 confirmar una operación crítica.
 
 24
-00:02:12,655 --> 00:02:14,620
+00:01:27,933 --> 00:01:29,205
 Buenas prácticas.
 
 25
-00:02:14,700 --> 00:02:18,229
+00:01:29,285 --> 00:01:31,591
 Primero: Elegir tipo correcto.
 
 26
-00:02:18,309 --> 00:02:21,357
+00:01:31,671 --> 00:01:33,658
 Segundo: Anotar dirección.
 
 27
-00:02:21,437 --> 00:02:25,447
+00:01:33,738 --> 00:01:36,362
 Tercero: Revisar reporte por tipo.
 
 28
-00:02:25,527 --> 00:02:34,229
+00:01:36,442 --> 00:01:42,167
 Aplique estas rutinas en cada turno:
 la constancia vale más que cualquier
 
 29
-00:02:34,309 --> 00:02:36,755
+00:01:42,247 --> 00:01:43,837
 corrección posterior.
 
 30
-00:02:37,535 --> 00:02:38,929
+00:01:44,617 --> 00:01:45,817
 Caso práctico.
 
 31
-00:02:39,009 --> 00:02:46,508
+00:01:45,578 --> 00:01:50,443
 Un pedido a domicilio se registra con
 tipo domicilio, delivery y nota de
 
 32
-00:02:46,588 --> 00:02:47,788
+00:01:50,523 --> 00:01:51,723
 dirección.
 
 33
-00:02:47,851 --> 00:02:55,455
+00:01:51,348 --> 00:01:56,281
 Observe cómo la decisión correcta deja
 evidencia, protege el inventario y
 
 34
-00:02:55,535 --> 00:03:01,876
+00:01:56,361 --> 00:02:00,471
 permite explicar el resultado
 a cualquier persona del equipo.
 
 35
-00:03:02,656 --> 00:03:07,055
+00:02:01,251 --> 00:02:04,084
 Ejercicio uno: Salón, domicilio y bar.
 
 36
-00:03:07,135 --> 00:03:16,484
+00:02:04,164 --> 00:02:10,215
 Abra el módulo correspondiente, realice
 la tarea con datos de prueba y verifique
 
 37
-00:03:16,564 --> 00:03:21,670
+00:02:10,295 --> 00:02:13,588
 el resultado en la pantalla y en el reporte.
 
 38
-00:03:21,750 --> 00:03:28,506
+00:02:13,668 --> 00:02:18,034
 Si algo no coincide, no continúe:
 revise el paso anterior.
 
 39
-00:03:29,286 --> 00:03:32,111
+00:02:18,814 --> 00:02:20,630
 Ejercicio dos: Delivery.
 
 40
-00:03:32,191 --> 00:03:41,552
+00:02:20,710 --> 00:02:26,794
 Repita la tarea cambiando un dato: una
 unidad, una fecha, un rol o una moneda.
 
 41
-00:03:41,632 --> 00:03:51,234
+00:02:26,874 --> 00:02:33,116
 Compruebe que el sistema valida el cambio
 y que el historial refleja exactamente
 
 42
-00:03:51,314 --> 00:03:52,687
+00:02:33,196 --> 00:02:34,396
 lo que hizo.
 
 43
-00:03:53,467 --> 00:03:57,109
+00:02:34,844 --> 00:02:37,167
 Ejercicio tres: Notas y vendedor.
 
 44
-00:03:57,189 --> 00:04:03,989
+00:02:37,247 --> 00:02:41,609
 Practique el flujo completo
 desde el inicio hasta el reporte.
 
 45
-00:04:04,069 --> 00:04:10,756
+00:02:41,689 --> 00:02:45,978
 Documente el resultado y compare
 con la teoría del capítulo.
 
 46
-00:04:10,836 --> 00:04:18,088
+00:02:46,058 --> 00:02:50,711
 Esta repetición es lo que convierte
 el conocimiento en habilidad.
 
 47
-00:04:18,868 --> 00:04:22,226
+00:02:51,491 --> 00:02:53,614
 Ejercicio final del capítulo.
 
 48
-00:04:22,306 --> 00:04:31,119
+00:02:53,694 --> 00:02:59,312
 Repita el flujo con un caso distinto,
 verifique los totales y documente qué
 
 49
-00:04:31,199 --> 00:04:32,542
+00:02:59,392 --> 00:03:00,592
 aprendió.
 
 50
-00:04:32,622 --> 00:04:42,028
+00:03:00,303 --> 00:03:06,301
 Si puede explicar cada paso a un compañero,
 ya domina esta función y puede pasar
 
 51
-00:04:42,108 --> 00:04:44,637
+00:03:06,381 --> 00:03:07,972
 al siguiente capítulo.
 
 52
-00:04:45,417 --> 00:04:55,309
+00:03:08,752 --> 00:03:15,082
 Antes de continuar, confirme que puede:
 Salón, domicilio y bar; Delivery; Notas
 
 53
-00:04:55,389 --> 00:04:56,824
+00:03:15,162 --> 00:03:16,362
 y vendedor.
 
 54
-00:04:56,904 --> 00:05:06,165
+00:03:16,135 --> 00:03:22,060
 Si alguna tarea no le sale sin ayuda,
 repita el capítulo y los ejercicios.
 
 55
-00:05:06,245 --> 00:05:13,740
+00:03:22,140 --> 00:03:26,928
 No avance con dudas: cada
 capítulo es la base del siguiente.
 
 56
-00:05:14,520 --> 00:05:15,903
+00:03:27,708 --> 00:03:28,908
 Objetivos.
 
 57
-00:05:15,983 --> 00:05:25,536
+00:03:28,647 --> 00:03:34,753
 Al terminar este capítulo usted podrá
 Salón, domicilio y bar; Delivery; Notas y
 
 58
-00:05:25,616 --> 00:05:26,999
+00:03:34,833 --> 00:03:36,033
 vendedor.
 
 59
-00:05:27,079 --> 00:05:35,168
+00:03:35,772 --> 00:03:40,938
 Tome nota de cada objetivo y
 compruébelo al final con el checklist.
 
 60
-00:05:35,948 --> 00:05:38,000
+00:03:41,718 --> 00:03:42,989
 Conceptos clave.
 
 61
-00:05:38,080 --> 00:05:47,461
+00:03:43,069 --> 00:03:48,982
 Repase estas ideas: Salón, domicilio
 y bar; Delivery; Notas y vendedor.
 
 62
-00:05:47,541 --> 00:05:57,587
+00:03:49,062 --> 00:03:55,398
 No memorice botones: entienda qué dato
 entra, qué se guarda y qué reporte se
 
 63
-00:05:57,667 --> 00:05:59,186
+00:03:55,478 --> 00:03:56,678
 afecta.
 
 64
-00:05:59,966 --> 00:06:02,016
+00:03:57,191 --> 00:03:58,500
 Flujo recomendado.
 
 65
-00:06:02,096 --> 00:06:10,889
+00:03:58,580 --> 00:04:04,288
 Primero prepare los datos; después
 ejecute la operación; luego verifique el
 
 66
-00:06:10,969 --> 00:06:14,675
+00:04:04,368 --> 00:04:06,758
 resultado; finalmente documente.
 
 67
-00:06:14,755 --> 00:06:21,892
+00:04:06,838 --> 00:04:11,466
 Este orden evita duplicados,
 faltantes y ventas mal cobradas.
 
 68
-00:06:22,672 --> 00:06:24,755
+00:04:12,246 --> 00:04:13,578
 Datos y auditoría.
 
 69
-00:06:24,835 --> 00:06:30,161
+00:04:13,658 --> 00:04:17,110
 Cada operación deja
 fecha, usuario y detalle.
 
 70
-00:06:30,241 --> 00:06:37,610
+00:04:17,190 --> 00:04:21,976
 Por eso es importante usar el
 rol correcto y no compartir PIN.
 
 71
-00:06:37,690 --> 00:06:46,862
+00:04:22,056 --> 00:04:28,019
 Si algo sale mal, el historial permite
 reconstruir lo ocurrido y corregir con
 
 72
-00:06:46,942 --> 00:06:48,303
+00:04:28,099 --> 00:04:29,299
 evidencia.
 
 73
-00:06:49,083 --> 00:06:50,428
+00:04:29,740 --> 00:04:30,940
 Integración.
 
 74
-00:06:50,508 --> 00:06:59,095
+00:04:30,665 --> 00:04:36,209
 Este módulo se relaciona con almacén,
 ventas, caja, reportes y auditoría.
 
 75
-00:06:59,175 --> 00:07:06,575
+00:04:36,289 --> 00:04:41,063
 Un dato mal puesto aquí aparece
 como diferencia en otro módulo.
 
 76
-00:07:06,655 --> 00:07:13,937
+00:04:41,143 --> 00:04:45,840
 Revise siempre el efecto completo,
 no solo la pantalla actual.
 
 77
-00:07:14,717 --> 00:07:16,778
+00:04:46,620 --> 00:04:47,959
 Control de calidad.
 
 78
-00:07:16,858 --> 00:07:25,228
+00:04:48,039 --> 00:04:53,563
 Antes de cerrar el día revise totales,
 movimientos, devoluciones y alertas.
 
 79
-00:07:25,308 --> 00:07:33,679
+00:04:53,643 --> 00:04:59,166
 Si encuentra una diferencia, investigue
 el origen y registre la corrección.
 
 80
-00:07:33,759 --> 00:07:38,862
+00:04:59,246 --> 00:05:02,603
 Nunca oculte un problema
 borrando información.
 
 81
-00:07:39,642 --> 00:07:42,060
+00:05:03,383 --> 00:05:04,982
 Preguntas de repaso.
 
 82
-00:07:42,140 --> 00:07:44,433
+00:05:05,062 --> 00:05:06,578
 ¿Qué tipos existen?
 
 83
-00:07:44,513 --> 00:07:46,932
+00:05:06,658 --> 00:05:08,257
 ¿Dónde veo delivery?
 
 84
-00:07:47,012 --> 00:07:50,429
+00:05:08,337 --> 00:05:10,608
 ¿Para qué sirve el vendedor?
 
 85
-00:07:50,509 --> 00:08:00,422
+00:05:10,688 --> 00:05:17,325
 Responda cada una en voz alta; si duda,
 vuelva al ejemplo y repita el ejercicio.
 
 86
-00:08:01,202 --> 00:08:02,937
+00:05:18,105 --> 00:05:19,305
 Práctica final.
 
 87
-00:08:03,017 --> 00:08:12,257
+00:05:19,278 --> 00:05:25,221
 Repita el flujo completo con datos
 distintos, revise el reporte y explique el
 
 88
-00:08:12,337 --> 00:08:15,282
+00:05:25,301 --> 00:05:27,177
 resultado a un compañero.
 
 89
-00:08:15,362 --> 00:08:18,913
+00:05:27,257 --> 00:05:29,524
 Si puede enseñarlo, lo domina.
 
 90
-00:08:19,693 --> 00:08:22,762
+00:05:30,304 --> 00:05:32,250
 Resumen del capítulo 14.
 
 91
-00:08:22,842 --> 00:08:30,766
+00:05:32,330 --> 00:05:37,399
 Recuerde: Salón, domicilio y
 bar, Delivery, Notas y vendedor.
 
 92
-00:08:30,846 --> 00:08:41,132
+00:05:37,479 --> 00:05:44,068
 Aplique estos pasos en su negocio, revise
 los reportes y conserve la evidencia.
 
 93
-00:08:41,912 --> 00:08:44,393
+00:05:44,848 --> 00:05:46,451
 Fin del capítulo 14.
 
 94
-00:08:44,473 --> 00:08:51,692
+00:05:46,531 --> 00:05:51,250
 En el próximo capítulo: Cuentas
 pendientes y Cuenta Casa.

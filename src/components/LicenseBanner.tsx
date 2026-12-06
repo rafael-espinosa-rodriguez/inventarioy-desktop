@@ -149,7 +149,7 @@ export default function LicenseBanner() {
               <p className="font-medium text-text">Su código de negocio</p>
               <p className="mt-1 text-xl font-bold tracking-widest text-primary">{user?.businessCode || user?.license?.businessCode || '—'}</p>
               <p className="mt-1 text-xs">
-                Envíe este código al vendedor (+53 54523884) junto con el pago mensual de <strong>5,000 CUP</strong> para recibir su clave de activación.
+                Envíe este código al vendedor (+53 54523884) junto con el pago mensual de <strong>$15 USD</strong> para recibir su clave de activación.
               </p>
             </div>
 
