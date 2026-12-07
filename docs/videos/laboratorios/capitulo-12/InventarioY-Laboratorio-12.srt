@@ -1,0 +1,59 @@
+1
+00:00:00,050 --> 00:00:04,804
+Laboratorio 12: Laboratorio:
+respaldo, restauración y licencia.
+
+2
+00:00:04,884 --> 00:00:09,946
+En este laboratorio practicaremos
+Respaldo, Restauración, Licencia.
+
+3
+00:00:10,726 --> 00:00:16,781
+Cree un respaldo manual, copie el archivo
+a USB y verifique la lista de copias.
+
+4
+00:00:16,861 --> 00:00:20,819
+Restaure una copia y confirme
+que los datos vuelven.
+
+5
+00:00:21,599 --> 00:00:26,943
+Simule licencia vencida, compruebe el
+modo de solo lectura y reactive con una
+
+6
+00:00:27,023 --> 00:00:28,223
+clave válida.
+
+7
+00:00:27,939 --> 00:00:31,100
+Verifique que la app
+vuelva a guardar cambios.
+
+8
+00:00:31,880 --> 00:00:33,613
+Resumen del capítulo 12.
+
+9
+00:00:33,693 --> 00:00:36,863
+Recuerde: Respaldo, Restauración, Licencia.
+
+10
+00:00:36,943 --> 00:00:42,832
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+11
+00:00:42,912 --> 00:00:44,112
+quedó bien.
+
+12
+00:00:44,519 --> 00:00:45,937
+Fin del capítulo 12.
+
+13
+00:00:46,017 --> 00:00:51,257
+Con estas prácticas, InventarioY
+acompaña el crecimiento de su negocio.

@@ -1,0 +1,55 @@
+1
+00:00:00,050 --> 00:00:04,408
+Laboratorio 10: Laboratorio:
+roles, PIN y auditoría.
+
+2
+00:00:04,488 --> 00:00:09,017
+En este laboratorio practicaremos
+Rol, PIN, Auditoría.
+
+3
+00:00:09,797 --> 00:00:13,630
+Cree un rol personalizado con
+solo los módulos necesarios.
+
+4
+00:00:13,710 --> 00:00:18,891
+Cree un PIN para ese rol y pruebe que
+no pueda entrar a caja ni configuración.
+
+5
+00:00:19,671 --> 00:00:25,041
+Inicie sesión con el nuevo PIN, realice
+una venta y un cambio permitido.
+
+6
+00:00:25,121 --> 00:00:30,264
+Revise el Registro de Acciones y
+verifique usuario, módulo y detalle.
+
+7
+00:00:31,044 --> 00:00:32,757
+Resumen del capítulo 10.
+
+8
+00:00:32,837 --> 00:00:34,999
+Recuerde: Rol, PIN, Auditoría.
+
+9
+00:00:35,079 --> 00:00:40,903
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+10
+00:00:40,983 --> 00:00:42,183
+quedó bien.
+
+11
+00:00:42,580 --> 00:00:44,376
+Fin del capítulo 10.
+
+12
+00:00:44,456 --> 00:00:50,003
+En el próximo capítulo:
+Laboratorio: multi-caja y red local.

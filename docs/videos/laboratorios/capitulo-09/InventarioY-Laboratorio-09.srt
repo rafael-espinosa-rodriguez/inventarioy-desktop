@@ -1,0 +1,54 @@
+1
+00:00:00,050 --> 00:00:05,101
+Laboratorio 9: Laboratorio:
+empleado, nómina y préstamo.
+
+2
+00:00:05,181 --> 00:00:10,782
+En este laboratorio practicaremos
+Empleado, Nómina, Deducción.
+
+3
+00:00:11,562 --> 00:00:16,036
+Registre un empleado con
+departamento, salario y documento.
+
+4
+00:00:16,116 --> 00:00:19,124
+Revise su expediente y datos personales.
+
+5
+00:00:19,904 --> 00:00:26,539
+Capture horas y bonos, genere la nómina,
+revise IIP/CESS y aplique el período.
+
+6
+00:00:26,619 --> 00:00:31,274
+Registre un préstamo y
+compruebe la cuota en la nómina.
+
+7
+00:00:32,054 --> 00:00:33,840
+Resumen del capítulo 9.
+
+8
+00:00:33,920 --> 00:00:36,924
+Recuerde: Empleado, Nómina, Deducción.
+
+9
+00:00:37,004 --> 00:00:43,334
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+10
+00:00:43,414 --> 00:00:44,614
+quedó bien.
+
+11
+00:00:45,088 --> 00:00:46,731
+Fin del capítulo 9.
+
+12
+00:00:46,811 --> 00:00:52,174
+En el próximo capítulo:
+Laboratorio: roles, PIN y auditoría.

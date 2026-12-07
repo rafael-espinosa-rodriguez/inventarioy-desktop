@@ -1,0 +1,62 @@
+1
+00:00:00,050 --> 00:00:04,486
+Laboratorio 11: Laboratorio:
+multi-caja y red local.
+
+2
+00:00:04,566 --> 00:00:09,957
+En este laboratorio practicaremos
+Cajas, Tablet, Stock atómico.
+
+3
+00:00:10,737 --> 00:00:16,584
+Cree dos cajas, asigne una a cada
+dispositivo y abra la app desde otra PC o
+
+4
+00:00:16,664 --> 00:00:18,401
+tablet en la misma red.
+
+5
+00:00:18,481 --> 00:00:21,167
+Registre una venta desde cada caja.
+
+6
+00:00:21,947 --> 00:00:27,318
+Envíe una comanda desde una caja y
+obsérvela en Cocina desde otro dispositivo.
+
+7
+00:00:27,398 --> 00:00:32,490
+Intente vender la última unidad desde
+dos cajas y confirme que solo una lo
+
+8
+00:00:32,570 --> 00:00:33,770
+logre.
+
+9
+00:00:34,109 --> 00:00:35,897
+Resumen del capítulo 11.
+
+10
+00:00:35,977 --> 00:00:38,932
+Recuerde: Cajas, Tablet, Stock atómico.
+
+11
+00:00:39,012 --> 00:00:45,080
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+12
+00:00:45,160 --> 00:00:46,360
+quedó bien.
+
+13
+00:00:46,794 --> 00:00:48,381
+Fin del capítulo 11.
+
+14
+00:00:48,461 --> 00:00:54,298
+En el próximo capítulo: Laboratorio:
+respaldo, restauración y licencia.

@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:04.43,Default,,0,0,0,,{\blur1.5}Laboratorio 6: Laboratorio:\Ncaja, cierre y doble turno.
+Dialogue: 0,0:00:04.51,0:00:10.50,Default,,0,0,0,,{\blur1.5}En este laboratorio practicaremos Fondo\Ny movimientos, Cierre, Doble turno.
+Dialogue: 0,0:00:11.28,0:00:16.18,Default,,0,0,0,,{\blur1.5}Registre fondo inicial, un\Nretiro, un ingreso y una propina.
+Dialogue: 0,0:00:16.26,0:00:20.74,Default,,0,0,0,,{\blur1.5}Cuadre el efectivo esperado\Ny explique cada diferencia.
+Dialogue: 0,0:00:21.52,0:00:26.68,Default,,0,0,0,,{\blur1.5}Active el doble turno con hora de corte,\Nregistre una venta y cierre cada turno
+Dialogue: 0,0:00:26.76,0:00:27.96,Default,,0,0,0,,{\blur1.5}por separado.
+Dialogue: 0,0:00:27.63,0:00:30.67,Default,,0,0,0,,{\blur1.5}Compruebe que el turno\Ncerrado quede bloqueado.
+Dialogue: 0,0:00:31.45,0:00:33.15,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 6.
+Dialogue: 0,0:00:33.23,0:00:37.08,Default,,0,0,0,,{\blur1.5}Recuerde: Fondo y movimientos,\NCierre, Doble turno.
+Dialogue: 0,0:00:37.16,0:00:43.18,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:43.26,0:00:44.46,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:44.89,0:00:46.41,Default,,0,0,0,,{\blur1.5}Fin del capítulo 6.
+Dialogue: 0,0:00:46.49,0:00:51.54,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Laboratorio:\Nlistas de precios y USD.

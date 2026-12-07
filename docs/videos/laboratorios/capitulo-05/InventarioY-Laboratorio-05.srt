@@ -1,0 +1,58 @@
+1
+00:00:00,050 --> 00:00:04,847
+Laboratorio 5: Laboratorio:
+cuentas, devolución y anulación.
+
+2
+00:00:04,927 --> 00:00:10,863
+En este laboratorio practicaremos
+Cuenta pendiente, Devolución, Anulación.
+
+3
+00:00:11,643 --> 00:00:16,830
+Cree una cuenta pendiente, agregue productos, cobre la cuenta y verifique que se
+
+4
+00:00:16,910 --> 00:00:18,279
+descuente el tránsito.
+
+5
+00:00:18,359 --> 00:00:20,320
+Cancele otra cuenta con motivo.
+
+6
+00:00:21,100 --> 00:00:24,900
+Registre una devolución con
+reposición y otra como merma.
+
+7
+00:00:24,980 --> 00:00:29,869
+Anule una venta con motivo y revise
+la auditoría en Registro de Acciones.
+
+8
+00:00:30,649 --> 00:00:32,356
+Resumen del capítulo 5.
+
+9
+00:00:32,436 --> 00:00:36,240
+Recuerde: Cuenta pendiente,
+Devolución, Anulación.
+
+10
+00:00:36,320 --> 00:00:42,377
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+11
+00:00:42,457 --> 00:00:43,657
+quedó bien.
+
+12
+00:00:44,089 --> 00:00:45,764
+Fin del capítulo 5.
+
+13
+00:00:45,844 --> 00:00:51,675
+En el próximo capítulo: Laboratorio:
+caja, cierre y doble turno.

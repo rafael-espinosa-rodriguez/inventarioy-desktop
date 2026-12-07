@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:04.73,Default,,0,0,0,,{\blur1.5}Laboratorio 3: Laboratorio:\Nentradas, mermas y tránsito.
+Dialogue: 0,0:00:04.81,0:00:10.50,Default,,0,0,0,,{\blur1.5}En este laboratorio practicaremos\NEntrada, Merma, Salida a tránsito.
+Dialogue: 0,0:00:11.28,0:00:16.11,Default,,0,0,0,,{\blur1.5}Registre una entrada, una merma\Ncon motivo y una salida a tránsito.
+Dialogue: 0,0:00:16.19,0:00:21.97,Default,,0,0,0,,{\blur1.5}Revise el balance de cada movimiento y\Ncompruebe que el disponible y el tránsito
+Dialogue: 0,0:00:22.05,0:00:23.80,Default,,0,0,0,,{\blur1.5}cambien como corresponde.
+Dialogue: 0,0:00:24.58,0:00:30.48,Default,,0,0,0,,{\blur1.5}Consulte el lote en Tránsito, venda\Nuna parte y verifique el consumido y el
+Dialogue: 0,0:00:30.56,0:00:31.76,Default,,0,0,0,,{\blur1.5}restante.
+Dialogue: 0,0:00:31.52,0:00:36.86,Default,,0,0,0,,{\blur1.5}Devuelva una unidad con reposición\Ny confirme que vuelve a tránsito.
+Dialogue: 0,0:00:37.64,0:00:39.38,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 3.
+Dialogue: 0,0:00:39.46,0:00:42.88,Default,,0,0,0,,{\blur1.5}Recuerde: Entrada, Merma, Salida a tránsito.
+Dialogue: 0,0:00:42.96,0:00:49.15,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:49.23,0:00:50.43,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:50.88,0:00:52.40,Default,,0,0,0,,{\blur1.5}Fin del capítulo 3.
+Dialogue: 0,0:00:52.48,0:00:57.51,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Laboratorio:\Nventa completa y ticket.

@@ -1,0 +1,55 @@
+1
+00:00:00,050 --> 00:00:04,520
+Laboratorio 8: Laboratorio:
+comanda, cocina y mesa.
+
+2
+00:00:04,600 --> 00:00:09,516
+En este laboratorio practicaremos
+Mesa, Comanda, Cocina.
+
+3
+00:00:10,296 --> 00:00:16,309
+Cree una mesa, envíe una comanda, cargue
+la comanda y agregue un producto nuevo.
+
+4
+00:00:16,389 --> 00:00:20,041
+Reenvíe y confirme que no
+se dupliquen los ítems.
+
+5
+00:00:20,821 --> 00:00:24,892
+Avance la comanda en Cocina de
+pendiente a lista y entregada.
+
+6
+00:00:24,972 --> 00:00:29,927
+Cobre la mesa y confirme que la comanda
+se cierre y el stock se descuente.
+
+7
+00:00:30,707 --> 00:00:32,499
+Resumen del capítulo 8.
+
+8
+00:00:32,579 --> 00:00:35,103
+Recuerde: Mesa, Comanda, Cocina.
+
+9
+00:00:35,183 --> 00:00:41,532
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+10
+00:00:41,612 --> 00:00:42,812
+quedó bien.
+
+11
+00:00:43,288 --> 00:00:44,987
+Fin del capítulo 8.
+
+12
+00:00:45,067 --> 00:00:51,071
+En el próximo capítulo: Laboratorio:
+empleado, nómina y préstamo.

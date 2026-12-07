@@ -1,0 +1,63 @@
+1
+00:00:00,050 --> 00:00:03,996
+Laboratorio 4: Laboratorio:
+venta completa y ticket.
+
+2
+00:00:04,076 --> 00:00:09,029
+En este laboratorio practicaremos
+Carrito, Descuento, Pago mixto.
+
+3
+00:00:09,809 --> 00:00:14,730
+Agregue tres productos, aplique un
+descuento por ítem con motivo y revise el
+
+4
+00:00:14,810 --> 00:00:16,010
+total.
+
+5
+00:00:15,600 --> 00:00:18,810
+Use el buscador y el escáner
+si están disponibles.
+
+6
+00:00:19,590 --> 00:00:23,861
+Cobre con pago mixto:
+efectivo, transferencia y USD.
+
+7
+00:00:23,941 --> 00:00:30,305
+Verifique faltante y sobrepago, confirme
+la venta, abra el ticket y genere el
+
+8
+00:00:30,385 --> 00:00:31,585
+PDF.
+
+9
+00:00:32,089 --> 00:00:33,723
+Resumen del capítulo 4.
+
+10
+00:00:33,803 --> 00:00:36,780
+Recuerde: Carrito, Descuento, Pago mixto.
+
+11
+00:00:36,860 --> 00:00:42,670
+Aplique estos pasos en su negocio y revise
+los reportes para confirmar que todo
+
+12
+00:00:42,750 --> 00:00:43,950
+quedó bien.
+
+13
+00:00:44,345 --> 00:00:45,947
+Fin del capítulo 4.
+
+14
+00:00:46,027 --> 00:00:52,058
+En el próximo capítulo: Laboratorio:
+cuentas, devolución y anulación.

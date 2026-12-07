@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI Semibold,54,&H00FFFFFF,&H00FFFFFF,&H000B0B0D,&H64000000,-1,0,0,0,100,100,0.4,0,1,2.6,1.2,2,90,90,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:05.08,Default,,0,0,0,,{\blur1.5}Laboratorio 1: Laboratorio:\Nproducto, materia prima y receta.
+Dialogue: 0,0:00:05.16,0:00:11.54,Default,,0,0,0,,{\blur1.5}En este laboratorio practicaremos Producto\Nindividual, Materia prima, Receta.
+Dialogue: 0,0:00:12.32,0:00:17.51,Default,,0,0,0,,{\blur1.5}Cree un producto individual con\Ncosto, precio, unidad y stock inicial.
+Dialogue: 0,0:00:17.59,0:00:21.20,Default,,0,0,0,,{\blur1.5}Después cree una materia\Nprima para ingredientes.
+Dialogue: 0,0:00:21.28,0:00:26.25,Default,,0,0,0,,{\blur1.5}Verifique que ambos aparezcan en\NAlmacén con disponible y tránsito.
+Dialogue: 0,0:00:27.03,0:00:32.23,Default,,0,0,0,,{\blur1.5}Cree una receta con la materia prima,\Nfije su precio y revise el costo y las
+Dialogue: 0,0:00:32.31,0:00:33.51,Default,,0,0,0,,{\blur1.5}porciones.
+Dialogue: 0,0:00:33.14,0:00:37.99,Default,,0,0,0,,{\blur1.5}Venda la receta desde Ventas y\Ncompruebe que descuente ingredientes del
+Dialogue: 0,0:00:38.07,0:00:39.27,Default,,0,0,0,,{\blur1.5}tránsito.
+Dialogue: 0,0:00:39.60,0:00:41.34,Default,,0,0,0,,{\blur1.5}Resumen del capítulo 1.
+Dialogue: 0,0:00:41.42,0:00:45.53,Default,,0,0,0,,{\blur1.5}Recuerde: Producto individual,\NMateria prima, Receta.
+Dialogue: 0,0:00:45.61,0:00:51.77,Default,,0,0,0,,{\blur1.5}Aplique estos pasos en su negocio y revise\Nlos reportes para confirmar que todo
+Dialogue: 0,0:00:51.85,0:00:53.05,Default,,0,0,0,,{\blur1.5}quedó bien.
+Dialogue: 0,0:00:53.49,0:00:54.90,Default,,0,0,0,,{\blur1.5}Fin del capítulo 1.
+Dialogue: 0,0:00:54.98,0:01:00.31,Default,,0,0,0,,{\blur1.5}En el próximo capítulo: Laboratorio:\Nimportar inventario desde Excel.
