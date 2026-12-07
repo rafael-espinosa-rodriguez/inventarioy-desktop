@@ -1285,7 +1285,7 @@ setShowTicket(true);
     <div className="flex h-[calc(100dvh-8rem)] min-w-0 flex-col gap-6 lg:flex-row">
       {/* Panel Izquierdo - Catálogo de Productos */}
       <div className="flex w-full min-w-0 flex-1 flex-col overflow-hidden rounded-xl border border-border/50 bg-surface/80 backdrop-blur-sm shadow-sm transition-all duration-300 hover:border-primary/30 hover:shadow-[0_0_20px_-5px_rgba(255,193,7,0.15)]">
-        <div className="border-b border-border/50 p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div className="border-b border-border/50 p-4 flex flex-col gap-3 xl:flex-row xl:items-center xl:justify-between">
           <div className="flex items-center gap-3">
             <h2 className="text-lg font-semibold text-text">Punto de Venta</h2>
             <div className="flex items-center gap-2">

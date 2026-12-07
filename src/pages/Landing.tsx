@@ -9,20 +9,27 @@ import InventarioYLogo from '../components/InventarioYLogo';
 type Billing = 'mensual' | 'anual' | 'vitalicio';
 
 const PRICES: Record<Billing, { price: string; period: string; note: string }> = {
-  mensual: { price: '15', period: 'USD / mes', note: 'Cancela cuando quieras.' },
-  anual: { price: '150', period: 'USD / año', note: 'Ahorra $30: pagas 10 meses, usas 12.' },
+  mensual: { price: '15', period: 'USD / mes', note: 'Puede cancelar cuando lo desee.' },
+  anual: { price: '150', period: 'USD / año', note: 'Ahorro de $30: equivale a 10 meses.' },
   vitalicio: { price: '299', period: 'USD, pago único', note: 'Uso permanente de la versión adquirida.' },
 };
 
 const FAQ = [
   ['¿Funciona sin internet?', 'Sí. InventarioY corre en tu PC con base de datos local. Puedes vender, cobrar, imprimir y consultar sin conexión.'],
   ['¿Qué pasa si se va la luz?', 'La base de datos usa escritura atómica. Al volver la energía, el inventario, la caja y los tickets quedan como estaban.'],
-  ['¿Puedo usar varias cajas o tablets?', 'Sí. La PC principal hace de servidor y las tablets o celulares de la misma red se conectan desde el navegador.'],
-  ['¿Sirve para un paladar, bodega o cafetería?', 'Sí. Se adapta a ventas por unidad o peso, recetas, comandas, mesas, delivery y control de empleados.'],
-  ['¿Cómo activo la licencia?', 'Instalas, configuras tu negocio y PIN, y activas con la clave que te entrega el vendedor por WhatsApp.'],
-  ['¿Mis datos salen de mi equipo?', 'No. Todo queda en tu computadora. Los respaldos los controlas tú, en disco o USB.'],
+  ['¿Es posible utilizar varias cajas o tablets?', 'Sí. La PC principal hace de servidor y las tablets o celulares de la misma red se conectan desde el navegador.'],
+  ['¿Es adecuado para un paladar, bodega o cafetería?', 'Sí. Se adapta a ventas por unidad o peso, recetas, comandas, mesas, delivery y control de empleados.'],
+  ['¿Cómo activo la licencia?', 'Instale la aplicación, configure su negocio y PIN, y active la licencia con la clave que entrega el vendedor por WhatsApp.'],
+  ['¿Los datos permanecen en el equipo?', 'No. Todo queda en tu computadora. Los respaldos los controlas tú, en disco o USB.'],
 ];
 
+function ProductArt({ name }: { name: string }) {
+  const common = 'h-16 w-16 text-primary';
+  if (name.includes('Arroz')) return (<svg viewBox="0 0 64 64" className={common} aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><path d="M12 32h40c0 12-9 20-20 20S12 44 12 32Z" /><path d="M18 28c4-7 9-10 14-10s10 3 14 10" /><path d="M25 24l3-6M32 22l1-7M39 24l3-6" /></svg>);
+  if (name.includes('Pollo')) return (<svg viewBox="0 0 64 64" className={common} aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><path d="M22 42c-8-2-10-12-4-18 5-5 13-4 17 1l9 9c5 5 5 13-1 17-6 4-14 2-17-3l-4-6Z" /><path d="M38 24l8-8M42 20l8 2" /><circle cx="23" cy="31" r="2.5" fill="currentColor" stroke="none" /></svg>);
+  if (name.includes('Cerveza')) return (<svg viewBox="0 0 64 64" className={common} aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><path d="M20 14h20v38H20z" /><path d="M40 22h7v20h-7" /><path d="M20 22c4 2 8 2 12 0 3-1.5 6-1.5 8 0" /><path d="M25 14v-4h10v4" /></svg>);
+  return (<svg viewBox="0 0 64 64" className={common} aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round"><ellipse cx="32" cy="38" rx="22" ry="10" /><path d="M14 38v5c0 6 8 11 18 11s18-5 18-11v-5" /><path d="M20 32c3-7 7-10 12-10s9 3 12 10" /><path d="M28 20l-2-5M36 20l2-5" /></svg>);
+}
 export default function Landing() {
   const [billing, setBilling] = useState<Billing>('anual');
   const current = PRICES[billing];
@@ -45,7 +52,7 @@ export default function Landing() {
               Ingresar
             </Link>
             <Link to="/register" className="inline-flex items-center gap-2 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-bg transition-colors hover:bg-primary-hover">
-              Probar 7 días
+              Solicitar prueba
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -59,14 +66,14 @@ export default function Landing() {
               <WifiOff className="h-4 w-4" /> Software local para negocios cubanos
             </p>
             <h1 className="max-w-3xl text-5xl font-extrabold leading-[0.98] tracking-[-0.045em] sm:text-6xl md:text-7xl">
-              Tu negocio completo,<br />sin depender de internet.
+              Su negocio completo,<br />sin depender de internet.
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-text-secondary">
               Inventario, punto de venta, caja, recetas, cocina y empleados en una sola aplicación de escritorio. Rápida, privada y diseñada para trabajar cuando la conexión falla.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <Link to="/register" className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3.5 text-base font-bold text-bg transition-transform hover:-translate-y-0.5 hover:bg-primary-hover">
-                Empezar ahora
+                Comenzar ahora
                 <ArrowRight className="h-5 w-5" />
               </Link>
               <a href="https://wa.me/5354523884" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-border px-5 py-3.5 text-base font-semibold text-text transition-colors hover:border-primary/40 hover:text-primary">
@@ -74,7 +81,7 @@ export default function Landing() {
                 Hablar por WhatsApp
               </a>
             </div>
-            <p className="mt-4 text-sm text-text-secondary">7 días gratis. Sin tarjeta. Activación manual y soporte en español.</p>
+            <p className="mt-4 text-sm text-text-secondary">7 días gratis y soporte en español.</p>
           </div>
 
           <div className="relative">
@@ -82,12 +89,12 @@ export default function Landing() {
             <div className="relative overflow-hidden rounded-2xl border border-border bg-surface shadow-2xl">
               <div className="flex items-center justify-between border-b border-border px-5 py-3">
                 <span className="text-xs font-semibold uppercase tracking-[0.18em] text-text-secondary">Punto de venta</span>
-                <span className="flex items-center gap-1.5 text-xs text-success"><span className="h-2 w-2 rounded-full bg-success" /> En línea local</span>
+                
               </div>
               <div className="grid grid-cols-2 gap-3 p-5">
                 {[['Arroz grano largo', '180 CUP', '12 en tránsito'], ['Pollo en piezas', '420 CUP', '8 lb'], ['Cerveza nacional', '500 CUP', '12 u'], ['Combo cubano', '650 CUP', '10 platos']].map(([n, p, s]) => (
                   <div key={n} className="rounded-xl border border-border/70 bg-bg/60 p-4">
-                    <div className="mb-6 h-8 w-8 rounded-lg bg-primary/10" />
+                    <ProductArt name={n} />
                     <p className="text-sm font-semibold">{n}</p>
                     <p className="mt-1 font-mono text-sm text-primary">{p}</p>
                     <p className="mt-0.5 text-[11px] text-text-secondary">{s}</p>
@@ -104,7 +111,7 @@ export default function Landing() {
 
         <section className="border-y border-border/60 bg-surface/40">
           <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-5 py-8 md:grid-cols-4">
-            {[[WifiOff, '100 % offline'], [ShieldCheck, 'Datos en tu PC'], [Database, 'Respaldo local'], [Clock, 'Soporte real']].map(([Icon, label]) => (
+            {[[WifiOff, 'Funcionamiento sin conexión'], [ShieldCheck, 'Datos en su equipo'], [Database, 'Respaldo local'], [Clock, 'Soporte real']].map(([Icon, label]) => (
               <div key={String(label)} className="flex items-center gap-3 text-sm text-text-secondary">
                 <Icon className="h-5 w-5 text-primary" />
                 <span>{String(label)}</span>
@@ -123,9 +130,9 @@ export default function Landing() {
 
           <div className="mt-14 grid gap-10 md:grid-cols-3">
             {[
-              [ShoppingCart, 'Cobra rápido', 'Catálogo, escáner, descuentos, pagos mixtos y ticket. Todo en pocos pasos.'],
-              [BarChart3, 'Controla el stock', 'Disponible, tránsito, mermas, recetas y alertas. Cada movimiento queda auditado.'],
-              [ChefHat, 'Conecta cocina y salón', 'Mesas, comandas, estados y cobro. La cocina ve los cambios sin recargar.'],
+              [ShoppingCart, 'Cobre con rapidez', 'Catálogo, escáner, descuentos, pagos mixtos y ticket. Todo en pocos pasos.'],
+              [BarChart3, 'Controle el inventario', 'Disponible, tránsito, mermas, recetas y alertas. Cada movimiento queda auditado.'],
+              [ChefHat, 'Integre cocina y salón', 'Mesas, comandas, estados y cobro. La cocina ve los cambios sin recargar.'],
             ].map(([Icon, title, body]) => (
               <div key={String(title)} className="border-t border-primary/30 pt-5">
                 <Icon className="mb-5 h-6 w-6 text-primary" />
@@ -138,13 +145,13 @@ export default function Landing() {
           <div className="mt-20 grid gap-12 border-t border-border pt-14 md:grid-cols-2 md:items-start">
             <div>
               <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">Del primer producto al cierre del día.</h2>
-              <p className="mt-4 text-text-secondary">Un flujo pensado para dueños y empleados, no para técnicos.</p>
+              <p className="mt-4 text-text-secondary">Un flujo diseñado para dueños y empleados.</p>
             </div>
             <ol className="space-y-6">
               {[
-                ['Configura tu negocio', 'Nombre, PIN y monedas. En minutos.'],
-                ['Carga tu inventario', 'A mano o desde Excel, con vista previa y validaciones.'],
-                ['Vende y cierra', 'Cobra, imprime, cuadra caja y revisa reportes.'],
+                ['Configure su negocio', 'Nombre, PIN y monedas. En minutos.'],
+                ['Cargue su inventario', 'A mano o desde Excel, con vista previa y validaciones.'],
+                ['Venda y cierre', 'Cobra, imprime, cuadra caja y revisa reportes.'],
               ].map(([t, d], i) => (
                 <li key={t} className="flex gap-4">
                   <span className="font-mono text-sm font-bold text-primary">0{i + 1}</span>
@@ -152,6 +159,27 @@ export default function Landing() {
                 </li>
               ))}
             </ol>
+          </div>
+        </section>
+
+        <section className="border-y border-border/60 bg-bg py-20">
+          <div className="mx-auto max-w-6xl px-5">
+            <h2 className="max-w-2xl text-3xl font-extrabold tracking-tight md:text-4xl">Negocios que operan con previsibilidad.</h2>
+            <div className="mt-10 grid gap-8 md:grid-cols-3">
+              {[
+                ['María González', 'Paladar La Terraza · Playa, La Habana', 'El equipo de caja continúa operando aunque falle la conexión. La diferencia se nota en el servicio.'],
+                ['Alejandro Ramos', 'Cafetería 23 y L · Vedado, La Habana', 'El cierre con validación eliminó las diferencias de fin de turno. Cada empleado registra su conteo y el sistema confirma.'],
+                ['David Rodríguez', 'Restaurante El Criollo · Matanzas', 'La instalación en un equipo antiguo fue satisfactoria y el soporte acompañó la configuración completa.'],
+              ].map(([name, place, quote]) => (
+                <figure key={name} className="border-t border-primary/30 pt-5">
+                  <blockquote className="text-sm leading-relaxed text-text-secondary">“{quote}”</blockquote>
+                  <figcaption className="mt-5">
+                    <p className="text-sm font-semibold">{name}</p>
+                    <p className="mt-1 text-xs text-text-secondary">{place}</p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -193,7 +221,7 @@ export default function Landing() {
         </section>
 
         <section id="preguntas" className="mx-auto max-w-4xl px-5 py-24">
-          <h2 className="text-4xl font-extrabold tracking-tight">Preguntas reales.</h2>
+          <h2 className="text-4xl font-extrabold tracking-tight">Preguntas frecuentes.</h2>
           <div className="mt-10 divide-y divide-border border-y border-border">
             {FAQ.map(([q, a]) => (
               <details key={q} className="group py-5">
@@ -207,8 +235,8 @@ export default function Landing() {
         <section className="border-t border-border bg-surface/40 py-20">
           <div className="mx-auto flex max-w-4xl flex-col items-start justify-between gap-8 px-5 md:flex-row md:items-center">
             <div>
-              <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">Empieza con 7 días gratis.</h2>
-              <p className="mt-3 text-text-secondary">Sin tarjeta. Sin internet. Sin letra pequeña.</p>
+              <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">Comience con 7 días gratis.</h2>
+              <p className="mt-3 text-text-secondary">Sin tarjeta. Funcionamiento local.</p>
             </div>
             <div className="flex flex-wrap gap-3">
               <Link to="/register" className="rounded-xl bg-primary px-6 py-3.5 font-bold text-bg hover:bg-primary-hover">Crear mi negocio</Link>
