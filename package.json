@@ -74,9 +74,9 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "installerIcon": "electron/build/icon.ico",
-      "uninstallerIcon": "electron/build/icon.ico",
-      "installerHeaderIcon": "electron/build/icon.ico",
+      "installerIcon": "electron/build/installer.ico",
+      "uninstallerIcon": "electron/build/installer.ico",
+      "installerHeaderIcon": "electron/build/installer.ico",
       "shortcutName": "InventarioY"
     },
     "artifactName": "InventarioY Setup ${version}.exe"
