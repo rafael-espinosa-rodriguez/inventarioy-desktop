@@ -1285,9 +1285,9 @@ setShowTicket(true);
     <div className="flex h-[calc(100dvh-8rem)] min-w-0 flex-col gap-6 lg:flex-row">
       {/* Panel Izquierdo - Catálogo de Productos */}
       <div className="flex w-full min-w-0 flex-1 flex-col overflow-hidden rounded-xl border border-border/50 bg-surface/80 backdrop-blur-sm shadow-sm transition-all duration-300 hover:border-primary/30 hover:shadow-[0_0_20px_-5px_rgba(255,193,7,0.15)]">
-        <div className="border-b border-border/50 p-4 flex flex-col gap-3 xl:flex-row xl:items-center xl:justify-between">
-          <div className="flex items-center gap-3">
-            <h2 className="text-lg font-semibold text-text">Punto de Venta</h2>
+        <div className="border-b border-border/50 p-4 flex flex-col gap-3">
+          <div className="flex flex-wrap items-center gap-3">
+            <h2 className="shrink-0 whitespace-nowrap text-lg font-semibold text-text">Punto de Venta</h2>
             <div className="flex items-center gap-2">
               <Input
                 type="date"
@@ -1308,7 +1308,7 @@ setShowTicket(true);
               )}
             </div>
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2">
             {activePriceList && (
               <span className="rounded-full border border-primary/40 bg-primary/10 px-2 py-1 font-mono text-[10px] font-bold uppercase tracking-wide text-primary" title="Lista de precios asignada a tu rol">
                 Lista: {activePriceList.name}
@@ -1322,7 +1322,7 @@ setShowTicket(true);
               variant="outline"
               size="sm"
               onClick={handleExportSales}
-              className="gap-2"
+              className="shrink-0 gap-2 whitespace-nowrap"
               title="Exportar ventas a Excel"
             >
               <Printer className="h-4 w-4" />
@@ -1332,7 +1332,7 @@ setShowTicket(true);
               variant="outline"
               size="sm"
               onClick={handleExportSalesPdf}
-              className="gap-2"
+              className="shrink-0 gap-2 whitespace-nowrap"
               title="Exportar ventas a PDF"
             >
               <FileDown className="h-4 w-4" />
@@ -1343,7 +1343,7 @@ setShowTicket(true);
               size="sm"
               onClick={() => setShowCashModal(true)}
               disabled={isSellingBlocked || isTargetClosed}
-              className="gap-2"
+              className="shrink-0 gap-2 whitespace-nowrap"
               title={isSellingBlocked || isTargetClosed ? 'El turno está cerrado' : 'Registrar retiro, ingreso o propina del turno'}
             >
               <Banknote className="h-4 w-4" />
@@ -1354,7 +1354,7 @@ setShowTicket(true);
               size="sm"
               onClick={openClosingModal}
               disabled={todaySales.length === 0 || isTargetClosed}
-              className="gap-2"
+              className="shrink-0 gap-2 whitespace-nowrap"
             >
               <DollarSign className="h-4 w-4" />
               {doubleShiftEnabled

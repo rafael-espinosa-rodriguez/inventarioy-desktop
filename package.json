@@ -79,6 +79,7 @@
       "installerHeaderIcon": "electron/build/installer.ico",
       "shortcutName": "InventarioY"
     },
-    "artifactName": "InventarioY Setup ${version}.exe"
+    "artifactName": "InventarioY Setup ${version}.exe",
+    "electronDist": "node_modules/electron/dist"
   }
 }
