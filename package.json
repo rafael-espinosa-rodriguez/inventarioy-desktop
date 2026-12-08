@@ -80,6 +80,7 @@
       "shortcutName": "InventarioY"
     },
     "artifactName": "InventarioY Setup ${version}.exe",
-    "electronDist": "node_modules/electron/dist"
+    "electronDist": "node_modules/electron/dist",
+    "asar": false
   }
 }

@@ -1,6 +1,7 @@
 // Proceso principal de Electron (InventarioY Desktop)
 import { app, BrowserWindow, ipcMain, shell, dialog, Notification } from 'electron';
 import path from 'node:path';
+import fs from 'node:fs';
 import { initDatabase, getDataDir, runAutoBackupIfDue, getDb, getSettingValue, setSettingValue } from './db';
 import { collectAlerts, digestSignature } from './alerts';
 import { createServer } from './server';
@@ -152,7 +153,11 @@ async function start(): Promise<void> {
 
   const isDev = !!process.env.INVENTARIOY_DEV;
   const devUrl = process.env.INVENTARIOY_DEV_URL || 'http://127.0.0.1:3000';
-  const staticDir = isDev ? '' : path.join(app.getAppPath(), 'dist');
+  const staticDir = isDev ? '' : (() => {
+    const candidates = [path.join(app.getAppPath(), 'dist'), path.join(process.resourcesPath, 'app.asar', 'dist'), path.join(process.resourcesPath, 'app', 'dist')];
+    return candidates.find((p) => fs.existsSync(p)) || candidates[0];
+  })();
+  console.log('[desktop] staticDir:', staticDir, 'exists:', staticDir ? fs.existsSync(staticDir) : false);
 
   try {
     server = await createServer({
